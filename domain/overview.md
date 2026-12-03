@@ -36,6 +36,8 @@ Trong phòng Vận hành (theo lời chuyên gia):
 
 Ưu tiên khi làm theo từng giai đoạn: Shopee và TikTok Shop làm trước. Lazada có bán nhưng chưa ưu tiên cao.
 
+Facebook: chốt đơn trên fanpage, hiện rất ít đơn. Fanpage dùng cho cả chăm sóc khách đã mua và bán lẻ.
+
 ## Cách đang làm hiện tại
 - Team Chuỗi cung ứng dùng Excel offline.
 - Team Marketing và Vận hành dùng Google Sheets.

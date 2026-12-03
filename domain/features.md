@@ -1,9 +1,9 @@
 # Danh sách tính năng & tiến độ phỏng vấn
 
 ## Tiến độ
-- Giai đoạn hiện tại: **1. Bức tranh tổng thể**
+- Giai đoạn hiện tại: **2. Danh sách tính năng**
 - Tính năng đang làm rõ: _chưa có_
-- Lần sau bắt đầu từ: Giai đoạn 1, câu hỏi đầu tiên
+- Lần sau bắt đầu từ: Giai đoạn 2, bước 1 (người dùng kể tự do các tính năng)
 
 Các giai đoạn: 1. Bức tranh tổng thể → 2. Danh sách tính năng → 3. Làm rõ từng tính năng
 
