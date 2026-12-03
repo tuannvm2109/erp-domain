@@ -12,8 +12,8 @@ Những gì chuyên gia đã nói:
 |---|---|
 | Đơn nghỉ phép | Quản lý trực tiếp và phòng Nhân sự |
 | Bài viết | Quản lý. Có thể cấp quyền để nhân viên tự duyệt |
-| Media (order media) | Quản lý. Có thể cấp quyền để nhân viên tự duyệt |
-| Ads (thay đổi ngân sách quảng cáo, F-14) | Quản lý. Có thể cấp quyền để nhân viên tự duyệt |
+| Media (order media) | Trưởng phòng video nội dung (chuyên gia gọi như vậy, chưa rõ là phòng nào). Media quan trọng: thêm trưởng phòng Nội dung, có khi cả CEO cùng duyệt, tuỳ trường hợp. Có thể cấp quyền để nhân viên tự duyệt |
+| Ads (thay đổi ngân sách quảng cáo, F-14) | Trưởng phòng Marketing. Có thể cấp quyền để nhân viên tự duyệt |
 
 Theo chuyên gia, những thứ phải duyệt thường gặp nhất là: xin chi phí, phiếu xuất kho, phiếu quà tặng, plan marketing.
 
@@ -105,8 +105,13 @@ Chưa có
 ## 9. Số liệu và báo cáo
 Chuyên gia cho biết các loại duyệt chủ yếu là xin chi phí, phiếu xuất kho, phiếu quà tặng, plan marketing, và số liệu cần xoay quanh các loại này. Cụ thể cần xem gì: Chưa có.
 
+Về biểu mẫu: các loại xin chi phí đã có rất nhiều biểu mẫu online, công ty đang làm qua "link talk" (có thể là DingTalk, đang hỏi lại). Chuyên gia đề xuất sao chép các biểu mẫu này về hệ thống mới cho nhanh.
+
 ## 10. Câu hỏi chưa trả lời
 - [ ] (Không bắt buộc) Quy trình duyệt hiện tại trên DingTalk: chuyên gia chọn làm quy trình cơ bản trước (QT-01, QT-02).
 - [ ] Đơn nghỉ phép: quản lý trực tiếp duyệt trước rồi tới Nhân sự, hay cả hai cùng duyệt, hay một trong hai là đủ?
-- [ ] "Quản lý" duyệt bài viết, media, ads là quản lý trực tiếp hay trưởng bộ phận? Ai được cấp quyền tự duyệt cho nhân viên?
+- [ ] Ai được cấp quyền tự duyệt cho nhân viên (bài viết, media, ads)?
+- [ ] Media "quan trọng" là thế nào, ai quyết định cần thêm trưởng phòng Nội dung / CEO duyệt?
+- [ ] "Trưởng phòng video nội dung" là trưởng phòng Nội dung hay trưởng Video team?
+- [ ] Số liệu cụ thể cần xem về duyệt.
 - [ ] Các loại khác (đề nghị thanh toán, tạm ứng, kết quả công việc, phiếu kho…) ai duyệt?
