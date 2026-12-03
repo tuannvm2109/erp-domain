@@ -2,8 +2,8 @@
 
 ## Tiến độ
 - Giai đoạn hiện tại: **3. Làm rõ từng tính năng**
-- Tính năng đang làm rõ: vùng 1 Tổ chức & phân quyền (`organization`), bước 2 (ai tham gia)
-- Lần sau bắt đầu từ: Bước 2 vùng Tổ chức: khi có người mới, trong hệ thống mới ai thêm người đó vào, ai giao brand, ai cấp quyền; "quản lý trực tiếp" là trưởng bộ phận hay Quản lý nhóm; "tài khoản brand" là gì
+- Tính năng đang làm rõ: vùng 1 Tổ chức & phân quyền (`organization`), bước 3–4 (các bước, thông tin)
+- Lần sau bắt đầu từ: Vùng Tổ chức: Nhân sự tạo tài khoản cần ghi thông tin gì về người mới; "quyền cơ bản" gồm những gì
 
 Các giai đoạn: 1. Bức tranh tổng thể → 2. Danh sách tính năng → 3. Làm rõ từng tính năng
 

@@ -9,7 +9,15 @@ Hiện tại, khi có người mới vào (theo lời chuyên gia):
 1. Phòng Nhân sự giới thiệu chung.
 2. Quản lý trực tiếp hướng dẫn, mở các tài khoản brand cho người mới, và cho đọc các file làm việc chung.
 
-Chưa rõ: "tài khoản brand" là tài khoản đăng nhập gian hàng trên sàn hay tài khoản khác; "quản lý trực tiếp" là trưởng bộ phận hay Quản lý nhóm.
+Ghi chú (chuyên gia xác nhận):
+- "Quản lý trực tiếp" là trưởng bộ phận; ở phòng Vận hành là Quản lý nhóm.
+- "Mở tài khoản brand" là cấp tài khoản đăng nhập vào gian hàng của brand trên sàn (Shopee, TikTok Shop…).
+
+Khi có hệ thống mới, ai làm gì với người mới (chuyên gia xác nhận):
+- Phòng Nhân sự tạo tài khoản, cho người mới đăng nhập được vào hệ thống với quyền cơ bản.
+- Quản lý trực tiếp giao brand và thêm quyền cho người đó.
+
+Chưa rõ: "quyền cơ bản" gồm những gì.
 
 ## 2. Thuật ngữ
 | Tiếng Việt | Tên trong code | Định nghĩa | Ví dụ thật | Dễ nhầm với |
