@@ -16,8 +16,8 @@ Cách lấy dữ liệu (chuyên gia quyết định):
 ## 2. Thuật ngữ
 | Tiếng Việt | Tên trong code | Định nghĩa | Ví dụ thật | Dễ nhầm với |
 |---|---|---|---|---|
-| Brand | `Brand` | Nhãn hiệu. Một brand có 1–3 shop (gian hàng) trên các sàn | Anker | Shop |
-| Shop (gian hàng) | `Shop` | Gian hàng của một brand trên một sàn (Shopee, TikTok Shop, Lazada) | Gian hàng Anker trên Shopee | Brand |
+| Brand | `Brand` | Nhãn hiệu. Một brand thường có 1–3 shop (gian hàng) trên các sàn, có thể nhiều shop trên cùng một sàn | Anker | Shop |
+| Shop (gian hàng) | `Shop` | Gian hàng của một brand trên một sàn (Shopee, TikTok Shop, Lazada). Số shop mỗi brand linh hoạt | Anker có 2 shop trên Shopee: Anker 1, Anker 2 | Brand |
 
 ## 3. Đối tượng
 ### Đơn hàng (từ sàn)
@@ -95,4 +95,4 @@ Chỉ số sàn đưa ra chỉ là chỉ số cơ bản. Chuyên gia muốn hệ
 Chi tiết từng báo cáo sẽ làm rõ ở vùng Dashboard & báo cáo (`reporting`).
 
 ## 10. Câu hỏi chưa trả lời
-- [ ] Một brand có thể có nhiều shop trên cùng một sàn không?
+- [x] Một brand có thể có nhiều shop trên cùng một sàn không? → Có, linh hoạt. Ví dụ Anker có Anker 1, Anker 2 trên Shopee.

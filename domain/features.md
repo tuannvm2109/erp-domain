@@ -3,7 +3,7 @@
 ## Tiến độ
 - Giai đoạn hiện tại: **3. Làm rõ từng tính năng**
 - Tính năng đang làm rõ: vùng 3 Dữ liệu sàn (`marketplace-data`: F-01, F-02), bước 3–4 (các bước, thông tin)
-- Lần sau bắt đầu từ: Vùng Dữ liệu sàn: tóm tắt vùng để chuyên gia xác nhận, rồi sang vùng 4 Dashboard & báo cáo (`reporting`)
+- Lần sau bắt đầu từ: Chuyên gia xác nhận tóm tắt vùng Dữ liệu sàn; rồi vùng 4 Dashboard & báo cáo (`reporting`): F-06 dashboard chung – ai mở đầu tiên mỗi sáng, cần thấy những số gì
 
 Các giai đoạn: 1. Bức tranh tổng thể → 2. Danh sách tính năng → 3. Làm rõ từng tính năng
 

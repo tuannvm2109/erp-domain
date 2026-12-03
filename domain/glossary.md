@@ -12,9 +12,9 @@ Mỗi khái niệm chỉ có **một** tên trong code. Agent và dev phải dù
 | Trưởng phòng Video | `VideoHead` | Người đứng đầu mảng video, duyệt order media. Có thể là vị trí riêng, hoặc do trưởng phòng Marketing kiêm | Chưa có | Trưởng phòng Content | Tổ chức, Duyệt | Nháp |
 | Kế toán trưởng | `ChiefAccountant` | Người đứng đầu phòng Kế toán; duyệt các việc liên quan tới tiền cùng CFO và CEO | Chưa có | CFO | Tổ chức, Duyệt | Nháp |
 | Quản lý nhóm | `TeamManager` | Cấp quản lý dưới trưởng bộ phận, hiện chỉ có ở phòng Vận hành | Chưa có | Trưởng bộ phận | Tổ chức | Nháp |
-| Brand | `Brand` | Nhãn hiệu mà nhân viên Vận hành phụ trách bán. Mỗi nhân viên phụ trách 1–2 brand. Một brand có 1–3 shop trên các sàn | Anker | Shop (gian hàng) | Vận hành | Nháp |
+| Brand | `Brand` | Nhãn hiệu mà nhân viên Vận hành phụ trách bán. Mỗi nhân viên phụ trách 1–2 brand. Một brand thường có 1–3 shop trên các sàn, có thể nhiều shop trên cùng một sàn | Anker | Shop (gian hàng) | Vận hành | Nháp |
 | B2B (phòng) | `BusinessDevelopment` | Phòng Phát triển kinh doanh: bán sỉ sản phẩm của các nhãn hàng công ty có sang chuỗi bán lẻ | Bán cho Thế Giới Di Động, CellphoneS | Nền tảng B2B của brand (chưa rõ có phải cùng một thứ) | Tổ chức | Nháp |
-| Shop (gian hàng) | `Shop` | Gian hàng của một brand trên một sàn (Shopee, TikTok Shop, Lazada). Một brand có 1–3 shop | Gian hàng Anker trên Shopee | Brand | Dữ liệu sàn | Nháp |
+| Shop (gian hàng) | `Shop` | Gian hàng của một brand trên một sàn (Shopee, TikTok Shop, Lazada). Một brand có thể có nhiều shop, kể cả nhiều shop trên cùng một sàn | Anker có 2 shop trên Shopee: Anker 1, Anker 2 | Brand | Dữ liệu sàn | Nháp |
 | Nền tảng | `SalesChannel` | Nơi một brand được bán: Shopee, Facebook, TikTok Shop, Lazada, B2B, Website bán lẻ. Mỗi brand có 1–3 nền tảng | Chưa có | Sàn thương mại điện tử | Vận hành | Nháp |
 | Thống nhất dữ liệu | `DataReconciliation` | Bước Dev hoặc trưởng phòng thay số nhập tay (nhập từ file Excel khi đồng bộ lỗi) bằng số chuẩn trên dashboard | Chưa có | Đối soát ví (tiền về ví) | Dữ liệu sàn | Nháp |
 | Lỗi đồng bộ | `SyncFailed` | Trạng thái khi lấy dữ liệu từ sàn đã thử lại 3 lần vẫn lỗi; cần người xử lý tay | Shop Anker Shopee bị đăng xuất, 09:00 vẫn lỗi | | Dữ liệu sàn | Nháp |
