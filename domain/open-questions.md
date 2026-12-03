@@ -37,11 +37,12 @@ Sau khi trả lời: cập nhật tài liệu vùng liên quan, rồi chuyển c
 - Câu hỏi: Sau khi có hệ thống mới, (a) hệ thống lấy các file trên DingTalk về để đọc số liệu, (b) hệ thống tự gửi báo cáo/file lên DingTalk để lưu, hay (c) cả hai? DingTalk có tiếp tục là nơi lưu trữ cuối cùng không?
 - Trả lời:
 
-### OQ-005: "B2B" và "Video team" thuộc phòng nào?
+### OQ-005: "Video team" thuộc phòng nào?
+- Đã trả lời một phần (2026-12-03): B2B là phòng Phát triển kinh doanh, bán sỉ sang chuỗi bán lẻ (Thế Giới Di Động, CellphoneS…).
 - Vùng: Tổ chức
 - Người hỏi: agent (phỏng vấn) — 2026-12-03
 - Ngữ cảnh: Khi xếp người dùng cho F-34 và F-03, chuyên gia nhắc "B2B (cả phòng)" và "Video team". Danh sách 10 phòng ban không có hai tên này.
-- Câu hỏi: "B2B" có phải là phòng Phát triển kinh doanh không? "Video team" là một nhóm trong phòng nào (Nội dung, Thiết kế, Marketing…) hay là phòng riêng?
+- Câu hỏi: "Video team" là một nhóm trong phòng nào (Nội dung, Thiết kế, Marketing…) hay là phòng riêng?
 - Trả lời:
 
 ## Đã trả lời

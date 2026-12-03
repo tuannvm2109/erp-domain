@@ -7,7 +7,7 @@ Trạng thái: `Chưa bắt đầu` → `Nháp` → `Đang review` → `Đã ch�
 
 | Vùng | Thư mục | Mô tả ngắn | Trạng thái |
 |---|---|---|---|
-| Tổ chức & phân quyền | `contexts/organization/` | Phòng ban, vai trò, ai phụ trách brand nào, phân quyền theo vai trò | Chưa bắt đầu |
+| Tổ chức & phân quyền | `contexts/organization/` | Phòng ban, vai trò, ai phụ trách brand nào, phân quyền theo vai trò | Nháp |
 | Duyệt dùng chung | `contexts/approval/` | Cơ chế duyệt nhiều cấp dùng chung cho các vùng | Chưa bắt đầu |
 | Dữ liệu sàn | `contexts/marketplace-data/` | Đồng bộ dữ liệu Shopee, TikTok Shop | Chưa bắt đầu |
 | Dashboard & báo cáo | `contexts/reporting/` | Dashboard mọi brand/sàn, so sánh, cảnh báo, tóm tắt sáng, báo cáo tồn kho & B2B | Chưa bắt đầu |

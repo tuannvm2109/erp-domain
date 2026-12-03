@@ -2,8 +2,8 @@
 
 ## Tiến độ
 - Giai đoạn hiện tại: **3. Làm rõ từng tính năng**
-- Tính năng đang làm rõ: vùng 1 Tổ chức & phân quyền (`organization`), bước 1 (câu chuyện thật)
-- Lần sau bắt đầu từ: Hỏi OQ-005 (B2B, Video team thuộc phòng nào), rồi bước 1 của vùng Tổ chức & phân quyền: kể lần gần nhất có người mới vào hoặc chuyển phòng, được giao brand và cấp quyền thế nào
+- Tính năng đang làm rõ: vùng 1 Tổ chức & phân quyền (`organization`), bước 2 (ai tham gia)
+- Lần sau bắt đầu từ: Bước 2 vùng Tổ chức: khi có người mới, trong hệ thống mới ai thêm người đó vào, ai giao brand, ai cấp quyền; "quản lý trực tiếp" là trưởng bộ phận hay Quản lý nhóm; "tài khoản brand" là gì
 
 Các giai đoạn: 1. Bức tranh tổng thể → 2. Danh sách tính năng → 3. Làm rõ từng tính năng
 
