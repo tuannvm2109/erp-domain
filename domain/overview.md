@@ -38,8 +38,20 @@ Khổ nhất:
 - Việc ai người nấy làm, không biết việc của nhau.
 
 ## Vai trò người dùng
+Trước mắt, những người dùng hệ thống là (không có đối tác bên ngoài):
+
 | Vai trò | Là ai | Dùng hệ thống để làm gì |
 |---|---|---|
+| CEO | Chưa có | Chưa có |
+| CFO | Chưa có | Chưa có |
+| Giám đốc B2B | Chưa có | Chưa có |
+| Giám đốc vận hành | Chưa có | Chưa có |
+| Trưởng phòng Marketing | Chưa có | Chưa có |
+| Nhân sự | Chưa có | Chưa có |
+| Chăm sóc khách hàng | Chưa có | Chưa có |
+
+## Ngôn ngữ
+Hệ thống có 3 ngôn ngữ: tiếng Việt, tiếng Anh, tiếng Trung. Tiếng Anh là bản gốc, dịch sang hai ngôn ngữ còn lại.
 
 ## Thành công trông như thế nào
 _(Sau 3 tháng điều gì khác đi)_
