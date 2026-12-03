@@ -29,3 +29,21 @@ Phác từ giao diện tham khảo, chưa có định nghĩa:
 - Khóa học bắt buộc
 - Góc của tôi
 - Sự kiện (VD: "Sự kiện ra mắt dòng phục hồi")
+
+Nêu trong danh sách tính năng (2026-12-03), chưa có định nghĩa:
+
+- Shop / gian hàng (khác Brand thế nào? 1 brand có mấy shop?)
+- Soi shop
+- Hiểu shop mỗi ngày
+- Target tháng (có phải giống "Mục tiêu" ở trên?)
+- GMV Max, chiến dịch GMV Max
+- ROAS
+- Live, Video, Affiliate (trong dữ liệu Shopee)
+- Tiền về ví, đối soát ví
+- Nhịp vận hành
+- Order media, lịch quay
+- Chế độ Tư vấn
+- SOP, chính sách brand, phí sàn
+- Ngân sách phòng ban, đề nghị thanh toán, tạm ứng
+- Phiếu nhập/xuất, đơn mua hàng, trả hàng
+- Eroc
