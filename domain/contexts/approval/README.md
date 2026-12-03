@@ -22,10 +22,27 @@ Chưa có
 Chưa có
 
 ## 4. Vòng đời / trạng thái
-Chưa có
+Chưa có danh sách tình trạng đầy đủ. Đã biết:
+
+- **Duyệt lần lượt:** người sau chỉ duyệt khi người trước đã duyệt (QT-02).
+- **Trả về:** người duyệt không đồng ý thì trả về bước duyệt ngay trước đó, để bước đó xem lại và trình duyệt lại (QT-03).
 
 ## 5. Quy tắc nghiệp vụ
-Chưa có
+Chuyên gia yêu cầu làm quy trình duyệt cơ bản trước, chưa cần theo đúng quy trình DingTalk hiện tại.
+
+### QT-01: Việc liên quan phòng nào thì trưởng phòng đó duyệt
+- **Khi:** có một thứ cần duyệt.
+- **Nếu:** nó liên quan tới một phòng ban.
+- **Thì:** trưởng bộ phận của phòng đó duyệt.
+- **Ví dụ:** một bài viết của phòng Marketing do trưởng phòng Marketing duyệt. Một phiếu xuất kho do trưởng phòng Kho duyệt.
+- **Ngoại lệ:** việc liên quan tới tiền theo QT-02. Bài viết, media, ads: quản lý có thể cấp quyền cho nhân viên tự duyệt (xem bảng ở mục 1). Chưa rõ: việc liên quan nhiều phòng thì sao.
+
+### QT-02: Việc liên quan tới tiền thì Kế toán trưởng → CFO → CEO duyệt
+- **Khi:** có một thứ cần duyệt liên quan tới tiền (đề nghị thanh toán, tạm ứng…).
+- **Thì:** duyệt lần lượt: Kế toán trưởng → CFO → CEO. Người sau chỉ duyệt khi người trước đã duyệt. Khoản nhỏ cũng phải qua đủ 3 người.
+- **Ví dụ:** một nhân viên Marketing đề nghị thanh toán 500.000đ tiền thuê studio quay. Kế toán trưởng duyệt xong mới tới CFO, CFO duyệt xong mới tới CEO. Dù chỉ 500.000đ vẫn phải qua đủ 3 người.
+- **Chưa rõ:** có cần trưởng phòng của người đề nghị duyệt trước Kế toán trưởng không.
+
 ### QT-03: Không đồng ý thì trả về bước trước để trình lại
 - **Khi:** người duyệt ở một bước không đồng ý.
 - **Thì:** giấy tờ được trả về bước duyệt ngay trước đó, để bước đó xem lại và trình duyệt lại.
