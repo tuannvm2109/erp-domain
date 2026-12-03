@@ -2,8 +2,8 @@
 
 ## Tiến độ
 - Giai đoạn hiện tại: **3. Làm rõ từng tính năng**
-- Tính năng đang làm rõ: vùng 1 Tổ chức & phân quyền (`organization`), bước 10–11 (liên quan, số liệu)
-- Lần sau bắt đầu từ: Vùng Tổ chức: tóm tắt vùng cho chuyên gia xác nhận, rồi sang vùng 2 Duyệt dùng chung
+- Tính năng đang làm rõ: vùng 2 Duyệt dùng chung (`approval`), bước 1 (câu chuyện thật). Vùng 1 Tổ chức đã xong bản Nháp
+- Lần sau bắt đầu từ: Vùng Duyệt: hỏi OQ-002 (các loại giấy tờ có duyệt cùng một kiểu không), rồi kể lần gần nhất có một thứ phải duyệt
 
 Các giai đoạn: 1. Bức tranh tổng thể → 2. Danh sách tính năng → 3. Làm rõ từng tính năng
 

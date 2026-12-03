@@ -1,6 +1,6 @@
 # Tổ chức & phân quyền
 
-> Trạng thái: Nháp (đang phỏng vấn) | Người cung cấp: chuyên gia nghiệp vụ (người phụ trách triển khai) | Cập nhật: 2026-12-03
+> Trạng thái: Nháp (đã đủ 11 bước, chuyên gia xác nhận tóm tắt 2026-12-03) | Người cung cấp: chuyên gia nghiệp vụ (người phụ trách triển khai) | Cập nhật: 2026-12-03
 
 ## 1. Mục đích
 Vùng này ghi lại công ty có những phòng ban, vai trò nào, ai phụ trách brand nào, và ai được xem/làm gì trong hệ thống. Các vùng khác dựa vào đây để biết "ai được xem gì". Cơ cấu tổ chức: xem `domain/overview.md`.
