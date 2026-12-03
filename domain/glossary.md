@@ -20,7 +20,7 @@ Mỗi khái niệm chỉ có **một** tên trong code. Agent và dev phải dù
 | Lỗi đồng bộ | `SyncFailed` | Trạng thái khi lấy dữ liệu từ sàn đã thử lại 3 lần vẫn lỗi; cần người xử lý tay | Shop Anker Shopee bị đăng xuất, 09:00 vẫn lỗi | | Dữ liệu sàn | Nháp |
 
 | GMV | `gmv` | Doanh số theo số liệu sàn; hiện báo cáo dùng làm "Revenue". Sau này đổi sang NMV | Tổng 8 brand Shopee ngày 01/12/2026: 2,12 tỷ | NMV | Dashboard & báo cáo | Nháp |
-| NMV | `nmv` | Chỉ số sẽ thay GMV khi lấy dữ liệu qua API. Công thức: Chưa có | Chưa có | GMV | Dashboard & báo cáo | Nháp |
+| NMV | `nmv` | Số tiền thực nhận trên mỗi đơn hàng: tiền về tài khoản công ty sau khi đã trừ mọi chi phí. Sẽ thay GMV khi lấy dữ liệu qua API | Chưa có | GMV; Tiền về ví (chưa rõ có phải cùng một thứ) | Dashboard & báo cáo | Nháp |
 | MTD | `mtd` | Cộng dồn từ ngày 1 của tháng tới ngày báo cáo | Anker MTD tháng 12 (ngày 01/12): 268 triệu | | Dashboard & báo cáo | Nháp |
 | ROAS | `roas` | Doanh số từ quảng cáo chia chi phí quảng cáo | Anker 01/12: 26,92x | | Dashboard & báo cáo | Nháp |
 | % GMV từ quảng cáo | `gmvAdsShare` | Phần doanh số đến từ quảng cáo | Havit MTD 01/12: 98,70% | | Dashboard & báo cáo | Nháp |
@@ -31,6 +31,8 @@ Mỗi khái niệm chỉ có **một** tên trong code. Agent và dev phải dù
 | Vấn đề cấu trúc | `Structural` | Loại cảnh báo theo xu hướng, tối đa Vàng, hạn thứ Hai tuần sau | R6 phụ thuộc quảng cáo | Sự cố | Dashboard & báo cáo | Nháp |
 | Ngưỡng nhỏ | `materialityThreshold` | 10 triệu/ngày; shop dưới mức này chỉ có cảnh báo tham khảo | Liby 1,9 triệu/ngày | | Dashboard & báo cáo | Nháp |
 | Thiệt hại ước tính/ngày | `estimatedImpactPerDay` | Tiền ước mất mỗi ngày do một vấn đề; dùng xếp thứ tự việc | Anker R3: 60,3 triệu/ngày | | Dashboard & báo cáo | Nháp |
+| GMV Max | `gmvMax` | Hình thức quảng cáo của TikTok Shop, gồm cả quảng cáo sản phẩm (product ad) và quảng cáo video (video ad). Shopee không có quảng cáo video | Chưa có | Quảng cáo Shopee | Dữ liệu sàn, Dashboard & báo cáo | Nháp |
+| Người phụ trách shop | `shopOwner` | Nhân viên Vận hành phụ trách brand/shop đó; người xử lý phần lớn cảnh báo | Chưa có | Người phụ trách kênh | Dashboard & báo cáo | Nháp |
 
 ## Thuật ngữ cần chuyên gia định nghĩa
 
@@ -57,7 +59,7 @@ Nêu trong danh sách tính năng (2026-12-03), chưa có định nghĩa:
 - Soi shop
 - Hiểu shop mỗi ngày
 - Target tháng (có phải giống "Mục tiêu" ở trên?)
-- GMV Max, chiến dịch GMV Max
+- Chiến dịch GMV Max (cách quản lý chiến dịch)
 - Live, Video, Affiliate (trong dữ liệu Shopee)
 - Tiền về ví, đối soát ví
 - Nhịp vận hành

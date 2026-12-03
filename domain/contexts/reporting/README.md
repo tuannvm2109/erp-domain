@@ -17,7 +17,9 @@ Chuyên gia muốn hệ thống không chỉ hiện chỉ số cơ bản sàn đ
 | Tiếng Việt | Tên trong code | Định nghĩa | Ví dụ thật | Dễ nhầm với |
 |---|---|---|---|---|
 | GMV | `gmv` | Doanh số theo số liệu sàn. Hiện báo cáo dùng GMV làm "Revenue" (doanh thu) | Tổng 8 brand ngày 01/12: 2,12 tỷ | NMV |
-| NMV | `nmv` | Chỉ số sẽ thay GMV sau này. Công thức: Chưa có | Chưa có | GMV |
+| NMV | `nmv` | Số tiền thực nhận trên mỗi đơn hàng: tiền về tài khoản công ty sau khi đã trừ mọi chi phí. Sẽ thay GMV khi lấy dữ liệu qua API | Chưa có | GMV |
+| Người phụ trách shop | `shopOwner` | Nhân viên Vận hành phụ trách brand/shop đó | Chưa có | Người phụ trách kênh |
+| GMV Max | `gmvMax` | Quảng cáo TikTok Shop gồm cả quảng cáo sản phẩm và quảng cáo video | Chưa có | Quảng cáo Shopee (không có video) |
 | MTD (từ đầu tháng) | `mtd` | Cộng dồn từ ngày 1 của tháng tới ngày báo cáo | MTD tháng 12 ngày 01/12 của Anker: 268 triệu | |
 | ROAS | `roas` | Doanh số từ quảng cáo chia chi phí quảng cáo | Anker 01/12: 26,92x | |
 | Chi phí quảng cáo | `adsCost` | Tiền chạy quảng cáo trong kỳ | Anker 01/12: 7,4 triệu | |
@@ -165,7 +167,17 @@ Chuyển mức: Vàng lặp 2 ngày liền thì lên Đỏ (QT-07). Trạng thá
 
 ### QT-13: Hiện dùng GMV, sau chuyển sang NMV
 - **Thì:** hiện các chỉ số doanh số dùng GMV, vì công cụ lấy dữ liệu hiện chỉ lấy được GMV. Sau này, khi lấy qua kết nối chính thức (API), đổi công thức để mọi chỉ số tính theo NMV.
-- **Ví dụ:** Chưa có (cần công thức NMV).
+- **NMV là:** số tiền thực nhận trên mỗi đơn, tức tiền về tài khoản công ty sau khi trừ mọi chi phí.
+- **Ví dụ (giả định):** đơn Anker GMV 1.000.000đ, sàn trừ các khoản phí và voucher tổng 180.000đ, công ty nhận về 820.000đ → NMV của đơn là 820.000đ.
+- **Chưa rõ:** "mọi chi phí" gồm những khoản nào; có trừ chi phí quảng cáo không; NMV có phải là "tiền về ví" không.
+
+### QT-14: Chỉ số chung cho mọi sàn và chỉ số riêng từng sàn
+- **Thì:** TikTok Shop có chỉ số tương đồng Shopee nên áp dụng chung bộ quy tắc cảnh báo. Nhưng hoạt động quảng cáo hai sàn khác nhau, nên tách:
+  - **Chỉ số chung** (mọi sàn): NMV, GMV, đơn hàng, tổng chi phí đầu tư quảng cáo trên toàn kênh.
+  - **Chỉ số chuyên sâu riêng từng sàn:** quảng cáo, affiliate, v.v.
+- **Ví dụ:** Shopee không có quảng cáo video, nên không có chỉ số video ad. TikTok có GMV Max gồm cả quảng cáo sản phẩm và quảng cáo video, nên chỉ số quảng cáo TikTok tách riêng.
+- **Ghi chú:** hiện công cụ chưa lấy dữ liệu TikTok (đã từng lấy). Bộ chỉ số và ngưỡng hiện tại do chuyên gia dùng Claude phân tích dữ liệu để xây.
+- **Chưa rõ:** danh sách đầy đủ chỉ số riêng của mỗi sàn; ngưỡng cảnh báo cho TikTok có giống Shopee không.
 
 ## 6. Vai trò và quyền
 Ai cũng xem được báo cáo bán hàng của mọi brand (vùng Tổ chức, QT-04). Người xử lý cảnh báo: xem QT-05. Còn lại: Chưa có.
@@ -214,12 +226,13 @@ Chỉ số trong bảng: doanh số, số đơn, khách vào, người mua, lư�
 Đơn vị: VND; M = triệu, B = tỷ. Ngôn ngữ báo cáo mẫu: tiếng Anh.
 
 ## 10. Câu hỏi chưa trả lời
-- [ ] Công thức NMV là gì (trừ những gì khỏi GMV)?
+- [x] Công thức NMV là gì? → Số tiền thực nhận trên mỗi đơn, sau khi trừ mọi chi phí (QT-13). Còn chưa rõ các khoản trừ.
 - [ ] Dự báo doanh số tháng tính thế nào? (Ngày 01/12: 53,53 tỷ, "tăng 11,3% so với tháng trước", trùng với mức tăng doanh số ngày.)
 - [ ] R6: ngưỡng 92% dùng làm gì, khi bảng ngưỡng ghi R6 không có mức Đỏ?
-- [ ] "Người phụ trách shop", "người phụ trách kênh", "người phụ trách dữ liệu" là ai trong công ty (nhân viên Vận hành phụ trách brand? Quản lý nhóm?).
+- [x] "Người phụ trách shop" là ai? → Nhân viên Vận hành phụ trách brand đó.
+- [ ] "Người phụ trách kênh" (Live, Video, Affiliate) và "người phụ trách dữ liệu" (cảnh báo DATA) là ai?
 - [ ] Ai được sửa bộ ngưỡng cảnh báo?
 - [ ] F-07 ghi "so với hôm qua", nhưng báo cáo mẫu so với cùng ngày tháng trước và trung vị cùng thứ. Có cần thêm so với hôm qua không?
 - [ ] Cảnh báo có cần trạng thái xử lý (đã nhận, đã xử lý, quá hạn) không?
-- [ ] TikTok Shop có báo cáo tương tự không, quy tắc có giống không?
+- [x] TikTok Shop có báo cáo tương tự không? → Có, dùng bộ quy tắc chung; tách chỉ số riêng (QT-14).
 - [ ] Ai mở dashboard đầu tiên mỗi sáng; báo cáo có gửi đi đâu (Zalo, DingTalk) không.

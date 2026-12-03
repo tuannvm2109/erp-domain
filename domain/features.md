@@ -3,7 +3,7 @@
 ## Tiến độ
 - Giai đoạn hiện tại: **3. Làm rõ từng tính năng**
 - Tính năng đang làm rõ: vùng 4 Dashboard & báo cáo (`reporting`: F-04 đến F-09, F-34); vùng 3 Dữ liệu sàn đã tóm tắt, chờ chuyên gia xác nhận
-- Lần sau bắt đầu từ: Vùng Dashboard & báo cáo: công thức NMV; "người phụ trách shop/kênh" là ai; rồi các câu ở mục 10 của `contexts/reporting/README.md`
+- Lần sau bắt đầu từ: Vùng Dashboard & báo cáo: NMV trừ những khoản nào (có trừ quảng cáo không); người phụ trách kênh và người phụ trách dữ liệu là ai; rồi mục 10 của `contexts/reporting/README.md`
 
 Các giai đoạn: 1. Bức tranh tổng thể → 2. Danh sách tính năng → 3. Làm rõ từng tính năng
 
