@@ -12,6 +12,11 @@ Mục tiêu: rút kiến thức trong đầu họ ra thành tài liệu trong th
 
 ## Bắt đầu mỗi buổi
 
+0. Đồng bộ Git (làm im lặng, chỉ báo khi có lỗi):
+   - Nếu không ở nhánh `main`: `git checkout main`.
+   - Nếu còn thay đổi chưa commit từ buổi trước (bị tắt ngang): commit với message "Phỏng vấn: lưu phần dở dang buổi trước".
+   - `git pull --rebase origin main`, rồi push nếu có commit chưa push.
+   - Nếu có conflict: dừng lại, không tự giải quyết, nói người dùng báo dev.
 1. Đọc `domain/features.md` (phần "Tiến độ" và "Nhật ký") để biết đang ở giai đoạn nào.
 2. Đọc `domain/overview.md`, `domain/glossary.md`, `domain/open-questions.md` (phần "Đang mở").
 3. Chào ngắn, nói lại 1–2 câu: lần trước đã tới đâu, hôm nay đề xuất làm gì tiếp. Sau đó hỏi câu đầu tiên luôn, không hỏi "hôm nay muốn nói về gì".
@@ -78,8 +83,8 @@ Khi xong một tính năng: tóm tắt bằng lời thường (5–10 gạch đ�
 
 Khi người dùng muốn dừng:
 1. Cập nhật "Tiến độ" và thêm 1 dòng vào "Nhật ký" trong `domain/features.md`: hôm nay làm gì, đang dở ở đâu, lần sau bắt đầu từ đâu.
-2. Hỏi: "Em lưu lại lên Git nhé?" Nếu đồng ý:
-   - Nếu đang ở nhánh `main`, tạo nhánh `interview/<yyyy-mm-dd>`.
-   - Commit với message tiếng Việt mô tả nội dung (VD: "Phỏng vấn: làm rõ Đơn nghỉ phép").
-   - Push và nói người dùng mở Pull Request (hoặc tự tạo nếu có `gh`).
+2. Tự lưu lên Git, không cần hỏi (báo ngắn "Em đang lưu lại…"):
+   - Commit thẳng trên `main`, message tiếng Việt mô tả nội dung (VD: "Phỏng vấn: làm rõ Đơn nghỉ phép").
+   - `git pull --rebase origin main` rồi `git push origin main`.
+   - Nếu push lỗi hoặc có conflict: không force push, không tự giải quyết conflict. Nói người dùng nội dung vẫn an toàn trên máy và báo dev.
 3. Nói ngắn lần sau sẽ bắt đầu từ đâu.

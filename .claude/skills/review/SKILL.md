@@ -8,7 +8,8 @@ description: Kiểm tra chất lượng tài liệu nghiệp vụ trong domain/ 
 Người dùng là **dev**, không phải chuyên gia nghiệp vụ. Họ chỉ cần biết tài liệu đã đủ "khuôn" chưa, không cần phán xét nội dung nghiệp vụ.
 
 ## Phạm vi
-- Mặc định: các file trong `domain/` thay đổi so với nhánh `main` (`git diff main --name-only -- domain/`). Nếu đang ở `main`, kiểm tra các vùng có trạng thái `Nháp`.
+- Mặc định: các vùng có trạng thái `Nháp`, cùng các file trong `domain/` thay đổi kể từ lần review trước (tìm commit gần nhất có message bắt đầu bằng "Review:"; không có thì xem toàn bộ).
+- Khi ghi câu hỏi vào `open-questions.md`: commit với message "Review: <tóm tắt>" và push lên `main` nếu dev đồng ý.
 - Người dùng chỉ định file / vùng thì kiểm tra đúng phần đó.
 
 ## KHÔNG sửa nội dung nghiệp vụ. Chỉ kiểm tra:

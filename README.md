@@ -29,18 +29,19 @@ domain/
 2. Cài extension **Claude Code** và đăng nhập tài khoản Claude của anh/chị.
 
 **Mỗi buổi phỏng vấn**
-1. `git checkout main && git pull`
-2. Mở Claude Code, gõ `/interview`.
-3. Trả lời câu hỏi. Agent tự dẫn dắt, tự nhớ lần trước đã tới đâu, tự ghi vào file.
-4. Khi muốn dừng, nói "dừng ở đây". Agent sẽ lưu tiến độ và hỏi có đẩy lên Git không. Đồng ý → agent tạo nhánh, commit, push. Sau đó mở Pull Request trên GitHub.
+1. Mở Claude Code trong thư mục repo, gõ `/interview`. Agent tự lấy bản mới nhất từ GitHub.
+2. Trả lời câu hỏi. Agent tự dẫn dắt, tự nhớ lần trước đã tới đâu, tự ghi vào file.
+3. Khi muốn dừng, nói "dừng ở đây". Agent lưu tiến độ và tự đẩy lên GitHub.
+
+Lỡ tắt ngang giữa chừng cũng không sao: nội dung đã được ghi trên máy, buổi sau agent sẽ tự lưu nốt.
 
 Agent phỏng vấn theo 3 giai đoạn: **1. Bức tranh tổng thể** → **2. Danh sách tính năng** → **3. Làm rõ từng tính năng** (từ câu chuyện thật, tới các bước, thông tin, tình trạng, ngoại lệ, quyền…).
 
 ## Dành cho dev
 
-1. Nhận Pull Request từ chuyên gia.
-2. Checkout nhánh đó, mở Claude Code, gõ `/review`.
-3. Tài liệu đủ dùng → merge. Chưa đủ → để agent ghi câu hỏi vào `open-questions.md`, merge, rồi báo chuyên gia. Lần `/interview` sau agent sẽ hỏi các câu đó trước.
+1. Phỏng vấn được push thẳng lên `main`. Xem các commit mới: `git pull && git log --oneline`.
+2. Mở Claude Code, gõ `/review` (VD: "review các thay đổi từ commit abc123").
+3. Chưa đủ → để agent ghi câu hỏi vào `open-questions.md`, commit, push. Lần `/interview` sau agent sẽ hỏi chuyên gia các câu đó trước.
 
 Dev chỉ kiểm tra **khuôn** (đủ mục, có ví dụ, không mâu thuẫn), không cần phán xét **nội dung** nghiệp vụ.
 

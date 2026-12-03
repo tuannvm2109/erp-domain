@@ -26,4 +26,6 @@
 - Quy tắc nghiệp vụ (QT-xx) là nguồn cho test: mỗi ví dụ trong quy tắc nên thành ít nhất một test case.
 
 ## Git
-- Không commit thẳng lên `main`. Tạo nhánh (`interview/<ngày>`, `review/<ngày>`…) và mở Pull Request.
+- Chế độ Phỏng vấn: commit và push thẳng lên `main` (theo skill `interview`). Dev review sau theo lịch sử commit.
+- Các chế độ khác: chỉ commit/push khi người dùng yêu cầu.
+- Không bao giờ force push, không viết lại lịch sử của `main`.
