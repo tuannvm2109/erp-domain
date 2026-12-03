@@ -19,6 +19,19 @@ Mỗi khái niệm chỉ có **một** tên trong code. Agent và dev phải dù
 | Thống nhất dữ liệu | `DataReconciliation` | Bước Dev hoặc trưởng phòng thay số nhập tay (nhập từ file Excel khi đồng bộ lỗi) bằng số chuẩn trên dashboard | Chưa có | Đối soát ví (tiền về ví) | Dữ liệu sàn | Nháp |
 | Lỗi đồng bộ | `SyncFailed` | Trạng thái khi lấy dữ liệu từ sàn đã thử lại 3 lần vẫn lỗi; cần người xử lý tay | Shop Anker Shopee bị đăng xuất, 09:00 vẫn lỗi | | Dữ liệu sàn | Nháp |
 
+| GMV | `gmv` | Doanh số theo số liệu sàn; hiện báo cáo dùng làm "Revenue". Sau này đổi sang NMV | Tổng 8 brand Shopee ngày 01/12/2026: 2,12 tỷ | NMV | Dashboard & báo cáo | Nháp |
+| NMV | `nmv` | Chỉ số sẽ thay GMV khi lấy dữ liệu qua API. Công thức: Chưa có | Chưa có | GMV | Dashboard & báo cáo | Nháp |
+| MTD | `mtd` | Cộng dồn từ ngày 1 của tháng tới ngày báo cáo | Anker MTD tháng 12 (ngày 01/12): 268 triệu | | Dashboard & báo cáo | Nháp |
+| ROAS | `roas` | Doanh số từ quảng cáo chia chi phí quảng cáo | Anker 01/12: 26,92x | | Dashboard & báo cáo | Nháp |
+| % GMV từ quảng cáo | `gmvAdsShare` | Phần doanh số đến từ quảng cáo | Havit MTD 01/12: 98,70% | | Dashboard & báo cáo | Nháp |
+| Mốc so sánh | `baseline` | Trung vị cùng thứ trong tuần của 4 tuần trước, bỏ ngày sale | Anker 01/12: 166 triệu | Cùng ngày tháng trước | Dashboard & báo cáo | Nháp |
+| Ngày sale | `SaleDay` | Ngày đôi (1.1 … 12.12) cộng 1 ngày trước và 1 ngày sau | 10/11, 11/11, 12/11 | | Dashboard & báo cáo | Nháp |
+| Cảnh báo | `Alert` | Báo một chỉ số của shop vượt ngưỡng (R1–R10, DATA); mức Đỏ/Vàng/Cần kiểm tra/Tham khảo | 20261201-ANKER-R3 | | Dashboard & báo cáo | Nháp |
+| Sự cố | `Incident` | Loại cảnh báo theo ngày, có thể lên Đỏ, hạn 12:00 | R1 doanh số ngày giảm | Vấn đề cấu trúc | Dashboard & báo cáo | Nháp |
+| Vấn đề cấu trúc | `Structural` | Loại cảnh báo theo xu hướng, tối đa Vàng, hạn thứ Hai tuần sau | R6 phụ thuộc quảng cáo | Sự cố | Dashboard & báo cáo | Nháp |
+| Ngưỡng nhỏ | `materialityThreshold` | 10 triệu/ngày; shop dưới mức này chỉ có cảnh báo tham khảo | Liby 1,9 triệu/ngày | | Dashboard & báo cáo | Nháp |
+| Thiệt hại ước tính/ngày | `estimatedImpactPerDay` | Tiền ước mất mỗi ngày do một vấn đề; dùng xếp thứ tự việc | Anker R3: 60,3 triệu/ngày | | Dashboard & báo cáo | Nháp |
+
 ## Thuật ngữ cần chuyên gia định nghĩa
 
 Phác từ giao diện tham khảo, chưa có định nghĩa:
@@ -45,7 +58,6 @@ Nêu trong danh sách tính năng (2026-12-03), chưa có định nghĩa:
 - Hiểu shop mỗi ngày
 - Target tháng (có phải giống "Mục tiêu" ở trên?)
 - GMV Max, chiến dịch GMV Max
-- ROAS
 - Live, Video, Affiliate (trong dữ liệu Shopee)
 - Tiền về ví, đối soát ví
 - Nhịp vận hành
