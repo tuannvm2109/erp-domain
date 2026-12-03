@@ -28,16 +28,30 @@ Cách lấy dữ liệu (chuyên gia quyết định):
 Các loại dữ liệu khác của F-01 (sản phẩm, quảng cáo, Live, Video, Affiliate, hoàn/huỷ, tiền về ví) và F-02: Chưa có chi tiết.
 
 ## 4. Vòng đời / trạng thái
-Chưa có
+Trạng thái của một lần đồng bộ (theo lời chuyên gia):
+- **Đang đồng bộ**
+- **Thành công**
+- **Đang thử lại**: lần trước lỗi, chờ 30 phút để thử lại.
+- **Lỗi đồng bộ**: đã thử lại 2–3 lần vẫn lỗi; cần người xử lý tay.
+
+Tên chính xác của các trạng thái: Chưa có.
 
 ## 5. Quy tắc nghiệp vụ
 ### QT-01: Đồng bộ mỗi sáng 07:30, có nút cập nhật khi cần
 - **Thì:** mỗi ngày dữ liệu sàn được lấy về một lần vào 07:30 sáng, trước giờ đi làm. Khi đang dùng, người dùng bấm nút cập nhật để lấy dữ liệu mới nhất ngay lúc đó.
-- **Ví dụ:** 07:30 sáng 03/12 hệ thống lấy dữ liệu về; đầu giờ làm mọi người xem được kết quả trọn ngày 02/12. 14:00 cùng ngày, nhân viên Vận hành bấm cập nhật để xem đơn hàng sáng nay của shop Anker trên Shopee.
+- **Ví dụ:** 07:30 sáng 03/12 hệ thống lấy dữ liệu về; đầu giờ làm mọi người xem được kết quả trọn ngày 02/12. 14:00 cùng ngày, Quản lý nhóm Vận hành bấm cập nhật để xem đơn hàng sáng nay của shop Anker trên Shopee.
 - **Ghi chú:** nút cập nhật cần lấy dữ liệu qua kết nối chính thức của sàn (API). Cách hiện tại (tự đăng nhập từng shop) chỉ lấy mỗi ngày một lần.
-- **Chưa rõ:** ai được bấm cập nhật; có giới hạn số lần bấm không.
+- **Ai được bấm cập nhật:** chỉ cấp quản lý (Quản lý nhóm, trưởng bộ phận) và Ban Giám đốc. Nhân viên thường không bấm được.
+- **Chưa rõ:** có giới hạn số lần bấm không.
+
+### QT-02: Đồng bộ lỗi thì thử lại, quá số lần thì báo lỗi để xử lý tay
+- **Khi:** lần đồng bộ 07:30 bị lỗi (ví dụ shop bị đăng xuất, sàn bị lỗi).
+- **Thì:** hệ thống tự thử lại sau 30 phút, tối đa 2–3 lần. Nếu vẫn lỗi, hệ thống ghi trạng thái **Lỗi đồng bộ** để người phụ trách vào xử lý tay.
+- **Ví dụ:** 07:30 sáng 03/12, shop Anker trên Shopee bị đăng xuất nên đồng bộ lỗi. 08:00 thử lại lần 1, lỗi. 08:30 thử lại lần 2, lỗi. 09:00 thử lại lần 3, vẫn lỗi → shop Anker Shopee hiện "Lỗi đồng bộ", người phụ trách đăng nhập lại shop và cho đồng bộ lại bằng tay.
+- **Chưa rõ:** thử lại 2 hay 3 lần (chuyên gia nói "khoảng 2–3 lần"); ai là người xử lý tay và ai được báo; trong lúc lỗi, báo cáo hiển thị thế nào.
 
 ## 6. Vai trò và quyền
+Bấm nút cập nhật: cấp quản lý và Ban Giám đốc (QT-01).
 Dữ liệu đồng bộ chỉ Dev và CEO sửa được (xem `contexts/organization/README.md`, QT-07). Ai cũng xem được báo cáo bán hàng của mọi brand (QT-04 vùng Tổ chức).
 
 ## 7. Thông báo
