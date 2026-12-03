@@ -2,8 +2,8 @@
 
 ## Tiến độ
 - Giai đoạn hiện tại: **3. Làm rõ từng tính năng**
-- Tính năng đang làm rõ: vùng 1 Tổ chức & phân quyền (`organization`), bước 5–6 (tình trạng, ngoại lệ)
-- Lần sau bắt đầu từ: Vùng Tổ chức: tài khoản người nghỉ việc khoá hay xoá; khi chuyển phòng quyền cũ giữ bao lâu, ai tắt
+- Tính năng đang làm rõ: vùng 1 Tổ chức & phân quyền (`organization`), bước 7–8 (con số, quyền)
+- Lần sau bắt đầu từ: Vùng Tổ chức: QT-03 tính 30 ngày từ đâu, gia hạn bao lâu, hết hạn có tự tắt; rồi hỏi phạm vi xem dữ liệu của từng vai trò (CEO, trưởng bộ phận, Quản lý nhóm, nhân viên)
 
 Các giai đoạn: 1. Bức tranh tổng thể → 2. Danh sách tính năng → 3. Làm rõ từng tính năng
 
