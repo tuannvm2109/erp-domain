@@ -3,7 +3,7 @@
 ## Tiến độ
 - Giai đoạn hiện tại: **2. Danh sách tính năng**
 - Tính năng đang làm rõ: _chưa có_
-- Lần sau bắt đầu từ: Giai đoạn 2, bước 3 (ai dùng, mức ưu tiên). Đã xong F-01 đến F-30 và F-34. Câu tiếp theo: xếp ưu tiên F-31, F-32, F-33, F-35, F-36, F-37
+- Lần sau bắt đầu từ: Giai đoạn 2, bước 4 (gom tính năng thành vùng nghiệp vụ). Đã xếp ưu tiên đủ 37 tính năng. Câu tiếp theo: đề xuất cách gom vùng cho chuyên gia duyệt
 
 Các giai đoạn: 1. Bức tranh tổng thể → 2. Danh sách tính năng → 3. Làm rõ từng tính năng
 
@@ -44,13 +44,13 @@ Trạng thái: `Chưa làm` → `Đang làm` → `Nháp` → `Đã chốt`
 | F-28 | Chưa có | Chạy trên server riêng của Eroc, backup hằng ngày | Chưa có (người dùng xếp nhóm: Hạ tầng và bảo mật) | Người được phỏng vấn phụ trách triển khai | Nên có | Chưa làm |
 | F-29 | Chưa có | Tài khoản và mật khẩu shop chuyển vào kho mật khẩu, không để trong Google Sheet | Chưa có (người dùng xếp nhóm: Hạ tầng và bảo mật) | Người được phỏng vấn phụ trách triển khai | Nên có | Chưa làm |
 | F-30 | Chưa có | Chi phí AI có đặt trần hằng tháng | Chưa có (người dùng xếp nhóm: Hạ tầng và bảo mật) | Người được phỏng vấn phụ trách triển khai; quản lý và Kế toán dùng | Nên có | Chưa làm |
-| F-31 | Chưa có | Lưu link ấn phẩm truyền thông, video… theo từng loại tài liệu | Chưa có | Chưa có | Chưa có | Chưa làm |
-| F-32 | Chưa có | Tạo nhanh văn bản lặp đi lặp lại theo biểu mẫu có sẵn | Chưa có | Chưa có | Chưa có | Chưa làm |
-| F-33 | Chưa có | Kết nối phần mềm kế toán MISA | Chưa có | Chưa có | Chưa có | Chưa làm |
+| F-31 | Chưa có | Lưu link ấn phẩm truyền thông, video… theo từng loại tài liệu | Chưa có | Chưa có | Phải có | Chưa làm |
+| F-32 | Chưa có | Tạo nhanh văn bản lặp đi lặp lại theo biểu mẫu có sẵn | Chưa có | Chưa có | Phải có | Chưa làm |
+| F-33 | Chưa có | Kết nối phần mềm kế toán MISA | Chưa có | Chưa có | Để sau | Chưa làm |
 | F-34 | Chưa có | Báo cáo tồn kho và báo cáo B2B | Chưa có | B2B (cả phòng), Vận hành, Chuỗi cung ứng, Kế toán | Nên có | Chưa làm |
-| F-35 | Chưa có | Kết nối với DingTalk, phần mềm kho của Seven Seas (7Smarine, bên cho công ty thuê kho), và nếu được thì Lark (của ByteDance), vì dữ liệu đang nằm nhiều nơi | Chưa có | Chưa có | Chưa có | Chưa làm |
-| F-36 | Chưa có | Đào tạo: onboarding nhân viên mới, khoá học bắt buộc | Chưa có | Chưa có | Chưa có | Chưa làm |
-| F-37 | Chưa có | Trao đổi nội bộ: bảng tin, nhắn tin trong hệ thống | Chưa có | Chưa có | Chưa có | Chưa làm |
+| F-35 | Chưa có | Kết nối với DingTalk, phần mềm kho của Seven Seas (7Smarine, bên cho công ty thuê kho), và nếu được thì Lark (của ByteDance), vì dữ liệu đang nằm nhiều nơi | Chưa có | Chưa có | Để sau | Chưa làm |
+| F-36 | Chưa có | Đào tạo: onboarding nhân viên mới, khoá học bắt buộc | Chưa có | Chưa có | Để sau | Chưa làm |
+| F-37 | Chưa có | Trao đổi nội bộ: bảng tin, nhắn tin trong hệ thống | Chưa có | Chưa có | Để sau | Chưa làm |
 
 ## Danh sách người dùng kể (Giai đoạn 2, bước 1)
 
