@@ -28,6 +28,12 @@ Khoảng 70 người. Ban Giám đốc điều phối trực tiếp 10 phòng ba
 9. Kho (Warehouse)
 10. Chăm sóc khách hàng (Customer Service)
 
+Mỗi phòng có 1 trưởng bộ phận. Riêng phòng Vận hành có thêm cấp Quản lý nhóm.
+
+Trong phòng Vận hành (theo lời chuyên gia):
+- Mỗi nhân viên phụ trách 1–2 brand.
+- Mỗi brand có thể bán trên 1–3 nền tảng, trong số: Shopee, Facebook, TikTok Shop, B2B, Website bán lẻ.
+
 ## Cách đang làm hiện tại
 - Team Chuỗi cung ứng dùng Excel offline.
 - Team Marketing và Vận hành dùng Google Sheets.
@@ -47,8 +53,8 @@ Trước mắt, những người dùng hệ thống là (không có đối tác 
 | Giám đốc B2B | Chưa có | Chưa có |
 | Giám đốc vận hành | Chưa có | Chưa có |
 | Trưởng phòng Marketing | Chưa có | Chưa có |
-| Nhân sự | Chưa có | Chưa có |
-| Chăm sóc khách hàng | Chưa có | Chưa có |
+| Nhân sự | Trưởng phòng và nhân viên phòng Nhân sự | Chưa có |
+| Chăm sóc khách hàng | Trưởng phòng và nhân viên phòng Chăm sóc khách hàng | Chưa có |
 
 ## Ngôn ngữ
 Hệ thống có 3 ngôn ngữ: tiếng Việt, tiếng Anh, tiếng Trung. Tiếng Anh là bản gốc, dịch sang hai ngôn ngữ còn lại.
