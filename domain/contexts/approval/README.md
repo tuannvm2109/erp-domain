@@ -12,7 +12,7 @@ Những gì chuyên gia đã nói:
 |---|---|
 | Đơn nghỉ phép | Quản lý trực tiếp và phòng Nhân sự |
 | Bài viết | Quản lý. Có thể cấp quyền để nhân viên tự duyệt |
-| Media (order media) | Trưởng phòng video nội dung (chuyên gia gọi như vậy, chưa rõ là phòng nào). Media quan trọng: thêm trưởng phòng Nội dung, có khi cả CEO cùng duyệt, tuỳ trường hợp. Có thể cấp quyền để nhân viên tự duyệt |
+| Media (order media) | Trưởng phòng Video. Media quan trọng: thêm trưởng phòng Content (Nội dung), có khi cả CEO cùng duyệt; người gửi tự chọn người duyệt (QT-09). Có thể cấp quyền để nhân viên tự duyệt |
 | Ads (thay đổi ngân sách quảng cáo, F-14) | Trưởng phòng Marketing. Có thể cấp quyền để nhân viên tự duyệt |
 
 Theo chuyên gia, những thứ phải duyệt thường gặp nhất là: xin chi phí, phiếu xuất kho, phiếu quà tặng, plan marketing.
@@ -86,6 +86,11 @@ Chuyên gia yêu cầu làm quy trình duyệt cơ bản trước, chưa cần t
 - **Ví dụ:** nhân viên Kho gửi phiếu xuất kho, luồng duyệt là trưởng phòng Kho, có CC nhân viên Vận hành phụ trách brand. Ba người này xem được phiếu. Nhân viên Kho khác không xem được.
 - **Chưa rõ:** ai được thêm người CC (chỉ người gửi, hay người duyệt cũng được); người được CC có bình luận được không; Ban Giám đốc có xem được mọi giấy tờ không.
 
+### QT-09: Người gửi chọn người duyệt cho từng cấp
+- **Thì:** khi tạo giấy tờ cần duyệt, có mục để người gửi chọn người duyệt cho từng cấp (cấp 1, cấp 2…). Nhờ vậy luồng duyệt tuỳ chỉnh được theo từng trường hợp.
+- **Ví dụ:** nhân viên gửi order một media bình thường, chọn cấp 1 là trưởng phòng Video. Với một media quan trọng, nhân viên chọn thêm trưởng phòng Content và CEO cùng duyệt.
+- **Chưa rõ:** hệ thống có gợi ý sẵn luồng mặc định (theo QT-01) để người gửi sửa, hay người gửi chọn từ đầu; việc liên quan tới tiền có được chọn người duyệt không (QT-02 và QT-05 nói tiền phải đi đúng luồng, nên có lẽ là không, cần xác nhận).
+
 ## 6. Vai trò và quyền
 Chưa có
 
@@ -105,13 +110,11 @@ Chưa có
 ## 9. Số liệu và báo cáo
 Chuyên gia cho biết các loại duyệt chủ yếu là xin chi phí, phiếu xuất kho, phiếu quà tặng, plan marketing, và số liệu cần xoay quanh các loại này. Cụ thể cần xem gì: Chưa có.
 
-Về biểu mẫu: các loại xin chi phí đã có rất nhiều biểu mẫu online, công ty đang làm qua "link talk" (có thể là DingTalk, đang hỏi lại). Chuyên gia đề xuất sao chép các biểu mẫu này về hệ thống mới cho nhanh.
+Về biểu mẫu: các loại xin chi phí đã có rất nhiều biểu mẫu online, công ty đang làm qua DingTalk. Chuyên gia đề xuất sao chép các biểu mẫu này về hệ thống mới cho nhanh.
 
 ## 10. Câu hỏi chưa trả lời
 - [ ] (Không bắt buộc) Quy trình duyệt hiện tại trên DingTalk: chuyên gia chọn làm quy trình cơ bản trước (QT-01, QT-02).
 - [ ] Đơn nghỉ phép: quản lý trực tiếp duyệt trước rồi tới Nhân sự, hay cả hai cùng duyệt, hay một trong hai là đủ?
 - [ ] Ai được cấp quyền tự duyệt cho nhân viên (bài viết, media, ads)?
-- [ ] Media "quan trọng" là thế nào, ai quyết định cần thêm trưởng phòng Nội dung / CEO duyệt?
-- [ ] "Trưởng phòng video nội dung" là trưởng phòng Nội dung hay trưởng Video team?
 - [ ] Số liệu cụ thể cần xem về duyệt.
 - [ ] Các loại khác (đề nghị thanh toán, tạm ứng, kết quả công việc, phiếu kho…) ai duyệt?

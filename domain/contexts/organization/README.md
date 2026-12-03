@@ -13,6 +13,11 @@ Ghi chú (chuyên gia xác nhận):
 - "Quản lý trực tiếp" là trưởng bộ phận; ở phòng Vận hành là Quản lý nhóm.
 - "Mở tài khoản brand" là cấp tài khoản đăng nhập vào gian hàng của brand trên sàn (Shopee, TikTok Shop…).
 
+Về các vị trí trưởng phòng (chuyên gia cho biết):
+- Phòng Nội dung thường gọi là Content, làm về viết bài.
+- Có thể có song song hai vị trí: trưởng phòng Video và trưởng phòng Content.
+- Nhiều khi trưởng phòng Marketing kiêm luôn vị trí trưởng phòng Content hoặc Video. Nghĩa là một người có thể giữ nhiều vị trí trưởng phòng cùng lúc.
+
 Khi có hệ thống mới, ai làm gì với người mới (chuyên gia xác nhận):
 - Phòng Nhân sự tạo tài khoản, cho người mới đăng nhập được vào hệ thống với quyền cơ bản (QT-01).
 - Quản lý trực tiếp giao brand và thêm quyền cho người đó.

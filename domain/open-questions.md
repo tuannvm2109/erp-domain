@@ -38,6 +38,7 @@ Sau khi trả lời: cập nhật tài liệu vùng liên quan, rồi chuyển c
 - Trả lời:
 
 ### OQ-005: "Video team" thuộc phòng nào?
+- Thêm (2026-12-03): có thể có vị trí trưởng phòng Video riêng, song song trưởng phòng Content; hoặc trưởng phòng Marketing kiêm. Vẫn chưa rõ Video là phòng riêng hay thuộc phòng nào.
 - Đã trả lời một phần (2026-12-03): B2B là phòng Phát triển kinh doanh, bán sỉ sang chuỗi bán lẻ (Thế Giới Di Động, CellphoneS…).
 - Vùng: Tổ chức
 - Người hỏi: agent (phỏng vấn) — 2026-12-03
