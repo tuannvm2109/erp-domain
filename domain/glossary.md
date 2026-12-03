@@ -49,4 +49,7 @@ Nêu trong danh sách tính năng (2026-12-03), chưa có định nghĩa:
 - Chế độ Tư vấn
 - SOP, chính sách brand, phí sàn
 - Ngân sách phòng ban, đề nghị thanh toán, tạm ứng
+- Phiếu quà tặng
+- Plan marketing
+- Xin chi phí (có khác đề nghị thanh toán, tạm ứng không?)
 - Phiếu nhập/xuất, đơn mua hàng, trả hàng

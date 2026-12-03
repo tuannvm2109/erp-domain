@@ -15,6 +15,8 @@ Những gì chuyên gia đã nói:
 | Media (order media) | Quản lý. Có thể cấp quyền để nhân viên tự duyệt |
 | Ads (thay đổi ngân sách quảng cáo, F-14) | Quản lý. Có thể cấp quyền để nhân viên tự duyệt |
 
+Theo chuyên gia, những thứ phải duyệt thường gặp nhất là: xin chi phí, phiếu xuất kho, phiếu quà tặng, plan marketing.
+
 ## 2. Thuật ngữ
 Chưa có
 
@@ -79,6 +81,11 @@ Chuyên gia yêu cầu làm quy trình duyệt cơ bản trước, chưa cần t
 - **Ví dụ:** sếp trả về một đề xuất với bình luận "em bổ sung chỉ số ROAS cho anh". Người phụ trách bổ sung ROAS xong rồi gửi duyệt tiếp.
 - **Chưa rõ:** bình luận khi trả về hoặc từ chối có bắt buộc không.
 
+### QT-08: Chỉ người trong luồng và người được CC xem được giấy tờ
+- **Thì:** một giấy tờ đang duyệt chỉ những người sau xem được: người gửi, những người duyệt trong luồng, và người được CC vào giấy tờ đó.
+- **Ví dụ:** nhân viên Kho gửi phiếu xuất kho, luồng duyệt là trưởng phòng Kho, có CC nhân viên Vận hành phụ trách brand. Ba người này xem được phiếu. Nhân viên Kho khác không xem được.
+- **Chưa rõ:** ai được thêm người CC (chỉ người gửi, hay người duyệt cũng được); người được CC có bình luận được không; Ban Giám đốc có xem được mọi giấy tờ không.
+
 ## 6. Vai trò và quyền
 Chưa có
 
@@ -96,7 +103,7 @@ Chưa rõ: tự huỷ do quá hạn có báo giống các trường hợp kết 
 Chưa có
 
 ## 9. Số liệu và báo cáo
-Chưa có
+Chuyên gia cho biết các loại duyệt chủ yếu là xin chi phí, phiếu xuất kho, phiếu quà tặng, plan marketing, và số liệu cần xoay quanh các loại này. Cụ thể cần xem gì: Chưa có.
 
 ## 10. Câu hỏi chưa trả lời
 - [ ] (Không bắt buộc) Quy trình duyệt hiện tại trên DingTalk: chuyên gia chọn làm quy trình cơ bản trước (QT-01, QT-02).

@@ -3,7 +3,7 @@
 ## Tiến độ
 - Giai đoạn hiện tại: **3. Làm rõ từng tính năng**
 - Tính năng đang làm rõ: vùng 2 Duyệt dùng chung (`approval`), bước 7–9 (thời hạn, quyền, thông báo)
-- Lần sau bắt đầu từ: Vùng Duyệt, bước 8 và 11: ai được xem giấy tờ đang duyệt; ai cấp quyền tự duyệt; cần thống kê gì về duyệt
+- Lần sau bắt đầu từ: Vùng Duyệt: số liệu cụ thể cần xem về các loại duyệt; ai cấp quyền tự duyệt; rồi tóm tắt vùng
 
 Các giai đoạn: 1. Bức tranh tổng thể → 2. Danh sách tính năng → 3. Làm rõ từng tính năng
 
