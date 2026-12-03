@@ -2,8 +2,8 @@
 
 ## Tiến độ
 - Giai đoạn hiện tại: **3. Làm rõ từng tính năng**
-- Tính năng đang làm rõ: vùng 1 Tổ chức & phân quyền (`organization`), bước 7–8 (con số, quyền)
-- Lần sau bắt đầu từ: Vùng Tổ chức: "khâu xác thực" khi CEO sửa dữ liệu đồng bộ là gì; xác nhận ai xem được lương; nhân viên thường được sửa gì; rồi bước 9 (thông báo)
+- Tính năng đang làm rõ: vùng 1 Tổ chức & phân quyền (`organization`), bước 8–9 (quyền, thông báo)
+- Lần sau bắt đầu từ: Vùng Tổ chức: nhân viên thường được sửa gì; ai nhận thông báo khi quyền cũ sắp hết 30 ngày, khi có người mới, khi khoá tài khoản
 
 Các giai đoạn: 1. Bức tranh tổng thể → 2. Danh sách tính năng → 3. Làm rõ từng tính năng
 
