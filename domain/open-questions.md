@@ -28,7 +28,7 @@ Sau khi trả lời: cập nhật tài liệu vùng liên quan, rồi chuyển c
 - Người hỏi: dev — 2026-12-03
 - Ngữ cảnh: Mục "Chờ duyệt" xuất hiện cho nhiều loại đối tượng.
 - Câu hỏi: Đơn nghỉ, bài viết, order media, phiếu chi… có duyệt theo cùng một kiểu (số cấp duyệt, người duyệt, trả về) không, hay mỗi loại một kiểu riêng?
-- Trả lời:
+- Trả lời (một phần, 2026-12-03): mỗi loại có người duyệt khác nhau: đơn nghỉ phép do quản lý trực tiếp và Nhân sự; bài viết, media, ads do quản lý, có thể cấp quyền cho nhân viên tự duyệt. Quy trình hiện tại nằm trên DingTalk. Xem `contexts/approval/README.md`.
 
 ### OQ-004: Hệ thống mới và DingTalk trao đổi dữ liệu theo chiều nào?
 - Vùng: Kết nối bên ngoài
