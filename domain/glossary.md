@@ -46,4 +46,3 @@ Nêu trong danh sách tính năng (2026-12-03), chưa có định nghĩa:
 - SOP, chính sách brand, phí sàn
 - Ngân sách phòng ban, đề nghị thanh toán, tạm ứng
 - Phiếu nhập/xuất, đơn mua hàng, trả hàng
-- Eroc

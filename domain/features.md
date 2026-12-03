@@ -44,6 +44,11 @@ Trạng thái: `Chưa làm` → `Đang làm` → `Nháp` → `Đã chốt`
 | F-28 | Chưa có | Chạy trên server riêng của Eroc, backup hằng ngày | Chưa có (người dùng xếp nhóm: Hạ tầng và bảo mật) | Chưa có | Chưa có | Chưa làm |
 | F-29 | Chưa có | Tài khoản và mật khẩu shop chuyển vào kho mật khẩu, không để trong Google Sheet | Chưa có (người dùng xếp nhóm: Hạ tầng và bảo mật) | Chưa có | Chưa có | Chưa làm |
 | F-30 | Chưa có | Chi phí AI có đặt trần hằng tháng | Chưa có (người dùng xếp nhóm: Hạ tầng và bảo mật) | Chưa có | Chưa có | Chưa làm |
+| F-31 | Chưa có | Lưu link ấn phẩm truyền thông, video… theo từng loại tài liệu | Chưa có | Chưa có | Chưa có | Chưa làm |
+| F-32 | Chưa có | Tạo nhanh văn bản lặp đi lặp lại theo biểu mẫu có sẵn | Chưa có | Chưa có | Chưa có | Chưa làm |
+| F-33 | Chưa có | Kết nối phần mềm kế toán MISA | Chưa có | Chưa có | Chưa có | Chưa làm |
+| F-34 | Chưa có | Báo cáo tồn kho và báo cáo B2B | Chưa có | Chưa có | Chưa có | Chưa làm |
+| F-35 | Chưa có | Kết nối với DingTalk, SeverSea (phần mềm kho đang dùng), và nếu được thì Lark (của ByteDance), vì dữ liệu đang nằm nhiều nơi | Chưa có | Chưa có | Chưa có | Chưa làm |
 
 ## Danh sách người dùng kể (Giai đoạn 2, bước 1)
 
@@ -93,7 +98,14 @@ Ghi nguyên ý chuyên gia kể ngày 2026-12-03, giữ cách chia nhóm của h
 - F-29. Tài khoản và mật khẩu shop chuyển vào kho mật khẩu, không để trong Google Sheet
 - F-30. Chi phí AI có đặt trần hằng tháng
 
-Ý đã nêu ở Giai đoạn 1 nhưng chưa có trong danh sách trên (chờ chuyên gia xác nhận): lưu link ấn phẩm truyền thông/video theo loại tài liệu; tạo văn bản lặp lại theo biểu mẫu; kết nối phần mềm kế toán MISA; báo cáo tồn kho, B2B.
+**Bổ sung (chuyên gia xác nhận cùng ngày)**
+- F-31. Lưu link ấn phẩm truyền thông, video… theo từng loại tài liệu
+- F-32. Tạo nhanh văn bản lặp đi lặp lại theo biểu mẫu có sẵn
+- F-33. Kết nối phần mềm kế toán MISA
+- F-34. Báo cáo tồn kho và báo cáo B2B
+- F-35. Kết nối với DingTalk, SeverSea (phần mềm kho đang dùng), và nếu được thì Lark (của ByteDance), vì dữ liệu đang nằm nhiều nơi
+
+Chuyên gia nói thêm về F-35: "sau này đều tải về đẩy lên DingTalk" (đang hỏi lại nghĩa).
 
 ## Nhật ký
 
