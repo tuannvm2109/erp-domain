@@ -3,7 +3,7 @@
 ## Tiến độ
 - Giai đoạn hiện tại: **3. Làm rõ từng tính năng**
 - Tính năng đang làm rõ: vùng 1 Tổ chức & phân quyền (`organization`), bước 7–8 (con số, quyền)
-- Lần sau bắt đầu từ: Vùng Tổ chức, bước 8 (quyền): dữ liệu nào không phải ai cũng xem được (lương, chấm công, thu chi, chi phí ads…); quyền sửa/duyệt khác nhau giữa các vai trò thế nào
+- Lần sau bắt đầu từ: Vùng Tổ chức: ai được xem lương; Ban Giám đốc có sửa dữ liệu đồng bộ không; nhân viên thường được sửa gì; rồi bước 9 (thông báo)
 
 Các giai đoạn: 1. Bức tranh tổng thể → 2. Danh sách tính năng → 3. Làm rõ từng tính năng
 

@@ -61,6 +61,7 @@ Trước mắt, những người dùng hệ thống là (không có đối tác 
 | Trưởng phòng Marketing | Chưa có | Chưa có |
 | Nhân sự | Trưởng phòng và nhân viên phòng Nhân sự | Chưa có |
 | Chăm sóc khách hàng | Trưởng phòng và nhân viên phòng Chăm sóc khách hàng | Chưa có |
+| Dev | Người phụ trách triển khai hệ thống (cũng là chuyên gia được phỏng vấn) | Triển khai hạ tầng; là người duy nhất sửa dữ liệu đồng bộ quan trọng |
 
 ## Quy mô dữ liệu
 Hệ thống cần cách lưu dữ liệu tốt, dùng được lâu dài. Ví dụ: riêng brand Anker bán khoảng 50.000 đơn hàng mỗi tháng.
