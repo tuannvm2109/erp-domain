@@ -17,8 +17,6 @@ Khi có hệ thống mới, ai làm gì với người mới (chuyên gia xác n
 - Phòng Nhân sự tạo tài khoản, cho người mới đăng nhập được vào hệ thống với quyền cơ bản.
 - Quản lý trực tiếp giao brand và thêm quyền cho người đó.
 
-Chưa rõ: "quyền cơ bản" gồm những gì.
-
 ## 2. Thuật ngữ
 | Tiếng Việt | Tên trong code | Định nghĩa | Ví dụ thật | Dễ nhầm với |
 |---|---|---|---|---|

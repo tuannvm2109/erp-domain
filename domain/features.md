@@ -2,8 +2,8 @@
 
 ## Tiến độ
 - Giai đoạn hiện tại: **3. Làm rõ từng tính năng**
-- Tính năng đang làm rõ: vùng 1 Tổ chức & phân quyền (`organization`), bước 3–4 (các bước, thông tin)
-- Lần sau bắt đầu từ: Vùng Tổ chức: Nhân sự tạo tài khoản cần ghi thông tin gì về người mới; "quyền cơ bản" gồm những gì
+- Tính năng đang làm rõ: vùng 1 Tổ chức & phân quyền (`organization`), bước 5–6 (tình trạng, ngoại lệ)
+- Lần sau bắt đầu từ: Vùng Tổ chức: khi nhân viên nghỉ việc hoặc chuyển phòng thì tài khoản, brand, quyền xử lý thế nào
 
 Các giai đoạn: 1. Bức tranh tổng thể → 2. Danh sách tính năng → 3. Làm rõ từng tính năng
 
