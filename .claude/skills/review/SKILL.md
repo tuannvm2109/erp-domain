@@ -1,6 +1,6 @@
 ---
 name: review
-description: Kiểm tra chất lượng tài liệu nghiệp vụ trong domain/ (đủ mục, có ví dụ, không mâu thuẫn) và soạn câu hỏi gửi lại chuyên gia. Dùng khi dev gõ /review, hoặc khi review Pull Request từ buổi phỏng vấn.
+description: Kiểm tra chất lượng tài liệu nghiệp vụ trong domain/ (đủ mục, có ví dụ, không mâu thuẫn) và soạn câu hỏi gửi lại chuyên gia. Dùng khi dev gõ /review, hoặc sau các buổi phỏng vấn.
 ---
 
 # Review tài liệu nghiệp vụ
