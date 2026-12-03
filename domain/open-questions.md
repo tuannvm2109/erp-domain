@@ -23,13 +23,6 @@ Sau khi trả lời: cập nhật tài liệu vùng liên quan, rồi chuyển c
 - Câu hỏi: Đây là 4 loại hoàn toàn khác nhau chỉ được hiển thị chung một chỗ, hay chúng có chung một cách xử lý (cùng có người phụ trách, hạn chót, trạng thái, duyệt)?
 - Trả lời:
 
-### OQ-002: Cơ chế duyệt có dùng chung không?
-- Vùng: Duyệt
-- Người hỏi: dev — 2026-12-03
-- Ngữ cảnh: Mục "Chờ duyệt" xuất hiện cho nhiều loại đối tượng.
-- Câu hỏi: Đơn nghỉ, bài viết, order media, phiếu chi… có duyệt theo cùng một kiểu (số cấp duyệt, người duyệt, trả về) không, hay mỗi loại một kiểu riêng?
-- Trả lời (một phần, 2026-12-03): mỗi loại có người duyệt khác nhau: đơn nghỉ phép do quản lý trực tiếp và Nhân sự; bài viết, media, ads do quản lý, có thể cấp quyền cho nhân viên tự duyệt. Quy trình hiện tại nằm trên DingTalk. Xem `contexts/approval/README.md`.
-
 ### OQ-004: Hệ thống mới và DingTalk trao đổi dữ liệu theo chiều nào?
 - Vùng: Kết nối bên ngoài
 - Người hỏi: agent (phỏng vấn) — 2026-12-03
@@ -47,6 +40,13 @@ Sau khi trả lời: cập nhật tài liệu vùng liên quan, rồi chuyển c
 - Trả lời:
 
 ## Đã trả lời
+
+### OQ-002: Cơ chế duyệt có dùng chung không?
+- Vùng: Duyệt
+- Người hỏi: dev — 2026-12-03
+- Ngữ cảnh: Mục "Chờ duyệt" xuất hiện cho nhiều loại đối tượng.
+- Câu hỏi: Đơn nghỉ, bài viết, order media, phiếu chi… có duyệt theo cùng một kiểu (số cấp duyệt, người duyệt, trả về) không, hay mỗi loại một kiểu riêng?
+- Trả lời (2026-12-03): Không cùng một kiểu. Chi tiết đã ghi ở `contexts/approval/README.md` (QT-01 đến QT-09). Ghi chú ban đầu: mỗi loại có người duyệt khác nhau: đơn nghỉ phép do quản lý trực tiếp và Nhân sự; bài viết, media, ads do quản lý, có thể cấp quyền cho nhân viên tự duyệt. Quy trình hiện tại nằm trên DingTalk. Xem `contexts/approval/README.md`.
 
 ### OQ-003: Nền tảng "Facebook" là bán hàng theo kiểu nào?
 - Vùng: Vận hành

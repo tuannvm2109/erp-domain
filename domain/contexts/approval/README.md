@@ -1,6 +1,6 @@
 # Duyệt dùng chung
 
-> Trạng thái: Nháp (đang phỏng vấn) | Người cung cấp: chuyên gia nghiệp vụ (Dev, người phụ trách triển khai) | Cập nhật: 2026-12-03
+> Trạng thái: Nháp (đã đủ 11 bước, chuyên gia xác nhận tóm tắt 2026-12-03) | Người cung cấp: chuyên gia nghiệp vụ (Dev, người phụ trách triển khai) | Cập nhật: 2026-12-03
 
 ## 1. Mục đích
 Cơ chế duyệt dùng chung cho nhiều loại giấy tờ trong công ty.

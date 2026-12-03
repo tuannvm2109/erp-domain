@@ -2,8 +2,8 @@
 
 ## Tiến độ
 - Giai đoạn hiện tại: **3. Làm rõ từng tính năng**
-- Tính năng đang làm rõ: vùng 2 Duyệt dùng chung (`approval`), bước 7–9 (thời hạn, quyền, thông báo)
-- Lần sau bắt đầu từ: Vùng Duyệt: tóm tắt vùng cho chuyên gia xác nhận, rồi sang vùng 3 Dữ liệu sàn
+- Tính năng đang làm rõ: vùng 3 Dữ liệu sàn (`marketplace-data`: F-01, F-02), bước 1 (câu chuyện thật). Vùng 1, 2 đã xong bản Nháp
+- Lần sau bắt đầu từ: Vùng Dữ liệu sàn: shop và brand khác nhau thế nào (8 brand có bao nhiêu shop); hiện tại hằng ngày lấy số liệu Shopee thế nào
 
 Các giai đoạn: 1. Bức tranh tổng thể → 2. Danh sách tính năng → 3. Làm rõ từng tính năng
 
