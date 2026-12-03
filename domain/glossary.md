@@ -12,8 +12,9 @@ Mỗi khái niệm chỉ có **một** tên trong code. Agent và dev phải dù
 | Trưởng phòng Video | `VideoHead` | Người đứng đầu mảng video, duyệt order media. Có thể là vị trí riêng, hoặc do trưởng phòng Marketing kiêm | Chưa có | Trưởng phòng Content | Tổ chức, Duyệt | Nháp |
 | Kế toán trưởng | `ChiefAccountant` | Người đứng đầu phòng Kế toán; duyệt các việc liên quan tới tiền cùng CFO và CEO | Chưa có | CFO | Tổ chức, Duyệt | Nháp |
 | Quản lý nhóm | `TeamManager` | Cấp quản lý dưới trưởng bộ phận, hiện chỉ có ở phòng Vận hành | Chưa có | Trưởng bộ phận | Tổ chức | Nháp |
-| Brand | `Brand` | Thương hiệu mà nhân viên Vận hành phụ trách bán. Mỗi nhân viên phụ trách 1–2 brand | Chưa có | Gian hàng (chưa rõ khác nhau thế nào) | Vận hành | Nháp |
+| Brand | `Brand` | Nhãn hiệu mà nhân viên Vận hành phụ trách bán. Mỗi nhân viên phụ trách 1–2 brand. Một brand có 1–3 shop trên các sàn | Anker | Shop (gian hàng) | Vận hành | Nháp |
 | B2B (phòng) | `BusinessDevelopment` | Phòng Phát triển kinh doanh: bán sỉ sản phẩm của các nhãn hàng công ty có sang chuỗi bán lẻ | Bán cho Thế Giới Di Động, CellphoneS | Nền tảng B2B của brand (chưa rõ có phải cùng một thứ) | Tổ chức | Nháp |
+| Shop (gian hàng) | `Shop` | Gian hàng của một brand trên một sàn (Shopee, TikTok Shop, Lazada). Một brand có 1–3 shop | Gian hàng Anker trên Shopee | Brand | Dữ liệu sàn | Nháp |
 | Nền tảng | `SalesChannel` | Nơi một brand được bán: Shopee, Facebook, TikTok Shop, Lazada, B2B, Website bán lẻ. Mỗi brand có 1–3 nền tảng | Chưa có | Sàn thương mại điện tử | Vận hành | Nháp |
 
 ## Thuật ngữ cần chuyên gia định nghĩa
@@ -38,7 +39,6 @@ Phác từ giao diện tham khảo, chưa có định nghĩa:
 
 Nêu trong danh sách tính năng (2026-12-03), chưa có định nghĩa:
 
-- Shop / gian hàng (khác Brand thế nào? 1 brand có mấy shop?)
 - Soi shop
 - Hiểu shop mỗi ngày
 - Target tháng (có phải giống "Mục tiêu" ở trên?)

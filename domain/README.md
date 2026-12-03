@@ -9,7 +9,7 @@ Trạng thái: `Chưa bắt đầu` → `Nháp` → `Đang review` → `Đã ch�
 |---|---|---|---|
 | Tổ chức & phân quyền | `contexts/organization/` | Phòng ban, vai trò, ai phụ trách brand nào, phân quyền theo vai trò | Nháp |
 | Duyệt dùng chung | `contexts/approval/` | Cơ chế duyệt nhiều cấp dùng chung cho các vùng | Nháp |
-| Dữ liệu sàn | `contexts/marketplace-data/` | Đồng bộ dữ liệu Shopee, TikTok Shop | Chưa bắt đầu |
+| Dữ liệu sàn | `contexts/marketplace-data/` | Đồng bộ dữ liệu Shopee, TikTok Shop | Nháp |
 | Dashboard & báo cáo | `contexts/reporting/` | Dashboard mọi brand/sàn, so sánh, cảnh báo, tóm tắt sáng, báo cáo tồn kho & B2B | Chưa bắt đầu |
 | Quảng cáo | `contexts/advertising/` | Chi phí và theo dõi ads các nền tảng, Agent AI Facebook Ads, duyệt thay đổi ngân sách | Chưa bắt đầu |
 | Tài liệu & biểu mẫu | `contexts/documents/` | Lưu link ấn phẩm theo loại tài liệu, tạo văn bản theo biểu mẫu | Chưa bắt đầu |

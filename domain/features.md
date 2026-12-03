@@ -2,8 +2,8 @@
 
 ## Tiến độ
 - Giai đoạn hiện tại: **3. Làm rõ từng tính năng**
-- Tính năng đang làm rõ: vùng 3 Dữ liệu sàn (`marketplace-data`: F-01, F-02), bước 1 (câu chuyện thật). Vùng 1, 2 đã xong bản Nháp
-- Lần sau bắt đầu từ: Vùng Dữ liệu sàn: shop và brand khác nhau thế nào (8 brand có bao nhiêu shop); hiện tại hằng ngày lấy số liệu Shopee thế nào
+- Tính năng đang làm rõ: vùng 3 Dữ liệu sàn (`marketplace-data`: F-01, F-02), bước 3–4 (các bước, thông tin)
+- Lần sau bắt đầu từ: Vùng Dữ liệu sàn: dữ liệu cần mới tới mức nào (hằng ngày, hằng giờ); với đơn hàng cần những thông tin gì
 
 Các giai đoạn: 1. Bức tranh tổng thể → 2. Danh sách tính năng → 3. Làm rõ từng tính năng
 
