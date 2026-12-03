@@ -3,7 +3,7 @@
 ## Tiến độ
 - Giai đoạn hiện tại: **2. Danh sách tính năng**
 - Tính năng đang làm rõ: _chưa có_
-- Lần sau bắt đầu từ: Giai đoạn 2, bước 3 (ai dùng, mức ưu tiên). Đã xong nhóm Dữ liệu sàn, Dashboard, Quảng cáo, ERP vận hành, AI. Câu tiếp theo: xếp ưu tiên nhóm Giai đoạn 2 (F-26, F-27) và Hạ tầng (F-28 đến F-30)
+- Lần sau bắt đầu từ: Giai đoạn 2, bước 3 (ai dùng, mức ưu tiên). Đã xong F-01 đến F-30 và F-34. Câu tiếp theo: xếp ưu tiên F-31, F-32, F-33, F-35, F-36, F-37
 
 Các giai đoạn: 1. Bức tranh tổng thể → 2. Danh sách tính năng → 3. Làm rõ từng tính năng
 
@@ -39,11 +39,11 @@ Trạng thái: `Chưa làm` → `Đang làm` → `Nháp` → `Đã chốt`
 | F-23 | Chưa có | Chế độ Tư vấn: sau số liệu đưa 2-3 gợi ý hành động | Chưa có (người dùng xếp nhóm: AI) | Tất cả phòng ban | Nên có (nâng cấp dần; chủ yếu cần kết nối được với Claude) | Chưa làm |
 | F-24 | Chưa có | Chatbot nội bộ trả lời SOP, bảng giá, phí sàn, chính sách brand, có dẫn link nguồn | Chưa có (người dùng xếp nhóm: AI) | Tất cả phòng ban | Nên có (nâng cấp dần; chủ yếu cần kết nối được với Claude) | Chưa làm |
 | F-25 | Chưa có | AI soạn nháp báo cáo tháng, kế hoạch ngân sách, đối soát ví với đơn hàng để người duyệt | Chưa có (người dùng xếp nhóm: AI) | Tất cả phòng ban | Nên có (nâng cấp dần; chủ yếu cần kết nối được với Claude) | Chưa làm |
-| F-26 | Chưa có | Chatbot trực đêm trả lời khách trên Shopee/TikTok từ 22:00 đến 08:00, ca khó chuyển cho ca sáng | Chưa có (người dùng xếp nhóm: Giai đoạn 2) | Chưa có | Chưa có | Chưa làm |
-| F-27 | Chưa có | Tự động chỉnh ngân sách ads Shopee/TikTok | Chưa có (người dùng xếp nhóm: Giai đoạn 2) | Chưa có | Chưa có | Chưa làm |
-| F-28 | Chưa có | Chạy trên server riêng của Eroc, backup hằng ngày | Chưa có (người dùng xếp nhóm: Hạ tầng và bảo mật) | Chưa có | Chưa có | Chưa làm |
-| F-29 | Chưa có | Tài khoản và mật khẩu shop chuyển vào kho mật khẩu, không để trong Google Sheet | Chưa có (người dùng xếp nhóm: Hạ tầng và bảo mật) | Chưa có | Chưa có | Chưa làm |
-| F-30 | Chưa có | Chi phí AI có đặt trần hằng tháng | Chưa có (người dùng xếp nhóm: Hạ tầng và bảo mật) | Chưa có | Chưa có | Chưa làm |
+| F-26 | Chưa có | Chatbot trực đêm trả lời khách trên Shopee/TikTok từ 22:00 đến 08:00, ca khó chuyển cho ca sáng | Chưa có (người dùng xếp nhóm: Giai đoạn 2) | Chưa có | Để sau | Chưa làm |
+| F-27 | Chưa có | Tự động chỉnh ngân sách ads Shopee/TikTok | Chưa có (người dùng xếp nhóm: Giai đoạn 2) | Chưa có | Để sau | Chưa làm |
+| F-28 | Chưa có | Chạy trên server riêng của Eroc, backup hằng ngày | Chưa có (người dùng xếp nhóm: Hạ tầng và bảo mật) | Người được phỏng vấn phụ trách triển khai | Nên có | Chưa làm |
+| F-29 | Chưa có | Tài khoản và mật khẩu shop chuyển vào kho mật khẩu, không để trong Google Sheet | Chưa có (người dùng xếp nhóm: Hạ tầng và bảo mật) | Người được phỏng vấn phụ trách triển khai | Nên có | Chưa làm |
+| F-30 | Chưa có | Chi phí AI có đặt trần hằng tháng | Chưa có (người dùng xếp nhóm: Hạ tầng và bảo mật) | Người được phỏng vấn phụ trách triển khai; quản lý và Kế toán dùng | Nên có | Chưa làm |
 | F-31 | Chưa có | Lưu link ấn phẩm truyền thông, video… theo từng loại tài liệu | Chưa có | Chưa có | Chưa có | Chưa làm |
 | F-32 | Chưa có | Tạo nhanh văn bản lặp đi lặp lại theo biểu mẫu có sẵn | Chưa có | Chưa có | Chưa có | Chưa làm |
 | F-33 | Chưa có | Kết nối phần mềm kế toán MISA | Chưa có | Chưa có | Chưa có | Chưa làm |
