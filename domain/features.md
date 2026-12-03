@@ -3,7 +3,7 @@
 ## Tiến độ
 - Giai đoạn hiện tại: **2. Danh sách tính năng**
 - Tính năng đang làm rõ: _chưa có_
-- Lần sau bắt đầu từ: Giai đoạn 2, bước 1 (người dùng kể tự do các tính năng)
+- Lần sau bắt đầu từ: Giai đoạn 2, bước 3 (ai dùng, mức ưu tiên). Đã xong nhóm Dữ liệu sàn, Dashboard, Quảng cáo, ERP vận hành. Câu tiếp theo: xếp ưu tiên nhóm AI (F-22 đến F-25)
 
 Các giai đoạn: 1. Bức tranh tổng thể → 2. Danh sách tính năng → 3. Làm rõ từng tính năng
 
@@ -28,13 +28,13 @@ Trạng thái: `Chưa làm` → `Đang làm` → `Nháp` → `Đã chốt`
 | F-12 | Chưa có | Kéo chi phí Facebook Ads vào ERP, xem chi phí theo bài và theo brand | Chưa có (người dùng xếp nhóm: Quảng cáo) | Marketing, Vận hành | Nên có | Chưa làm |
 | F-13 | Chưa có | Theo dõi ads Shopee/TikTok theo giờ, cảnh báo khi vượt ngưỡng | Chưa có (người dùng xếp nhóm: Quảng cáo) | Marketing, Vận hành | Nên có | Chưa làm |
 | F-14 | Chưa có | Thay đổi lớn về ngân sách phải duyệt qua Zalo, có lưu lịch sử thay đổi. Chuyên gia bổ sung: có thể duyệt ngay trên hệ thống | Chưa có (người dùng xếp nhóm: Quảng cáo) | Marketing, Vận hành | Phải có | Chưa làm |
-| F-15 | Chưa có | Giao việc, dự án, kanban, duyệt kết quả | Chưa có (người dùng xếp nhóm: ERP vận hành (Nhịp vận hành)) | Chưa có | Chưa có | Chưa làm |
-| F-16 | Chưa có | Marketing: viết, duyệt, đăng bài, order media, lịch quay | Chưa có (người dùng xếp nhóm: ERP vận hành (Nhịp vận hành)) | Chưa có | Chưa có | Chưa làm |
-| F-17 | Chưa có | Số liệu và KPI theo tháng, mục tiêu năm/tháng | Chưa có (người dùng xếp nhóm: ERP vận hành (Nhịp vận hành)) | Chưa có | Chưa có | Chưa làm |
-| F-18 | Chưa có | Nhân sự: chấm công, đơn từ, tuyển dụng | Chưa có (người dùng xếp nhóm: ERP vận hành (Nhịp vận hành)) | Chưa có | Chưa có | Chưa làm |
-| F-19 | Chưa có | Thu chi: ngân sách phòng ban, đề nghị thanh toán, tạm ứng | Chưa có (người dùng xếp nhóm: ERP vận hành (Nhịp vận hành)) | Chưa có | Chưa có | Chưa làm |
-| F-20 | Chưa có | Kho: phiếu nhập/xuất, đơn mua hàng, trả hàng | Chưa có (người dùng xếp nhóm: ERP vận hành (Nhịp vận hành)) | Chưa có | Chưa có | Chưa làm |
-| F-21 | Chưa có | Luồng duyệt nhiều cấp, phân quyền theo vai trò, thông báo realtime | Chưa có (người dùng xếp nhóm: ERP vận hành (Nhịp vận hành)) | Chưa có | Chưa có | Chưa làm |
+| F-15 | Chưa có | Giao việc, dự án, kanban, duyệt kết quả | Chưa có (người dùng xếp nhóm: ERP vận hành (Nhịp vận hành)) | Tất cả phòng ban | Phải có (chưa ưu tiên cao, chỉ cần nghiệp vụ cơ bản trước) | Chưa làm |
+| F-16 | Chưa có | Marketing: viết, duyệt, đăng bài, order media, lịch quay | Chưa có (người dùng xếp nhóm: ERP vận hành (Nhịp vận hành)) | Tất cả phòng ban | Phải có (chưa ưu tiên cao, chỉ cần nghiệp vụ cơ bản trước) | Chưa làm |
+| F-17 | Chưa có | Số liệu và KPI theo tháng, mục tiêu năm/tháng | Chưa có (người dùng xếp nhóm: ERP vận hành (Nhịp vận hành)) | Tất cả phòng ban | Phải có (chưa ưu tiên cao, chỉ cần nghiệp vụ cơ bản trước) | Chưa làm |
+| F-18 | Chưa có | Nhân sự: chấm công, đơn từ, tuyển dụng | Chưa có (người dùng xếp nhóm: ERP vận hành (Nhịp vận hành)) | Tất cả phòng ban | Phải có (chưa ưu tiên cao, chỉ cần nghiệp vụ cơ bản trước) | Chưa làm |
+| F-19 | Chưa có | Thu chi: ngân sách phòng ban, đề nghị thanh toán, tạm ứng | Chưa có (người dùng xếp nhóm: ERP vận hành (Nhịp vận hành)) | Tất cả phòng ban | Phải có (chưa ưu tiên cao, chỉ cần nghiệp vụ cơ bản trước) | Chưa làm |
+| F-20 | Chưa có | Kho: phiếu nhập/xuất, đơn mua hàng, trả hàng | Chưa có (người dùng xếp nhóm: ERP vận hành (Nhịp vận hành)) | Tất cả phòng ban | Phải có (chưa ưu tiên cao, chỉ cần nghiệp vụ cơ bản trước) | Chưa làm |
+| F-21 | Chưa có | Luồng duyệt nhiều cấp, phân quyền theo vai trò, thông báo realtime | Chưa có (người dùng xếp nhóm: ERP vận hành (Nhịp vận hành)) | Tất cả phòng ban | Phải có (chưa ưu tiên cao, chỉ cần nghiệp vụ cơ bản trước) | Chưa làm |
 | F-22 | Chưa có | Trợ lý AI hỏi số liệu bằng lời thường, mỗi người chỉ thấy dữ liệu đúng quyền, có ghi log | Chưa có (người dùng xếp nhóm: AI) | Chưa có | Chưa có | Chưa làm |
 | F-23 | Chưa có | Chế độ Tư vấn: sau số liệu đưa 2-3 gợi ý hành động | Chưa có (người dùng xếp nhóm: AI) | Chưa có | Chưa có | Chưa làm |
 | F-24 | Chưa có | Chatbot nội bộ trả lời SOP, bảng giá, phí sàn, chính sách brand, có dẫn link nguồn | Chưa có (người dùng xếp nhóm: AI) | Chưa có | Chưa có | Chưa làm |
