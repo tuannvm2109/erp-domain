@@ -20,13 +20,22 @@ Cách lấy dữ liệu (chuyên gia quyết định):
 | Shop (gian hàng) | `Shop` | Gian hàng của một brand trên một sàn (Shopee, TikTok Shop, Lazada) | Gian hàng Anker trên Shopee | Brand |
 
 ## 3. Đối tượng
-Chưa có
+### Đơn hàng (từ sàn)
+- **Là gì:** đơn hàng khách đặt trên một shop của sàn.
+- **Thông tin cần lưu:** lấy tất cả những gì sàn cung cấp được (chuyên gia yêu cầu). Danh sách cụ thể: Chưa có.
+- **Ai tạo / ai sửa / ai xem / ai xoá:** do công cụ lấy dữ liệu đưa vào; chỉ Dev và CEO sửa (QT-07 vùng Tổ chức); ai cũng xem được (QT-04 vùng Tổ chức).
+
+Các loại dữ liệu khác của F-01 (sản phẩm, quảng cáo, Live, Video, Affiliate, hoàn/huỷ, tiền về ví) và F-02: Chưa có chi tiết.
 
 ## 4. Vòng đời / trạng thái
 Chưa có
 
 ## 5. Quy tắc nghiệp vụ
-Chưa có
+### QT-01: Đồng bộ mỗi sáng 07:30, có nút cập nhật khi cần
+- **Thì:** mỗi ngày dữ liệu sàn được lấy về một lần vào 07:30 sáng, trước giờ đi làm. Khi đang dùng, người dùng bấm nút cập nhật để lấy dữ liệu mới nhất ngay lúc đó.
+- **Ví dụ:** 07:30 sáng 03/12 hệ thống lấy dữ liệu về; đầu giờ làm mọi người xem được kết quả trọn ngày 02/12. 14:00 cùng ngày, nhân viên Vận hành bấm cập nhật để xem đơn hàng sáng nay của shop Anker trên Shopee.
+- **Ghi chú:** nút cập nhật cần lấy dữ liệu qua kết nối chính thức của sàn (API). Cách hiện tại (tự đăng nhập từng shop) chỉ lấy mỗi ngày một lần.
+- **Chưa rõ:** ai được bấm cập nhật; có giới hạn số lần bấm không.
 
 ## 6. Vai trò và quyền
 Dữ liệu đồng bộ chỉ Dev và CEO sửa được (xem `contexts/organization/README.md`, QT-07). Ai cũng xem được báo cáo bán hàng của mọi brand (QT-04 vùng Tổ chức).

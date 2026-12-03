@@ -3,7 +3,7 @@
 ## Tiến độ
 - Giai đoạn hiện tại: **3. Làm rõ từng tính năng**
 - Tính năng đang làm rõ: vùng 3 Dữ liệu sàn (`marketplace-data`: F-01, F-02), bước 3–4 (các bước, thông tin)
-- Lần sau bắt đầu từ: Vùng Dữ liệu sàn: dữ liệu cần mới tới mức nào (hằng ngày, hằng giờ); với đơn hàng cần những thông tin gì
+- Lần sau bắt đầu từ: Vùng Dữ liệu sàn: ai được bấm cập nhật; đồng bộ 07:30 lỗi (shop bị đăng xuất, sàn lỗi) thì sao, báo ai
 
 Các giai đoạn: 1. Bức tranh tổng thể → 2. Danh sách tính năng → 3. Làm rõ từng tính năng
 
