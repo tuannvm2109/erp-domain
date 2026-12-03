@@ -32,7 +32,7 @@ Chưa có danh sách tình trạng đầy đủ. Đã biết:
 - **Bình luận:** mỗi bước duyệt có bình luận; trả về kèm bình luận cần bổ sung gì (QT-07).
 - **Nhắc:** có nút nhắc, hạn mặc định 15 ngày (QT-06).
 
-Các tình trạng đã nhắc tới: chờ duyệt (ở bước nào), bị trả về, đã duyệt, bị từ chối, đã rút. Tên gọi chính thức: Chưa có.
+Các tình trạng đã nhắc tới: chờ duyệt (ở bước nào), bị trả về, đã duyệt, bị từ chối, đã rút, đã huỷ do quá hạn. Tên gọi chính thức: Chưa có.
 
 ## 5. Quy tắc nghiệp vụ
 Chuyên gia yêu cầu làm quy trình duyệt cơ bản trước, chưa cần theo đúng quy trình DingTalk hiện tại.
@@ -70,9 +70,9 @@ Chuyên gia yêu cầu làm quy trình duyệt cơ bản trước, chưa cần t
 - **Chưa rõ:** "cấp cao hơn" là quản lý trực tiếp của người uỷ quyền hay bất kỳ ai cấp cao hơn; uỷ quyền theo khoảng ngày hay từng việc.
 
 ### QT-06: Nhắc người duyệt, hạn mặc định 15 ngày
-- **Thì:** có nút "nhắc" để người gửi nhắc người duyệt. Thời hạn duyệt mặc định là 15 ngày.
-- **Ví dụ:** nhân viên gửi đề nghị thanh toán ngày 01/12, Kế toán trưởng chưa duyệt. Nhân viên bấm nhắc để báo lại cho Kế toán trưởng. Hạn duyệt mặc định là 15 ngày.
-- **Chưa rõ:** 15 ngày tính cho mỗi bước hay cả quá trình; quá 15 ngày thì chuyện gì xảy ra (tự nhắc, báo cấp trên, tự huỷ…); ai được bấm nhắc, có giới hạn số lần không; hạn 15 ngày có sửa được cho từng loại giấy tờ không.
+- **Thì:** có nút "nhắc" để người gửi nhắc người duyệt. Thời hạn duyệt mặc định là 15 ngày, tính cho cả quá trình (từ lúc gửi tới khi người duyệt cuối cùng duyệt xong). Quá hạn mà chưa duyệt xong thì đơn tự huỷ.
+- **Ví dụ:** nhân viên gửi đề nghị thanh toán ngày 01/12. Kế toán trưởng duyệt ngày 05/12, CFO để lâu chưa duyệt; nhân viên bấm nhắc CFO. Tới khoảng 16/12 mà CEO vẫn chưa duyệt xong thì đơn tự huỷ.
+- **Chưa rõ:** tính 15 ngày chính xác từ lúc nào tới lúc nào (lần gửi đầu hay lần gửi lại sau khi bị trả về); ai được bấm nhắc, có giới hạn số lần không; hạn 15 ngày có sửa được cho từng loại giấy tờ không.
 
 ### QT-07: Mỗi lần duyệt có bình luận
 - **Thì:** ở mỗi bước duyệt, người duyệt viết được bình luận. Khi trả về, bình luận nói rõ cần bổ sung gì. Người phụ trách bổ sung xong thì gửi duyệt tiếp.
@@ -83,7 +83,14 @@ Chuyên gia yêu cầu làm quy trình duyệt cơ bản trước, chưa cần t
 Chưa có
 
 ## 7. Thông báo
-Chưa có
+| Khi nào | Ai nhận |
+|---|---|
+| Có giấy tờ mới chờ duyệt ở một bước | Người duyệt ở bước đó |
+| Người gửi bấm nhắc (QT-06) | Người duyệt đang giữ giấy tờ |
+| Bị trả về (QT-03) | Cấp nhận lại giấy tờ |
+| Duyệt xong hết, bị từ chối hẳn, bị rút (QT-04), hoặc tự huỷ do quá hạn (QT-06) | Người gửi và những người đã duyệt |
+
+Chưa rõ: tự huỷ do quá hạn có báo giống các trường hợp kết thúc khác không (đang ghi chung, cần xác nhận); có báo trước khi sắp hết hạn không.
 
 ## 8. Liên quan tới vùng khác
 Chưa có
