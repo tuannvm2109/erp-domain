@@ -29,7 +29,13 @@ Khoảng 70 người. Ban Giám đốc điều phối trực tiếp 10 phòng ba
 10. Chăm sóc khách hàng (Customer Service)
 
 ## Cách đang làm hiện tại
-_(Đang dùng gì, khổ nhất ở đâu)_
+- Team Chuỗi cung ứng dùng Excel offline.
+- Team Marketing và Vận hành dùng Google Sheets.
+- Trao đổi công việc qua cả Zalo và DingTalk (phần mềm Trung Quốc), vì sếp là người Trung Quốc.
+
+Khổ nhất:
+- Mỗi người phải dùng cùng lúc nhiều ứng dụng, dễ sót tin nhắn.
+- Việc ai người nấy làm, không biết việc của nhau.
 
 ## Vai trò người dùng
 | Vai trò | Là ai | Dùng hệ thống để làm gì |
