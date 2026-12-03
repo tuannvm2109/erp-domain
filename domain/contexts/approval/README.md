@@ -26,6 +26,11 @@ Chưa có
 
 ## 5. Quy tắc nghiệp vụ
 Chưa có
+### QT-03: Không đồng ý thì trả về bước trước để trình lại
+- **Khi:** người duyệt ở một bước không đồng ý.
+- **Thì:** giấy tờ được trả về bước duyệt ngay trước đó, để bước đó xem lại và trình duyệt lại.
+- **Ví dụ:** đề nghị thanh toán 500.000đ đã qua Kế toán trưởng, tới CFO thì CFO không đồng ý. Đề nghị quay về Kế toán trưởng; Kế toán trưởng xem lại rồi trình lại lên CFO.
+- **Chưa rõ:** người duyệt đầu tiên không đồng ý thì trả về người gửi phải không; có cách từ chối hẳn (huỷ luôn) không.
 
 ## 6. Vai trò và quyền
 Chưa có
