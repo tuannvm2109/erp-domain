@@ -1,0 +1,33 @@
+# Zalo
+
+Liên quan: F-09 (08:30 mỗi sáng gửi tóm tắt AI vào nhóm Zalo, mỗi brand một tin), F-14 (thay đổi lớn về ngân sách phải duyệt qua Zalo).
+
+## ⚠️ Điểm mấu chốt
+API chính thức của Zalo dành cho **Zalo Official Account (OA)**, không dành cho tài khoản cá nhân.
+→ Hệ thống **không gửi được vào các nhóm Zalo cá nhân mà nhân viên đang dùng**. Chỉ gửi được vào **nhóm GMF do OA tạo và quản lý**.
+
+## Nhóm GMF (Group Management Function)
+- ✅ GMF là nhóm chat do OA doanh nghiệp tạo và quản lý; chỉ dành cho OA đang dùng Gói dịch vụ OA. [1]
+- ✅ Có 4 cỡ nhóm: 10, 50, 100, 1000 thành viên. [1]
+- ✅ OA gửi tin vào nhóm qua OA Manager hoặc **OA OpenAPI**. [2]
+- ✅ App gửi tin nhóm phải được bật quyền gửi tin và thông báo qua OA. [3]
+- ✅ Có webhook khi thành viên gửi tin vào nhóm → về lý thuyết làm được luồng "duyệt qua Zalo" (F-14): hệ thống gửi yêu cầu, người duyệt trả lời trong nhóm, webhook nhận câu trả lời. [4] ❓ Cần thiết kế cách nhận diện "đồng ý / từ chối" cho chắc chắn (nút bấm hay từ khoá).
+- ✅ Chi phí (đã gồm VAT): phí duy trì nhóm/tháng khoảng 25.000đ (GMF-10) đến 300.000đ (GMF-1000); nhóm có sẵn theo gói thì không tính thêm. [5]
+- 🟡 Từ 01/06/2026 Zalo OA có 4 gói mới; ví dụ gói Tăng trưởng có API, chatbot và 1 nhóm GMF-100. Tin OA gửi vào nhóm được ghi là miễn phí đến 31/12/2026. [6] → Kiểm tra lại bảng giá năm 2027.
+
+## Không nên dùng
+- 🟡 Có thư viện Zalo **không chính thức** giả lập tài khoản cá nhân để gửi tin vào nhóm thường. [7] Rủi ro bị khoá tài khoản, vi phạm điều khoản, dễ hỏng khi Zalo đổi giao thức. **Không dùng cho hệ thống chính thức.**
+
+## Câu hỏi cho chuyên gia
+- Nhóm Zalo nhận tóm tắt hằng sáng gồm những ai? Có chấp nhận chuyển sang nhóm mới do OA của Eroc tạo không?
+- Eroc đã có Zalo OA chưa, đang dùng gói nào?
+- Nếu không, có chấp nhận nhận tóm tắt trên DingTalk/Lark (dễ tích hợp hơn) hoặc ngay trong hệ thống không?
+
+## Nguồn
+1. Zalo OA, Quản lý nhóm (GMF): https://oa.zalo.me/home/documents/guides/quan-ly-nhom-gmf_1954166378348758227
+2. Zalo OA, Chính sách GMF: https://oa.zalo.me/home/documents/policy/tinh-nang-quan-ly-nhom
+3. Zalo Developers, Điều kiện gửi tin nhắn nhóm: https://developers.zalo.me/docs/official-account/nhom-chat-gmf/tin-nhan/condition
+4. Zalo Developers, Webhook tin nhắn nhóm: https://developers.zalo.me/docs/official-account/webhook/nhom-chat-gmf/messgae_webhook
+5. Zalo Solutions, Bảng giá dịch vụ OA: https://zalo.solutions/oa/pricing
+6. Subiz, Chi phí sử dụng Zalo OA: https://subiz.com.vn/blog/chi-phi-su-dung-zalo-oa.html
+7. Ví dụ thư viện không chính thức: https://app.unpkg.com/@warriorteam/zalo-personal@1.4.1/files/HUONG_DAN_SU_DUNG.md
