@@ -3,7 +3,7 @@
 ## Tiến độ
 - Giai đoạn hiện tại: **3. Làm rõ từng tính năng**
 - Tính năng đang làm rõ: vùng 1 Tổ chức & phân quyền (`organization`), bước 7–8 (con số, quyền)
-- Lần sau bắt đầu từ: Vùng Tổ chức: QT-03 tính 30 ngày từ đâu, gia hạn bao lâu, hết hạn có tự tắt; rồi hỏi phạm vi xem dữ liệu của từng vai trò (CEO, trưởng bộ phận, Quản lý nhóm, nhân viên)
+- Lần sau bắt đầu từ: Vùng Tổ chức, bước 8 (quyền): dữ liệu nào không phải ai cũng xem được (lương, chấm công, thu chi, chi phí ads…); quyền sửa/duyệt khác nhau giữa các vai trò thế nào
 
 Các giai đoạn: 1. Bức tranh tổng thể → 2. Danh sách tính năng → 3. Làm rõ từng tính năng
 
