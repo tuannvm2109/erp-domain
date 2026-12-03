@@ -50,7 +50,8 @@ Chuyên gia yêu cầu làm quy trình duyệt cơ bản trước, chưa cần t
 - **Khi:** có một thứ cần duyệt liên quan tới tiền (đề nghị thanh toán, tạm ứng…).
 - **Thì:** duyệt lần lượt: Kế toán trưởng → CFO → CEO. Người sau chỉ duyệt khi người trước đã duyệt. Khoản nhỏ cũng phải qua đủ 3 người.
 - **Ví dụ:** một nhân viên Marketing đề nghị thanh toán 500.000đ tiền thuê studio quay. Kế toán trưởng duyệt xong mới tới CFO, CFO duyệt xong mới tới CEO. Dù chỉ 500.000đ vẫn phải qua đủ 3 người.
-- **Chưa rõ:** có cần trưởng phòng của người đề nghị duyệt trước Kế toán trưởng không.
+- **Thêm bước trước:** với một số hoá đơn đơn giản, có thể thêm kế toán viên duyệt trước Kế toán trưởng. Nhưng luồng mặc định luôn là 3 người Kế toán trưởng → CFO → CEO.
+- **Chưa rõ:** hoá đơn "đơn giản" là thế nào, ai quyết định thêm kế toán viên; có cần trưởng phòng của người đề nghị duyệt trước không.
 
 ### QT-03: Không đồng ý thì trả về bước trước để trình lại
 - **Khi:** người duyệt ở một bước không đồng ý.
@@ -89,7 +90,8 @@ Chuyên gia yêu cầu làm quy trình duyệt cơ bản trước, chưa cần t
 ### QT-09: Người gửi chọn người duyệt cho từng cấp
 - **Thì:** khi tạo giấy tờ cần duyệt, có mục để người gửi chọn người duyệt cho từng cấp (cấp 1, cấp 2…). Nhờ vậy luồng duyệt tuỳ chỉnh được theo từng trường hợp.
 - **Ví dụ:** nhân viên gửi order một media bình thường, chọn cấp 1 là trưởng phòng Video. Với một media quan trọng, nhân viên chọn thêm trưởng phòng Content và CEO cùng duyệt.
-- **Chưa rõ:** hệ thống có gợi ý sẵn luồng mặc định (theo QT-01) để người gửi sửa, hay người gửi chọn từ đầu; việc liên quan tới tiền có được chọn người duyệt không (QT-02 và QT-05 nói tiền phải đi đúng luồng, nên có lẽ là không, cần xác nhận).
+- **Không áp dụng:** việc liên quan tới tiền: không được chọn người duyệt, luôn đi đúng luồng QT-02 (chuyên gia xác nhận).
+- **Chưa rõ:** hệ thống có gợi ý sẵn luồng mặc định (theo QT-01) để người gửi sửa, hay người gửi chọn từ đầu.
 
 ## 6. Vai trò và quyền
 Chưa có

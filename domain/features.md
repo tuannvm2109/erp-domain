@@ -3,7 +3,7 @@
 ## Tiến độ
 - Giai đoạn hiện tại: **3. Làm rõ từng tính năng**
 - Tính năng đang làm rõ: vùng 2 Duyệt dùng chung (`approval`), bước 7–9 (thời hạn, quyền, thông báo)
-- Lần sau bắt đầu từ: Vùng Duyệt: QT-09 có luồng mặc định gợi ý sẵn không, tiền có được chọn người duyệt không; rồi tóm tắt vùng
+- Lần sau bắt đầu từ: Vùng Duyệt: tóm tắt vùng cho chuyên gia xác nhận, rồi sang vùng 3 Dữ liệu sàn
 
 Các giai đoạn: 1. Bức tranh tổng thể → 2. Danh sách tính năng → 3. Làm rõ từng tính năng
 
