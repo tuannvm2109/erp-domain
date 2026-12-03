@@ -40,7 +40,7 @@ Chưa có
 Chưa có
 
 ## 10. Câu hỏi chưa trả lời
-- [ ] Lấy cấu hình các quy trình duyệt đang chạy trên DingTalk (danh sách mẫu đơn, các bước duyệt).
+- [ ] (Không bắt buộc) Quy trình duyệt hiện tại trên DingTalk: chuyên gia chọn làm quy trình cơ bản trước (QT-01, QT-02).
 - [ ] Đơn nghỉ phép: quản lý trực tiếp duyệt trước rồi tới Nhân sự, hay cả hai cùng duyệt, hay một trong hai là đủ?
 - [ ] "Quản lý" duyệt bài viết, media, ads là quản lý trực tiếp hay trưởng bộ phận? Ai được cấp quyền tự duyệt cho nhân viên?
 - [ ] Các loại khác (đề nghị thanh toán, tạm ứng, kết quả công việc, phiếu kho…) ai duyệt?

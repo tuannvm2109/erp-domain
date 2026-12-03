@@ -2,8 +2,8 @@
 
 ## Tiến độ
 - Giai đoạn hiện tại: **3. Làm rõ từng tính năng**
-- Tính năng đang làm rõ: vùng 2 Duyệt dùng chung (`approval`), bước 1 (câu chuyện thật). Vùng 1 Tổ chức đã xong bản Nháp
-- Lần sau bắt đầu từ: Vùng Duyệt: xin chuyên gia ảnh chụp/xuất file các quy trình duyệt trên DingTalk; hỏi đơn nghỉ phép duyệt theo thứ tự nào
+- Tính năng đang làm rõ: vùng 2 Duyệt dùng chung (`approval`), bước 3–7 (các bước, ngoại lệ, con số)
+- Lần sau bắt đầu từ: Vùng Duyệt: QT-02 thứ tự 3 người duyệt và có theo số tiền không; bị từ chối / trả về sửa thì sao
 
 Các giai đoạn: 1. Bức tranh tổng thể → 2. Danh sách tính năng → 3. Làm rõ từng tính năng
 

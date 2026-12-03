@@ -8,6 +8,7 @@ Mỗi khái niệm chỉ có **một** tên trong code. Agent và dev phải dù
 | Nhân viên | `Employee` | Người làm việc trong công ty, có tài khoản đăng nhập hệ thống | Chưa có | | Tổ chức | Nháp |
 | Quản lý trực tiếp | `directManager` | Người quản lý ngay trên một nhân viên: trưởng bộ phận, hoặc Quản lý nhóm ở phòng Vận hành. Là người giao brand và thêm quyền | Chưa có | Trưởng bộ phận | Tổ chức | Nháp |
 | Trưởng bộ phận | `DepartmentHead` | Người đứng đầu một phòng ban. Mỗi phòng có 1 trưởng bộ phận | Chưa có | Quản lý nhóm | Tổ chức | Nháp |
+| Kế toán trưởng | `ChiefAccountant` | Người đứng đầu phòng Kế toán; duyệt các việc liên quan tới tiền cùng CFO và CEO | Chưa có | CFO | Tổ chức, Duyệt | Nháp |
 | Quản lý nhóm | `TeamManager` | Cấp quản lý dưới trưởng bộ phận, hiện chỉ có ở phòng Vận hành | Chưa có | Trưởng bộ phận | Tổ chức | Nháp |
 | Brand | `Brand` | Thương hiệu mà nhân viên Vận hành phụ trách bán. Mỗi nhân viên phụ trách 1–2 brand | Chưa có | Gian hàng (chưa rõ khác nhau thế nào) | Vận hành | Nháp |
 | B2B (phòng) | `BusinessDevelopment` | Phòng Phát triển kinh doanh: bán sỉ sản phẩm của các nhãn hàng công ty có sang chuỗi bán lẻ | Bán cho Thế Giới Di Động, CellphoneS | Nền tảng B2B của brand (chưa rõ có phải cùng một thứ) | Tổ chức | Nháp |
