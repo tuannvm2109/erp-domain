@@ -3,7 +3,7 @@
 ## Tiến độ
 - Giai đoạn hiện tại: **3. Làm rõ từng tính năng**
 - Tính năng đang làm rõ: vùng 1 Tổ chức & phân quyền (`organization`), bước 10–11 (liên quan, số liệu)
-- Lần sau bắt đầu từ: Vùng Tổ chức, bước 11: cần xem danh sách/thống kê gì về nhân viên, brand, quyền; sau đó tóm tắt vùng cho chuyên gia xác nhận
+- Lần sau bắt đầu từ: Vùng Tổ chức: tóm tắt vùng cho chuyên gia xác nhận, rồi sang vùng 2 Duyệt dùng chung
 
 Các giai đoạn: 1. Bức tranh tổng thể → 2. Danh sách tính năng → 3. Làm rõ từng tính năng
 
