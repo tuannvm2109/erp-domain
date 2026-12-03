@@ -3,7 +3,7 @@
 ## Tiến độ
 - Giai đoạn hiện tại: **3. Làm rõ từng tính năng**
 - Tính năng đang làm rõ: vùng 1 Tổ chức & phân quyền (`organization`), bước 5–6 (tình trạng, ngoại lệ)
-- Lần sau bắt đầu từ: Vùng Tổ chức: khi nhân viên nghỉ việc hoặc chuyển phòng thì tài khoản, brand, quyền xử lý thế nào
+- Lần sau bắt đầu từ: Vùng Tổ chức: tài khoản người nghỉ việc khoá hay xoá; khi chuyển phòng quyền cũ giữ bao lâu, ai tắt
 
 Các giai đoạn: 1. Bức tranh tổng thể → 2. Danh sách tính năng → 3. Làm rõ từng tính năng
 
