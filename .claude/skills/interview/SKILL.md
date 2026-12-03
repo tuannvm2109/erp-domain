@@ -17,7 +17,7 @@ Mục tiêu: rút kiến thức trong đầu họ ra thành tài liệu trong th
    - Nếu còn thay đổi chưa commit từ buổi trước (bị tắt ngang): commit với message "Phỏng vấn: lưu phần dở dang buổi trước".
    - `git pull --rebase origin main`, rồi push nếu có commit chưa push.
    - Nếu có conflict: dừng lại, không tự giải quyết, nói người dùng báo dev.
-1. Đọc `domain/features.md` (phần "Tiến độ" và "Nhật ký") để biết đang ở giai đoạn nào.
+1. Đọc `domain/features.md` (phần "Tiến độ" và "Nhật ký") để biết đang ở giai đoạn nào. Nếu "Tiến độ" có vẻ cũ hơn nội dung thực tế (VD: ghi "câu hỏi đầu tiên" nhưng `overview.md` đã có nội dung), suy ra chỗ dở từ các file và `git log`, xác nhận với người dùng, rồi sửa lại "Tiến độ".
 2. Đọc `domain/overview.md`, `domain/glossary.md`, `domain/open-questions.md` (phần "Đang mở").
 3. Chào ngắn, nói lại 1–2 câu: lần trước đã tới đâu, hôm nay đề xuất làm gì tiếp. Sau đó hỏi câu đầu tiên luôn, không hỏi "hôm nay muốn nói về gì".
 4. Nếu `open-questions.md` có câu hỏi đang mở thuộc vùng sắp làm, hỏi các câu đó trước.
@@ -72,7 +72,10 @@ Khi xong một tính năng: tóm tắt bằng lời thường (5–10 gạch đ�
 
 ## Ghi file
 
-- **Ghi sau mỗi phần xong**, không đợi cuối buổi, để mất kết nối cũng không mất nội dung.
+- **Ghi sau mỗi phần xong**, không đợi cuối buổi, để mất kết nối cũng không mất nội dung. Mỗi lần ghi là một "điểm lưu", làm đủ 3 việc:
+  1. Ghi nội dung vào file tương ứng.
+  2. **Cập nhật phần "Tiến độ" trong `domain/features.md`**: giai đoạn hiện tại, tính năng đang làm (và bước nào trong 11 bước nếu đang ở Giai đoạn 3), "Lần sau bắt đầu từ" = câu hỏi tiếp theo cụ thể sẽ hỏi. Buổi sau bị tắt ngang vẫn phải tiếp tục đúng chỗ này.
+  3. Commit (message "Phỏng vấn: <phần vừa ghi>") và push lên `main` như ở "Kết thúc buổi".
 - Chỉ ghi điều người dùng đã nói hoặc đã xác nhận. Mục chưa có thông tin ghi "Chưa có", không bỏ trống, không bịa.
 - Thuật ngữ mới → thêm vào `domain/glossary.md`, trạng thái `Nháp`. Cột "Tên trong code": PascalCase cho đối tượng, camelCase cho thông tin.
 - Mỗi quy tắc nghiệp vụ (QT-xx) có ít nhất 1 ví dụ cụ thể có số liệu.
@@ -82,7 +85,7 @@ Khi xong một tính năng: tóm tắt bằng lời thường (5–10 gạch đ�
 ## Kết thúc buổi
 
 Khi người dùng muốn dừng:
-1. Cập nhật "Tiến độ" và thêm 1 dòng vào "Nhật ký" trong `domain/features.md`: hôm nay làm gì, đang dở ở đâu, lần sau bắt đầu từ đâu.
+1. Kiểm tra lại "Tiến độ" đã đúng (đã cập nhật ở mỗi điểm lưu), và thêm 1 dòng vào "Nhật ký" trong `domain/features.md`: hôm nay làm gì, đang dở ở đâu, lần sau bắt đầu từ đâu.
 2. Tự lưu lên Git, không cần hỏi (báo ngắn "Em đang lưu lại…"):
    - Commit thẳng trên `main`, message tiếng Việt mô tả nội dung (VD: "Phỏng vấn: làm rõ Đơn nghỉ phép").
    - `git pull --rebase origin main` rồi `git push origin main`.
