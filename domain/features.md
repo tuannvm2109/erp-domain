@@ -3,7 +3,7 @@
 ## Tiến độ
 - Giai đoạn hiện tại: **3. Làm rõ từng tính năng**
 - Tính năng đang làm rõ: vùng 2 Duyệt dùng chung (`approval`), bước 3–7 (các bước, ngoại lệ, con số)
-- Lần sau bắt đầu từ: Vùng Duyệt: QT-03 người duyệt đầu trả về thì về người gửi?, có từ chối hẳn không; người gửi huỷ giữa chừng; người duyệt vắng mặt
+- Lần sau bắt đầu từ: Vùng Duyệt: QT-05 uỷ quyền (ai cho ai, bao lâu, có áp dụng duyệt tiền không); rút đơn khi đang chờ duyệt
 
 Các giai đoạn: 1. Bức tranh tổng thể → 2. Danh sách tính năng → 3. Làm rõ từng tính năng
 

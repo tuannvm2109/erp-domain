@@ -26,6 +26,10 @@ Chưa có danh sách tình trạng đầy đủ. Đã biết:
 
 - **Duyệt lần lượt:** người sau chỉ duyệt khi người trước đã duyệt (QT-02).
 - **Trả về:** người duyệt không đồng ý thì trả về bước duyệt ngay trước đó, để bước đó xem lại và trình duyệt lại (QT-03).
+- **Từ chối hẳn / rút đơn:** cấp nhận giấy tờ bị trả về có thể dừng hẳn (QT-04).
+- **Uỷ quyền:** người duyệt vắng có thể uỷ quyền (QT-05).
+
+Các tình trạng đã nhắc tới: chờ duyệt (ở bước nào), bị trả về, đã duyệt, bị từ chối, đã rút. Tên gọi chính thức: Chưa có.
 
 ## 5. Quy tắc nghiệp vụ
 Chuyên gia yêu cầu làm quy trình duyệt cơ bản trước, chưa cần theo đúng quy trình DingTalk hiện tại.
@@ -47,7 +51,19 @@ Chuyên gia yêu cầu làm quy trình duyệt cơ bản trước, chưa cần t
 - **Khi:** người duyệt ở một bước không đồng ý.
 - **Thì:** giấy tờ được trả về bước duyệt ngay trước đó, để bước đó xem lại và trình duyệt lại.
 - **Ví dụ:** đề nghị thanh toán 500.000đ đã qua Kế toán trưởng, tới CFO thì CFO không đồng ý. Đề nghị quay về Kế toán trưởng; Kế toán trưởng xem lại rồi trình lại lên CFO.
-- **Chưa rõ:** người duyệt đầu tiên không đồng ý thì trả về người gửi phải không; có cách từ chối hẳn (huỷ luôn) không.
+- **Người duyệt đầu tiên không đồng ý:** trả về người gửi (cấp trước đó) để sửa và gửi lại.
+- **Ngoại lệ:** xem QT-04.
+
+### QT-04: Không làm nữa thì từ chối hẳn hoặc rút đơn
+- **Khi:** giấy tờ bị trả về một cấp, và cấp đó quyết định không triển khai nữa.
+- **Thì:** cấp đó từ chối hẳn (nếu là người duyệt) hoặc rút đơn (nếu là người gửi). Giấy tờ kết thúc, không đi tiếp.
+- **Ví dụ:** đề nghị thanh toán 500.000đ bị CFO trả về Kế toán trưởng. Kế toán trưởng thấy không cần chi nữa nên từ chối hẳn. Hoặc: Kế toán trưởng trả về nhân viên Marketing đã gửi, nhân viên thấy không cần thuê studio nữa nên rút đơn.
+- **Chưa rõ:** người gửi có được rút đơn khi đơn đang chờ duyệt (chưa bị trả về) không.
+
+### QT-05: Người duyệt có thể uỷ quyền
+- **Thì:** có tình trạng uỷ quyền: người duyệt vắng mặt có thể uỷ quyền cho người khác duyệt thay.
+- **Ví dụ:** Chưa có.
+- **Chưa rõ:** ai được uỷ quyền cho ai; uỷ quyền trong bao lâu; người được uỷ quyền có duyệt được việc liên quan tới tiền không.
 
 ## 6. Vai trò và quyền
 Chưa có
