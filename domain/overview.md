@@ -12,8 +12,21 @@ Công ty là một agency thương mại điện tử (Agency Ecommerce). Hệ t
 - Tạo nhanh các văn bản lặp đi lặp lại theo biểu mẫu có sẵn.
 - Có thể nối với Claude (qua MCP hoặc cách khác) để làm chatbot tra nhanh công việc có trong hệ thống.
 - Kết nối với nguồn dữ liệu bên ngoài: phần mềm kế toán MISA, dữ liệu quảng cáo Meta (Facebook), bài đăng trên fanpage…
+Về các gian hàng: có cả gian hàng của chính công ty và gian hàng vận hành cùng đối tác.
+
 ## Tổ chức
-_(Số người, phòng ban / nhóm)_
+Khoảng 70 người. Ban Giám đốc điều phối trực tiếp 10 phòng ban:
+
+1. Marketing (có đội Performance)
+2. Kế toán
+3. Vận hành (Operation)
+4. Nội dung (Content)
+5. Thiết kế (Design)
+6. Phát trực tiếp
+7. Chuỗi cung ứng (Supply Chain)
+8. Phát triển kinh doanh (Business Development)
+9. Kho (Warehouse)
+10. Chăm sóc khách hàng (Customer Service)
 
 ## Cách đang làm hiện tại
 _(Đang dùng gì, khổ nhất ở đâu)_
