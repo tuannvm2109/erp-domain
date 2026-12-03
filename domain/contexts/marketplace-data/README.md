@@ -54,7 +54,9 @@ Tên chính xác của các trạng thái: Chưa có.
   2. Nếu vẫn không được: tải file Excel báo cáo từ sàn về rồi nhập vào hệ thống.
 - **Ví dụ (tiếp):** 09:15 Quản lý nhóm phụ trách Anker bấm đồng bộ lại, vẫn lỗi. Quản lý tải file Excel đơn hàng ngày 02/12 từ Shopee Anker và nhập vào; báo cáo có đủ số liệu 02/12.
 - **Ghi chú:** đây là ngoại lệ của vùng Tổ chức QT-07 (dữ liệu đồng bộ chỉ Dev và CEO sửa): quản lý được nhập file từ sàn khi đồng bộ lỗi.
-- **Chưa rõ:** dữ liệu nhập từ file có được đánh dấu là "nhập tay" không; nếu sau đó đồng bộ chạy lại được thì lấy số nào.
+- **Số nhập tay:** có ghi chú "nhập tay". Sau đó Dev hoặc trưởng phòng làm bước **thống nhất dữ liệu**: thay số nhập tay trên dashboard bằng số chuẩn.
+- **Ghi chú:** bước thống nhất có thể làm ở một công cụ khác, rồi tích hợp kết quả vào dashboard.
+- **Chưa rõ:** "số chuẩn" lấy từ đâu (lần đồng bộ sau thành công, hay nguồn khác); thống nhất làm khi nào.
 
 ### QT-03: Đang lỗi thì báo cáo ghi rõ chưa cập nhật, dữ liệu để trống
 - **Khi:** một shop đang ở trạng thái Lỗi đồng bộ.
@@ -75,10 +77,22 @@ Mục đích: người dùng số liệu biết dữ liệu nào đang lỗi đ�
 Chưa rõ: ngoài dashboard có cần báo riêng cho Dev/quản lý (tin nhắn, thông báo) không.
 
 ## 8. Liên quan tới vùng khác
-Chưa có
+| Vùng | Dùng dữ liệu sàn để làm gì |
+|---|---|
+| Dashboard & báo cáo (`reporting`) | Báo cáo kết quả bán hàng; hiện trạng thái lỗi đồng bộ (mục 7) |
+| Quảng cáo (`advertising`) | Báo cáo quảng cáo |
+| KPI (`kpi`) | Tính KPI |
+| Trợ lý AI (`ai-assistant`) | Phân tích, tìm insight, dự báo (xem mục 9) |
 
 ## 9. Số liệu và báo cáo
-Chưa có
+Chỉ số sàn đưa ra chỉ là chỉ số cơ bản. Chuyên gia muốn hệ thống phân tích thêm để tìm insight:
+- So sánh ngày này với ngày trước.
+- So sánh với trung vị, với trung bình.
+- So sánh top xu hướng (top trend).
+- Dự báo doanh số dựa trên dữ liệu có sẵn.
+- Dùng kỹ năng AI và phân tích dữ liệu.
+
+Chi tiết từng báo cáo sẽ làm rõ ở vùng Dashboard & báo cáo (`reporting`).
 
 ## 10. Câu hỏi chưa trả lời
 - [ ] Một brand có thể có nhiều shop trên cùng một sàn không?
