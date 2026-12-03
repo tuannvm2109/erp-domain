@@ -1,10 +1,17 @@
 # Tổng quan hệ thống
 
-> Trạng thái: Chưa bắt đầu. Điền ở Giai đoạn 1 của buổi phỏng vấn (`/interview`).
+> Trạng thái: Nháp. Điền ở Giai đoạn 1 của buổi phỏng vấn (`/interview`).
 
 ## Mô tả ngắn
-_(3–5 dòng: công ty làm gì, hệ thống giải quyết vấn đề gì)_
+Công ty là một agency thương mại điện tử (Agency Ecommerce). Hệ thống giúp quản lý công việc nhân sự đang làm. Theo lời chuyên gia, hệ thống cần:
 
+- Có dashboard thời gian thực (hoặc trễ ít) xem báo cáo bán hàng từ nhiều gian hàng do chính công ty vận hành trên Shopee, TikTok Shop, Lazada. Ngoài ra còn các báo cáo khác như tồn kho, B2B…
+- Giao việc giữa các phòng ban, có cơ chế cấp quyền quản trị.
+- Có các chức năng cơ bản của phòng Nhân sự.
+- Lưu đường link tới ấn phẩm truyền thông, video… theo từng loại tài liệu.
+- Tạo nhanh các văn bản lặp đi lặp lại theo biểu mẫu có sẵn.
+- Có thể nối với Claude (qua MCP hoặc cách khác) để làm chatbot tra nhanh công việc có trong hệ thống.
+- Kết nối với nguồn dữ liệu bên ngoài: phần mềm kế toán MISA, dữ liệu quảng cáo Meta (Facebook), bài đăng trên fanpage…
 ## Tổ chức
 _(Số người, phòng ban / nhóm)_
 
