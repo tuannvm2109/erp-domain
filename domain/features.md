@@ -14,11 +14,11 @@ Trạng thái: `Chưa làm` → `Đang làm` → `Nháp` → `Đã chốt`
 
 | # | Thứ tự làm rõ | Tính năng | Vùng | Ai dùng | Ưu tiên | Trạng thái |
 |---|---|---|---|---|---|---|
-| F-01 | Chưa có | Tự đồng bộ dữ liệu Shopee hằng ngày cho 8 brand: sản phẩm, đơn hàng, quảng cáo, Live, Video, Affiliate, hoàn/hủy, tiền về ví | Chưa có (người dùng xếp nhóm: Dữ liệu sàn (Soi shop)) | Chưa có | Chưa có | Chưa làm |
-| F-02 | Chưa có | Đồng bộ dữ liệu TikTok Shop: tổng quan, quảng cáo GMV Max | Chưa có (người dùng xếp nhóm: Dữ liệu sàn (Soi shop)) | Chưa có | Chưa có | Chưa làm |
-| F-03 | Chưa có | Gợi ý loại/giữ video trong chiến dịch GMV Max, có người xác nhận mới chạy | Chưa có (người dùng xếp nhóm: Dữ liệu sàn (Soi shop)) | Chưa có | Chưa có | Chưa làm |
-| F-04 | Chưa có | Màn hình "Hiểu shop mỗi ngày": việc cần xử lý hôm nay của từng shop | Chưa có (người dùng xếp nhóm: Dữ liệu sàn (Soi shop)) | Chưa có | Chưa có | Chưa làm |
-| F-05 | Chưa có | Gom tất cả brand vào một màn hình, so với target tháng | Chưa có (người dùng xếp nhóm: Dữ liệu sàn (Soi shop)) | Chưa có | Chưa có | Chưa làm |
+| F-01 | Chưa có | Tự đồng bộ dữ liệu Shopee hằng ngày cho 8 brand: sản phẩm, đơn hàng, quảng cáo, Live, Video, Affiliate, hoàn/hủy, tiền về ví | Chưa có (người dùng xếp nhóm: Dữ liệu sàn (Soi shop)) | Tất cả phòng ban | Phải có | Chưa làm |
+| F-02 | Chưa có | Đồng bộ dữ liệu TikTok Shop: tổng quan, quảng cáo GMV Max | Chưa có (người dùng xếp nhóm: Dữ liệu sàn (Soi shop)) | Tất cả phòng ban | Phải có | Chưa làm |
+| F-03 | Chưa có | Gợi ý loại/giữ video trong chiến dịch GMV Max, có người xác nhận mới chạy | Chưa có (người dùng xếp nhóm: Dữ liệu sàn (Soi shop)) | Chưa có | Nên có | Chưa làm |
+| F-04 | Chưa có | Màn hình "Hiểu shop mỗi ngày": việc cần xử lý hôm nay của từng shop | Chưa có (người dùng xếp nhóm: Dữ liệu sàn (Soi shop)) | Tất cả phòng ban | Phải có | Chưa làm |
+| F-05 | Chưa có | Gom tất cả brand vào một màn hình, so với target tháng | Chưa có (người dùng xếp nhóm: Dữ liệu sàn (Soi shop)) | Tất cả phòng ban | Phải có | Chưa làm |
 | F-06 | Chưa có | Một dashboard cho mọi brand, mọi sàn | Chưa có (người dùng xếp nhóm: Dashboard và báo cáo) | Chưa có | Chưa có | Chưa làm |
 | F-07 | Chưa có | So với hôm qua, cùng kỳ tháng trước và target, chỉ ra nguyên nhân tăng/giảm | Chưa có (người dùng xếp nhóm: Dashboard và báo cáo) | Chưa có | Chưa có | Chưa làm |
 | F-08 | Chưa có | Cảnh báo sớm khi ROAS thấp, chi phí tăng, doanh thu tụt | Chưa có (người dùng xếp nhóm: Dashboard và báo cáo) | Chưa có | Chưa có | Chưa làm |
