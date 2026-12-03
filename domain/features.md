@@ -3,7 +3,7 @@
 ## Tiến độ
 - Giai đoạn hiện tại: **2. Danh sách tính năng**
 - Tính năng đang làm rõ: _chưa có_
-- Lần sau bắt đầu từ: Giai đoạn 2, bước 3 (ai dùng, mức ưu tiên). Đã xong nhóm Dữ liệu sàn, Dashboard, Quảng cáo, ERP vận hành. Câu tiếp theo: xếp ưu tiên nhóm AI (F-22 đến F-25)
+- Lần sau bắt đầu từ: Giai đoạn 2, bước 3 (ai dùng, mức ưu tiên). Đã xong nhóm Dữ liệu sàn, Dashboard, Quảng cáo, ERP vận hành, AI. Câu tiếp theo: xếp ưu tiên nhóm Giai đoạn 2 (F-26, F-27) và Hạ tầng (F-28 đến F-30)
 
 Các giai đoạn: 1. Bức tranh tổng thể → 2. Danh sách tính năng → 3. Làm rõ từng tính năng
 
@@ -35,10 +35,10 @@ Trạng thái: `Chưa làm` → `Đang làm` → `Nháp` → `Đã chốt`
 | F-19 | Chưa có | Thu chi: ngân sách phòng ban, đề nghị thanh toán, tạm ứng | Chưa có (người dùng xếp nhóm: ERP vận hành (Nhịp vận hành)) | Tất cả phòng ban | Phải có (chưa ưu tiên cao, chỉ cần nghiệp vụ cơ bản trước) | Chưa làm |
 | F-20 | Chưa có | Kho: phiếu nhập/xuất, đơn mua hàng, trả hàng | Chưa có (người dùng xếp nhóm: ERP vận hành (Nhịp vận hành)) | Tất cả phòng ban | Phải có (chưa ưu tiên cao, chỉ cần nghiệp vụ cơ bản trước) | Chưa làm |
 | F-21 | Chưa có | Luồng duyệt nhiều cấp, phân quyền theo vai trò, thông báo realtime | Chưa có (người dùng xếp nhóm: ERP vận hành (Nhịp vận hành)) | Tất cả phòng ban | Phải có (chưa ưu tiên cao, chỉ cần nghiệp vụ cơ bản trước) | Chưa làm |
-| F-22 | Chưa có | Trợ lý AI hỏi số liệu bằng lời thường, mỗi người chỉ thấy dữ liệu đúng quyền, có ghi log | Chưa có (người dùng xếp nhóm: AI) | Chưa có | Chưa có | Chưa làm |
-| F-23 | Chưa có | Chế độ Tư vấn: sau số liệu đưa 2-3 gợi ý hành động | Chưa có (người dùng xếp nhóm: AI) | Chưa có | Chưa có | Chưa làm |
-| F-24 | Chưa có | Chatbot nội bộ trả lời SOP, bảng giá, phí sàn, chính sách brand, có dẫn link nguồn | Chưa có (người dùng xếp nhóm: AI) | Chưa có | Chưa có | Chưa làm |
-| F-25 | Chưa có | AI soạn nháp báo cáo tháng, kế hoạch ngân sách, đối soát ví với đơn hàng để người duyệt | Chưa có (người dùng xếp nhóm: AI) | Chưa có | Chưa có | Chưa làm |
+| F-22 | Chưa có | Trợ lý AI hỏi số liệu bằng lời thường, mỗi người chỉ thấy dữ liệu đúng quyền, có ghi log | Chưa có (người dùng xếp nhóm: AI) | Tất cả phòng ban | Nên có (nâng cấp dần; chủ yếu cần kết nối được với Claude) | Chưa làm |
+| F-23 | Chưa có | Chế độ Tư vấn: sau số liệu đưa 2-3 gợi ý hành động | Chưa có (người dùng xếp nhóm: AI) | Tất cả phòng ban | Nên có (nâng cấp dần; chủ yếu cần kết nối được với Claude) | Chưa làm |
+| F-24 | Chưa có | Chatbot nội bộ trả lời SOP, bảng giá, phí sàn, chính sách brand, có dẫn link nguồn | Chưa có (người dùng xếp nhóm: AI) | Tất cả phòng ban | Nên có (nâng cấp dần; chủ yếu cần kết nối được với Claude) | Chưa làm |
+| F-25 | Chưa có | AI soạn nháp báo cáo tháng, kế hoạch ngân sách, đối soát ví với đơn hàng để người duyệt | Chưa có (người dùng xếp nhóm: AI) | Tất cả phòng ban | Nên có (nâng cấp dần; chủ yếu cần kết nối được với Claude) | Chưa làm |
 | F-26 | Chưa có | Chatbot trực đêm trả lời khách trên Shopee/TikTok từ 22:00 đến 08:00, ca khó chuyển cho ca sáng | Chưa có (người dùng xếp nhóm: Giai đoạn 2) | Chưa có | Chưa có | Chưa làm |
 | F-27 | Chưa có | Tự động chỉnh ngân sách ads Shopee/TikTok | Chưa có (người dùng xếp nhóm: Giai đoạn 2) | Chưa có | Chưa có | Chưa làm |
 | F-28 | Chưa có | Chạy trên server riêng của Eroc, backup hằng ngày | Chưa có (người dùng xếp nhóm: Hạ tầng và bảo mật) | Chưa có | Chưa có | Chưa làm |
