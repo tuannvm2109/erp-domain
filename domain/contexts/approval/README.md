@@ -61,9 +61,10 @@ Chuyên gia yêu cầu làm quy trình duyệt cơ bản trước, chưa cần t
 - **Chưa rõ:** người gửi có được rút đơn khi đơn đang chờ duyệt (chưa bị trả về) không.
 
 ### QT-05: Người duyệt có thể uỷ quyền
-- **Thì:** có tình trạng uỷ quyền: người duyệt vắng mặt có thể uỷ quyền cho người khác duyệt thay.
-- **Ví dụ:** Chưa có.
-- **Chưa rõ:** ai được uỷ quyền cho ai; uỷ quyền trong bao lâu; người được uỷ quyền có duyệt được việc liên quan tới tiền không.
+- **Thì:** có tình trạng uỷ quyền: người duyệt vắng mặt có thể uỷ quyền cho người khác duyệt thay. Chỉ được uỷ quyền lên cấp cao hơn mình.
+- **Không áp dụng:** việc liên quan tới tiền (QT-02) không được uỷ quyền, phải đi đúng luồng Kế toán trưởng → CFO → CEO.
+- **Ví dụ:** trưởng phòng Marketing đi công tác, uỷ quyền cho CEO duyệt bài viết thay. Trưởng phòng Marketing không được uỷ quyền cho một nhân viên Marketing. CFO đi công tác 5 ngày thì không uỷ quyền phần duyệt tiền cho Kế toán trưởng được; đề nghị thanh toán phải chờ CFO.
+- **Chưa rõ:** "cấp cao hơn" là quản lý trực tiếp của người uỷ quyền hay bất kỳ ai cấp cao hơn; uỷ quyền theo khoảng ngày hay từng việc.
 
 ## 6. Vai trò và quyền
 Chưa có
