@@ -16,7 +16,7 @@ Trạng thái: `Chưa làm` → `Đang làm` → `Nháp` → `Đã chốt`
 |---|---|---|---|---|---|---|
 | F-01 | Chưa có | Tự đồng bộ dữ liệu Shopee hằng ngày cho 8 brand: sản phẩm, đơn hàng, quảng cáo, Live, Video, Affiliate, hoàn/hủy, tiền về ví | Chưa có (người dùng xếp nhóm: Dữ liệu sàn (Soi shop)) | Tất cả phòng ban | Phải có | Chưa làm |
 | F-02 | Chưa có | Đồng bộ dữ liệu TikTok Shop: tổng quan, quảng cáo GMV Max | Chưa có (người dùng xếp nhóm: Dữ liệu sàn (Soi shop)) | Tất cả phòng ban | Phải có | Chưa làm |
-| F-03 | Chưa có | Gợi ý loại/giữ video trong chiến dịch GMV Max, có người xác nhận mới chạy | Chưa có (người dùng xếp nhóm: Dữ liệu sàn (Soi shop)) | Chưa có | Nên có | Chưa làm |
+| F-03 | Chưa có | Gợi ý loại/giữ video trong chiến dịch GMV Max, có người xác nhận mới chạy | Chưa có (người dùng xếp nhóm: Dữ liệu sàn (Soi shop)) | Marketing, Vận hành, Video team | Nên có | Chưa làm |
 | F-04 | Chưa có | Màn hình "Hiểu shop mỗi ngày": việc cần xử lý hôm nay của từng shop | Chưa có (người dùng xếp nhóm: Dữ liệu sàn (Soi shop)) | Tất cả phòng ban | Phải có | Chưa làm |
 | F-05 | Chưa có | Gom tất cả brand vào một màn hình, so với target tháng | Chưa có (người dùng xếp nhóm: Dữ liệu sàn (Soi shop)) | Tất cả phòng ban | Phải có | Chưa làm |
 | F-06 | Chưa có | Một dashboard cho mọi brand, mọi sàn | Chưa có (người dùng xếp nhóm: Dashboard và báo cáo) | Tất cả phòng ban | Phải có | Chưa làm |
@@ -24,10 +24,10 @@ Trạng thái: `Chưa làm` → `Đang làm` → `Nháp` → `Đã chốt`
 | F-08 | Chưa có | Cảnh báo sớm khi ROAS thấp, chi phí tăng, doanh thu tụt | Chưa có (người dùng xếp nhóm: Dashboard và báo cáo) | Vận hành, Marketing | Nên có | Chưa làm |
 | F-09 | Chưa có | Mỗi sáng 08:30 tự gửi tóm tắt AI vào nhóm Zalo, mỗi brand một tin | Chưa có (người dùng xếp nhóm: Dashboard và báo cáo) | Tất cả phòng ban | Nên có | Chưa làm |
 | F-10 | Chưa có | Tự tổng hợp chi phí ads tuần/tháng từ Shopee, TikTok, Google, Facebook, thay cho báo cáo làm tay | Chưa có (người dùng xếp nhóm: Dashboard và báo cáo) | Kế toán, Vận hành, Marketing, Ban Giám đốc | Phải có | Chưa làm |
-| F-11 | Chưa có | Agent AI Facebook Ads (mua bên thứ 3): tự tối ưu theo quy tắc, có trần ngân sách | Chưa có (người dùng xếp nhóm: Quảng cáo) | Chưa có | Chưa có | Chưa làm |
-| F-12 | Chưa có | Kéo chi phí Facebook Ads vào ERP, xem chi phí theo bài và theo brand | Chưa có (người dùng xếp nhóm: Quảng cáo) | Chưa có | Chưa có | Chưa làm |
-| F-13 | Chưa có | Theo dõi ads Shopee/TikTok theo giờ, cảnh báo khi vượt ngưỡng | Chưa có (người dùng xếp nhóm: Quảng cáo) | Chưa có | Chưa có | Chưa làm |
-| F-14 | Chưa có | Thay đổi lớn về ngân sách phải duyệt qua Zalo, có lưu lịch sử thay đổi | Chưa có (người dùng xếp nhóm: Quảng cáo) | Chưa có | Chưa có | Chưa làm |
+| F-11 | Chưa có | Agent AI Facebook Ads (mua bên thứ 3): tự tối ưu theo quy tắc, có trần ngân sách | Chưa có (người dùng xếp nhóm: Quảng cáo) | Marketing, Vận hành | Nên có | Chưa làm |
+| F-12 | Chưa có | Kéo chi phí Facebook Ads vào ERP, xem chi phí theo bài và theo brand | Chưa có (người dùng xếp nhóm: Quảng cáo) | Marketing, Vận hành | Nên có | Chưa làm |
+| F-13 | Chưa có | Theo dõi ads Shopee/TikTok theo giờ, cảnh báo khi vượt ngưỡng | Chưa có (người dùng xếp nhóm: Quảng cáo) | Marketing, Vận hành | Nên có | Chưa làm |
+| F-14 | Chưa có | Thay đổi lớn về ngân sách phải duyệt qua Zalo, có lưu lịch sử thay đổi. Chuyên gia bổ sung: có thể duyệt ngay trên hệ thống | Chưa có (người dùng xếp nhóm: Quảng cáo) | Marketing, Vận hành | Phải có | Chưa làm |
 | F-15 | Chưa có | Giao việc, dự án, kanban, duyệt kết quả | Chưa có (người dùng xếp nhóm: ERP vận hành (Nhịp vận hành)) | Chưa có | Chưa có | Chưa làm |
 | F-16 | Chưa có | Marketing: viết, duyệt, đăng bài, order media, lịch quay | Chưa có (người dùng xếp nhóm: ERP vận hành (Nhịp vận hành)) | Chưa có | Chưa có | Chưa làm |
 | F-17 | Chưa có | Số liệu và KPI theo tháng, mục tiêu năm/tháng | Chưa có (người dùng xếp nhóm: ERP vận hành (Nhịp vận hành)) | Chưa có | Chưa có | Chưa làm |
@@ -47,7 +47,7 @@ Trạng thái: `Chưa làm` → `Đang làm` → `Nháp` → `Đã chốt`
 | F-31 | Chưa có | Lưu link ấn phẩm truyền thông, video… theo từng loại tài liệu | Chưa có | Chưa có | Chưa có | Chưa làm |
 | F-32 | Chưa có | Tạo nhanh văn bản lặp đi lặp lại theo biểu mẫu có sẵn | Chưa có | Chưa có | Chưa có | Chưa làm |
 | F-33 | Chưa có | Kết nối phần mềm kế toán MISA | Chưa có | Chưa có | Chưa có | Chưa làm |
-| F-34 | Chưa có | Báo cáo tồn kho và báo cáo B2B | Chưa có | B2B, Vận hành, Chuỗi cung ứng, Kế toán | Nên có | Chưa làm |
+| F-34 | Chưa có | Báo cáo tồn kho và báo cáo B2B | Chưa có | B2B (cả phòng), Vận hành, Chuỗi cung ứng, Kế toán | Nên có | Chưa làm |
 | F-35 | Chưa có | Kết nối với DingTalk, phần mềm kho của Seven Seas (7Smarine, bên cho công ty thuê kho), và nếu được thì Lark (của ByteDance), vì dữ liệu đang nằm nhiều nơi | Chưa có | Chưa có | Chưa có | Chưa làm |
 | F-36 | Chưa có | Đào tạo: onboarding nhân viên mới, khoá học bắt buộc | Chưa có | Chưa có | Chưa có | Chưa làm |
 | F-37 | Chưa có | Trao đổi nội bộ: bảng tin, nhắn tin trong hệ thống | Chưa có | Chưa có | Chưa có | Chưa làm |
