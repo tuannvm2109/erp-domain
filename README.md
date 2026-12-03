@@ -1,48 +1,49 @@
 # ERP Domain Knowledge
 
 Repo này là **nguồn sự thật duy nhất về nghiệp vụ** của hệ thống vận hành nội bộ.
-Chưa có code. Mọi tài liệu ở đây do chuyên gia nghiệp vụ cung cấp (qua Domain Interviewer) và là đầu vào cho agent lập trình sau này.
+Chưa có code. Tài liệu được xây bằng cách chuyên gia nghiệp vụ trò chuyện với một agent phỏng vấn; agent ghi thẳng vào repo. Đây là đầu vào cho agent lập trình sau này.
 
 ## Cấu trúc
 
 ```
-AGENTS.md                  ← agent đọc file này đầu tiên
-CLAUDE.md                  ← trỏ sang AGENTS.md
+AGENTS.md / CLAUDE.md          ← luật cho agent
+.claude/skills/
+  interview/SKILL.md           ← /interview: agent phỏng vấn chuyên gia
+  review/SKILL.md              ← /review: dev kiểm tra chất lượng tài liệu
 domain/
-  README.md                ← mục lục các vùng nghiệp vụ + trạng thái
-  glossary.md              ← từ điển thuật ngữ dùng chung
-  open-questions.md        ← câu hỏi chưa trả lời (từ review hoặc từ lúc code)
+  overview.md                  ← tổng quan hệ thống (Giai đoạn 1)
+  features.md                  ← danh sách tính năng + tiến độ + nhật ký (Giai đoạn 2)
+  README.md                    ← mục lục các vùng nghiệp vụ
+  glossary.md                  ← từ điển thuật ngữ
+  open-questions.md            ← câu hỏi chưa trả lời
   contexts/
-    _template.md           ← khuôn cho mỗi vùng nghiệp vụ
-    leave-requests/        ← vùng chạy thử: Đơn từ
-  decisions/               ← ghi lại các quyết định quan trọng
-tools/
-  interviewer-instructions.md   ← dán vào Claude Project cho chuyên gia
-  review-checklist.md           ← prompt kiểm tra output
+    _template.md               ← khuôn cho mỗi vùng
+    <vung>/README.md           ← chi tiết từng vùng (Giai đoạn 3)
+  decisions/                   ← các quyết định quan trọng
 ```
 
-## Quy trình
+## Dành cho chuyên gia nghiệp vụ
 
-| Bước | Ai | Làm gì |
-|---|---|---|
-| 1 | Chuyên gia | Nói chuyện với **Domain Interviewer** (Claude Project) về một vùng nghiệp vụ |
-| 2 | Interviewer | Xuất tài liệu markdown theo `domain/contexts/_template.md` |
-| 3 | Dev | Chạy `tools/review-checklist.md` lên tài liệu, gửi danh sách câu hỏi lại cho chuyên gia |
-| 4 | Chuyên gia | Trả lời trong Project, xuất lại tài liệu |
-| 5 | Dev | Lưu vào `domain/contexts/<ten-vung>/README.md`, gom thuật ngữ vào `glossary.md`, cập nhật mục lục, commit |
+**Cài đặt một lần**
+1. Clone repo, mở bằng VS Code (hoặc IDE khác có Claude Code).
+2. Cài extension **Claude Code** và đăng nhập tài khoản Claude của anh/chị.
+
+**Mỗi buổi phỏng vấn**
+1. `git checkout main && git pull`
+2. Mở Claude Code, gõ `/interview`.
+3. Trả lời câu hỏi. Agent tự dẫn dắt, tự nhớ lần trước đã tới đâu, tự ghi vào file.
+4. Khi muốn dừng, nói "dừng ở đây". Agent sẽ lưu tiến độ và hỏi có đẩy lên Git không. Đồng ý → agent tạo nhánh, commit, push. Sau đó mở Pull Request trên GitHub.
+
+Agent phỏng vấn theo 3 giai đoạn: **1. Bức tranh tổng thể** → **2. Danh sách tính năng** → **3. Làm rõ từng tính năng** (từ câu chuyện thật, tới các bước, thông tin, tình trạng, ngoại lệ, quyền…).
+
+## Dành cho dev
+
+1. Nhận Pull Request từ chuyên gia.
+2. Checkout nhánh đó, mở Claude Code, gõ `/review`.
+3. Tài liệu đủ dùng → merge. Chưa đủ → để agent ghi câu hỏi vào `open-questions.md`, merge, rồi báo chuyên gia. Lần `/interview` sau agent sẽ hỏi các câu đó trước.
 
 Dev chỉ kiểm tra **khuôn** (đủ mục, có ví dụ, không mâu thuẫn), không cần phán xét **nội dung** nghiệp vụ.
 
-## Cài đặt Domain Interviewer (một lần)
+## Không dùng IDE?
 
-1. Trên claude.ai, tạo Project tên **Domain Interviewer**.
-2. Dán nội dung `tools/interviewer-instructions.md` vào phần instructions của Project.
-3. Upload `domain/contexts/_template.md` và `domain/glossary.md` vào phần kiến thức của Project.
-4. Gửi Project cho chuyên gia.
-
-Mỗi khi `glossary.md` thay đổi, upload lại vào Project để Interviewer dùng đúng thuật ngữ đã chốt.
-
-## Khi nào một vùng nghiệp vụ được coi là "đủ dùng"
-
-Mở một agent mới, cho đọc repo, hỏi 3–5 câu nghiệp vụ có ngoại lệ (VD: "Nhân viên hết phép mà vẫn tạo đơn nghỉ thì sao?").
-Nếu agent trả lời giống chuyên gia → đánh dấu vùng đó là `Đã chốt` trong `domain/README.md`.
+Có thể dùng trên claude.ai: tạo Project, dán phần nội dung của `.claude/skills/interview/SKILL.md` (bỏ đoạn đầu giữa hai dấu `---`) vào Instructions, thêm các file trong `domain/` vào project. Khi đó agent không ghi file trực tiếp được, chuyên gia phải copy kết quả gửi dev.
