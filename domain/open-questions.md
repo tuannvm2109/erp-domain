@@ -30,6 +30,13 @@ Sau khi trả lời: cập nhật tài liệu vùng liên quan, rồi chuyển c
 - Câu hỏi: Đơn nghỉ, bài viết, order media, phiếu chi… có duyệt theo cùng một kiểu (số cấp duyệt, người duyệt, trả về) không, hay mỗi loại một kiểu riêng?
 - Trả lời:
 
+### OQ-004: Hệ thống mới và DingTalk trao đổi dữ liệu theo chiều nào?
+- Vùng: Kết nối bên ngoài
+- Người hỏi: agent (phỏng vấn) — 2026-12-03
+- Ngữ cảnh: F-35. Hiện DingTalk là nơi lưu trữ cuối cùng các file Excel báo cáo từ sàn, file ads đối soát, invoice Facebook.
+- Câu hỏi: Sau khi có hệ thống mới, (a) hệ thống lấy các file trên DingTalk về để đọc số liệu, (b) hệ thống tự gửi báo cáo/file lên DingTalk để lưu, hay (c) cả hai? DingTalk có tiếp tục là nơi lưu trữ cuối cùng không?
+- Trả lời:
+
 ## Đã trả lời
 
 ### OQ-003: Nền tảng "Facebook" là bán hàng theo kiểu nào?

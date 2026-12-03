@@ -48,7 +48,9 @@ Trạng thái: `Chưa làm` → `Đang làm` → `Nháp` → `Đã chốt`
 | F-32 | Chưa có | Tạo nhanh văn bản lặp đi lặp lại theo biểu mẫu có sẵn | Chưa có | Chưa có | Chưa có | Chưa làm |
 | F-33 | Chưa có | Kết nối phần mềm kế toán MISA | Chưa có | Chưa có | Chưa có | Chưa làm |
 | F-34 | Chưa có | Báo cáo tồn kho và báo cáo B2B | Chưa có | Chưa có | Chưa có | Chưa làm |
-| F-35 | Chưa có | Kết nối với DingTalk, SeverSea (phần mềm kho đang dùng), và nếu được thì Lark (của ByteDance), vì dữ liệu đang nằm nhiều nơi | Chưa có | Chưa có | Chưa có | Chưa làm |
+| F-35 | Chưa có | Kết nối với DingTalk, phần mềm kho của Seven Seas (7Smarine, bên cho công ty thuê kho), và nếu được thì Lark (của ByteDance), vì dữ liệu đang nằm nhiều nơi | Chưa có | Chưa có | Chưa có | Chưa làm |
+| F-36 | Chưa có | Đào tạo: onboarding nhân viên mới, khoá học bắt buộc | Chưa có | Chưa có | Chưa có | Chưa làm |
+| F-37 | Chưa có | Trao đổi nội bộ: bảng tin, nhắn tin trong hệ thống | Chưa có | Chưa có | Chưa có | Chưa làm |
 
 ## Danh sách người dùng kể (Giai đoạn 2, bước 1)
 
@@ -103,9 +105,13 @@ Ghi nguyên ý chuyên gia kể ngày 2026-12-03, giữ cách chia nhóm của h
 - F-32. Tạo nhanh văn bản lặp đi lặp lại theo biểu mẫu có sẵn
 - F-33. Kết nối phần mềm kế toán MISA
 - F-34. Báo cáo tồn kho và báo cáo B2B
-- F-35. Kết nối với DingTalk, SeverSea (phần mềm kho đang dùng), và nếu được thì Lark (của ByteDance), vì dữ liệu đang nằm nhiều nơi
+- F-35. Kết nối với DingTalk, phần mềm kho của Seven Seas (7Smarine, bên cho công ty thuê kho), và nếu được thì Lark (của ByteDance), vì dữ liệu đang nằm nhiều nơi
 
-Chuyên gia nói thêm về F-35: "sau này đều tải về đẩy lên DingTalk" (đang hỏi lại nghĩa).
+Chuyên gia nói thêm về F-35: DingTalk là nơi lưu trữ cuối cùng của mọi dữ liệu: file Excel báo cáo bán hàng tải từ các sàn, file ads đối soát, invoice từ Facebook. Hệ thống mới lấy dữ liệu từ DingTalk hay gửi dữ liệu lên DingTalk: xem OQ-004.
+
+**Bổ sung khi gợi nhớ theo nhóm (chuyên gia xác nhận cần có, chưa nói chi tiết)**
+- F-36. Đào tạo: onboarding nhân viên mới, khoá học bắt buộc
+- F-37. Trao đổi nội bộ: bảng tin, nhắn tin trong hệ thống
 
 ## Nhật ký
 

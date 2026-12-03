@@ -41,6 +41,8 @@ Facebook: chốt đơn trên fanpage, hiện rất ít đơn. Fanpage dùng cho 
 ## Cách đang làm hiện tại
 - Team Chuỗi cung ứng dùng Excel offline.
 - Team Marketing và Vận hành dùng Google Sheets.
+- Kho thuê của Seven Seas Logistics (7Smarine), dùng phần mềm kho của bên đó.
+- DingTalk là nơi lưu trữ cuối cùng mọi dữ liệu: file Excel báo cáo bán hàng tải từ sàn, file ads đối soát, invoice Facebook.
 - Trao đổi công việc qua cả Zalo và DingTalk (phần mềm Trung Quốc), vì sếp là người Trung Quốc.
 
 Khổ nhất:
