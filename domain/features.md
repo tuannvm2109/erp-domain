@@ -2,8 +2,8 @@
 
 ## Tiến độ
 - Giai đoạn hiện tại: **3. Làm rõ từng tính năng**
-- Tính năng đang làm rõ: vùng 1 Tổ chức & phân quyền (`organization`), bước 8–9 (quyền, thông báo)
-- Lần sau bắt đầu từ: Vùng Tổ chức: nhân viên thường được sửa gì; ai nhận thông báo khi quyền cũ sắp hết 30 ngày, khi có người mới, khi khoá tài khoản
+- Tính năng đang làm rõ: vùng 1 Tổ chức & phân quyền (`organization`), bước 10–11 (liên quan, số liệu)
+- Lần sau bắt đầu từ: Vùng Tổ chức, bước 11: cần xem danh sách/thống kê gì về nhân viên, brand, quyền; sau đó tóm tắt vùng cho chuyên gia xác nhận
 
 Các giai đoạn: 1. Bức tranh tổng thể → 2. Danh sách tính năng → 3. Làm rõ từng tính năng
 
