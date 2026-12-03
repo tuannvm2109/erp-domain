@@ -46,9 +46,15 @@ Tên chính xác của các trạng thái: Chưa có.
 
 ### QT-02: Đồng bộ lỗi thì thử lại, quá số lần thì báo lỗi để xử lý tay
 - **Khi:** lần đồng bộ 07:30 bị lỗi (ví dụ shop bị đăng xuất, sàn bị lỗi).
-- **Thì:** hệ thống tự thử lại sau 30 phút, tối đa 2–3 lần. Nếu vẫn lỗi, hệ thống ghi trạng thái **Lỗi đồng bộ** để người phụ trách vào xử lý tay.
-- **Ví dụ:** 07:30 sáng 03/12, shop Anker trên Shopee bị đăng xuất nên đồng bộ lỗi. 08:00 thử lại lần 1, lỗi. 08:30 thử lại lần 2, lỗi. 09:00 thử lại lần 3, vẫn lỗi → shop Anker Shopee hiện "Lỗi đồng bộ", người phụ trách đăng nhập lại shop và cho đồng bộ lại bằng tay.
-- **Chưa rõ:** thử lại 2 hay 3 lần (chuyên gia nói "khoảng 2–3 lần"); ai là người xử lý tay và ai được báo; trong lúc lỗi, báo cáo hiển thị thế nào.
+- **Thì:** hệ thống tự thử lại sau mỗi 30 phút, tối đa 3 lần (chuyên gia để tuỳ, 2 hay 3 lần đều được; chọn 3). Nếu vẫn lỗi, hệ thống ghi trạng thái **Lỗi đồng bộ** để người phụ trách vào xử lý tay.
+- **Ví dụ:** 07:30 sáng 03/12, shop Anker trên Shopee bị đăng xuất nên đồng bộ lỗi. 08:00 thử lại lần 1, lỗi. 08:30 thử lại lần 2, lỗi. 09:00 thử lại lần 3, vẫn lỗi → shop Anker Shopee hiện "Lỗi đồng bộ", Dev hoặc quản lý đăng nhập lại shop và cho đồng bộ lại bằng tay.
+- **Ai xử lý tay:** Dev và quản lý. Dev cấp thêm cho quản lý chức năng xử lý lỗi đồng bộ (vốn là chức năng của Dev) để quản lý tự sửa được.
+- **Chưa rõ:** "xử lý tay" chỉ là kết nối lại và đồng bộ lại, hay quản lý được sửa cả con số (vùng Tổ chức QT-07 nói chỉ Dev và CEO sửa dữ liệu đồng bộ); ai được báo khi có lỗi.
+
+### QT-03: Đang lỗi thì báo cáo ghi rõ chưa cập nhật, dữ liệu để trống
+- **Khi:** một shop đang ở trạng thái Lỗi đồng bộ.
+- **Thì:** báo cáo vẫn hiện số liệu cũ đã có, kèm dòng ghi rõ shop đó chưa cập nhật. Phần dữ liệu còn thiếu thì để trống, không ghi chữ báo lỗi vào ô dành cho con số, vì như vậy các công thức tính toán sẽ bị lỗi.
+- **Ví dụ:** 09:00 sáng 03/12, shop Anker Shopee vẫn Lỗi đồng bộ sau 3 lần thử. Báo cáo hiện số liệu tới hết ngày 01/12 kèm dòng "Shop Anker Shopee chưa cập nhật từ 02/12". Doanh số ngày 02/12 của shop này để trống, không ghi "lỗi". Tổng doanh số các shop vẫn cộng được bình thường.
 
 ## 6. Vai trò và quyền
 Bấm nút cập nhật: cấp quản lý và Ban Giám đốc (QT-01).

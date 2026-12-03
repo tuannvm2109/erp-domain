@@ -3,7 +3,7 @@
 ## Tiến độ
 - Giai đoạn hiện tại: **3. Làm rõ từng tính năng**
 - Tính năng đang làm rõ: vùng 3 Dữ liệu sàn (`marketplace-data`: F-01, F-02), bước 3–4 (các bước, thông tin)
-- Lần sau bắt đầu từ: Vùng Dữ liệu sàn: đồng bộ lỗi thì báo ai, ai xử lý tay; thử lại 2 hay 3 lần; trong lúc lỗi báo cáo hiển thị thế nào
+- Lần sau bắt đầu từ: Vùng Dữ liệu sàn: "xử lý tay" có được sửa con số không; báo lỗi đồng bộ cho ai; sau đó sang bước liên quan vùng khác và báo cáo
 
 Các giai đoạn: 1. Bức tranh tổng thể → 2. Danh sách tính năng → 3. Làm rõ từng tính năng
 
