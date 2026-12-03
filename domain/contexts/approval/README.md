@@ -29,6 +29,9 @@ Chưa có danh sách tình trạng đầy đủ. Đã biết:
 - **Từ chối hẳn / rút đơn:** cấp nhận giấy tờ bị trả về có thể dừng hẳn (QT-04).
 - **Uỷ quyền:** người duyệt vắng có thể uỷ quyền (QT-05).
 
+- **Bình luận:** mỗi bước duyệt có bình luận; trả về kèm bình luận cần bổ sung gì (QT-07).
+- **Nhắc:** có nút nhắc, hạn mặc định 15 ngày (QT-06).
+
 Các tình trạng đã nhắc tới: chờ duyệt (ở bước nào), bị trả về, đã duyệt, bị từ chối, đã rút. Tên gọi chính thức: Chưa có.
 
 ## 5. Quy tắc nghiệp vụ
@@ -65,6 +68,16 @@ Chuyên gia yêu cầu làm quy trình duyệt cơ bản trước, chưa cần t
 - **Không áp dụng:** việc liên quan tới tiền (QT-02) không được uỷ quyền, phải đi đúng luồng Kế toán trưởng → CFO → CEO.
 - **Ví dụ:** trưởng phòng Marketing đi công tác, uỷ quyền cho CEO duyệt bài viết thay. Trưởng phòng Marketing không được uỷ quyền cho một nhân viên Marketing. CFO đi công tác 5 ngày thì không uỷ quyền phần duyệt tiền cho Kế toán trưởng được; đề nghị thanh toán phải chờ CFO.
 - **Chưa rõ:** "cấp cao hơn" là quản lý trực tiếp của người uỷ quyền hay bất kỳ ai cấp cao hơn; uỷ quyền theo khoảng ngày hay từng việc.
+
+### QT-06: Nhắc người duyệt, hạn mặc định 15 ngày
+- **Thì:** có nút "nhắc" để người gửi nhắc người duyệt. Thời hạn duyệt mặc định là 15 ngày.
+- **Ví dụ:** nhân viên gửi đề nghị thanh toán ngày 01/12, Kế toán trưởng chưa duyệt. Nhân viên bấm nhắc để báo lại cho Kế toán trưởng. Hạn duyệt mặc định là 15 ngày.
+- **Chưa rõ:** 15 ngày tính cho mỗi bước hay cả quá trình; quá 15 ngày thì chuyện gì xảy ra (tự nhắc, báo cấp trên, tự huỷ…); ai được bấm nhắc, có giới hạn số lần không; hạn 15 ngày có sửa được cho từng loại giấy tờ không.
+
+### QT-07: Mỗi lần duyệt có bình luận
+- **Thì:** ở mỗi bước duyệt, người duyệt viết được bình luận. Khi trả về, bình luận nói rõ cần bổ sung gì. Người phụ trách bổ sung xong thì gửi duyệt tiếp.
+- **Ví dụ:** sếp trả về một đề xuất với bình luận "em bổ sung chỉ số ROAS cho anh". Người phụ trách bổ sung ROAS xong rồi gửi duyệt tiếp.
+- **Chưa rõ:** bình luận khi trả về hoặc từ chối có bắt buộc không.
 
 ## 6. Vai trò và quyền
 Chưa có
