@@ -30,6 +30,13 @@ Sau khi trả lời: cập nhật tài liệu vùng liên quan, rồi chuyển c
 - Câu hỏi: Đơn nghỉ, bài viết, order media, phiếu chi… có duyệt theo cùng một kiểu (số cấp duyệt, người duyệt, trả về) không, hay mỗi loại một kiểu riêng?
 - Trả lời:
 
+### OQ-003: Nền tảng "Facebook" là bán hàng theo kiểu nào?
+- Vùng: Vận hành
+- Người hỏi: agent (phỏng vấn) — 2026-12-03
+- Ngữ cảnh: Danh sách nền tảng bán của brand có "Facebook". Phần kết nối dữ liệu lại nhắc quảng cáo Meta và bài đăng fanpage.
+- Câu hỏi: Bán trên Facebook là chốt đơn qua fanpage hoặc tin nhắn, hay có gian hàng riêng? Doanh số bán qua Facebook có cần lên báo cáo bán hàng như Shopee và TikTok Shop không?
+- Trả lời:
+
 ## Đã trả lời
 
 _(chưa có)_

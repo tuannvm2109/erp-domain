@@ -8,7 +8,7 @@ Mỗi khái niệm chỉ có **một** tên trong code. Agent và dev phải dù
 | Trưởng bộ phận | `DepartmentHead` | Người đứng đầu một phòng ban. Mỗi phòng có 1 trưởng bộ phận | Chưa có | Quản lý nhóm | Tổ chức | Nháp |
 | Quản lý nhóm | `TeamManager` | Cấp quản lý dưới trưởng bộ phận, hiện chỉ có ở phòng Vận hành | Chưa có | Trưởng bộ phận | Tổ chức | Nháp |
 | Brand | `Brand` | Thương hiệu mà nhân viên Vận hành phụ trách bán. Mỗi nhân viên phụ trách 1–2 brand | Chưa có | Gian hàng (chưa rõ khác nhau thế nào) | Vận hành | Nháp |
-| Nền tảng | `SalesChannel` | Nơi một brand được bán: Shopee, Facebook, TikTok Shop, B2B, Website bán lẻ. Mỗi brand có 1–3 nền tảng | Chưa có | Sàn thương mại điện tử (Lazada được nhắc ở phần báo cáo nhưng không có trong danh sách này) | Vận hành | Nháp |
+| Nền tảng | `SalesChannel` | Nơi một brand được bán: Shopee, Facebook, TikTok Shop, Lazada, B2B, Website bán lẻ. Mỗi brand có 1–3 nền tảng | Chưa có | Sàn thương mại điện tử | Vận hành | Nháp |
 
 ## Thuật ngữ cần chuyên gia định nghĩa
 

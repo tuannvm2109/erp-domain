@@ -32,7 +32,9 @@ Mỗi phòng có 1 trưởng bộ phận. Riêng phòng Vận hành có thêm c�
 
 Trong phòng Vận hành (theo lời chuyên gia):
 - Mỗi nhân viên phụ trách 1–2 brand.
-- Mỗi brand có thể bán trên 1–3 nền tảng, trong số: Shopee, Facebook, TikTok Shop, B2B, Website bán lẻ.
+- Mỗi brand có thể bán trên 1–3 nền tảng, trong số: Shopee, Facebook, TikTok Shop, B2B, Website bán lẻ. Brand cũng bán trên Lazada.
+
+Ưu tiên khi làm theo từng giai đoạn: Shopee và TikTok Shop làm trước. Lazada có bán nhưng chưa ưu tiên cao.
 
 ## Cách đang làm hiện tại
 - Team Chuỗi cung ứng dùng Excel offline.
@@ -60,4 +62,6 @@ Trước mắt, những người dùng hệ thống là (không có đối tác 
 Hệ thống có 3 ngôn ngữ: tiếng Việt, tiếng Anh, tiếng Trung. Tiếng Anh là bản gốc, dịch sang hai ngôn ngữ còn lại.
 
 ## Thành công trông như thế nào
-_(Sau 3 tháng điều gì khác đi)_
+Sau 3 tháng:
+- Nhân sự tiếp nhận và xử lý thông tin trong lúc làm việc nhanh hơn đáng kể.
+- Nhân sự rảnh hơn, có thời gian làm những việc có giá trị cao.
