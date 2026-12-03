@@ -3,7 +3,7 @@
 ## Tiến độ
 - Giai đoạn hiện tại: **3. Làm rõ từng tính năng**
 - Tính năng đang làm rõ: vùng 3 Dữ liệu sàn (`marketplace-data`: F-01, F-02), bước 3–4 (các bước, thông tin)
-- Lần sau bắt đầu từ: Vùng Dữ liệu sàn: "xử lý tay" có được sửa con số không; báo lỗi đồng bộ cho ai; sau đó sang bước liên quan vùng khác và báo cáo
+- Lần sau bắt đầu từ: Vùng Dữ liệu sàn: số nhập từ Excel có đánh dấu "nhập tay" không, đồng bộ lại được thì lấy số nào; sau đó bước 9 (liên quan vùng khác) và 10 (báo cáo)
 
 Các giai đoạn: 1. Bức tranh tổng thể → 2. Danh sách tính năng → 3. Làm rõ từng tính năng
 

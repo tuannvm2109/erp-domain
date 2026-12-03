@@ -49,7 +49,12 @@ Tên chính xác của các trạng thái: Chưa có.
 - **Thì:** hệ thống tự thử lại sau mỗi 30 phút, tối đa 3 lần (chuyên gia để tuỳ, 2 hay 3 lần đều được; chọn 3). Nếu vẫn lỗi, hệ thống ghi trạng thái **Lỗi đồng bộ** để người phụ trách vào xử lý tay.
 - **Ví dụ:** 07:30 sáng 03/12, shop Anker trên Shopee bị đăng xuất nên đồng bộ lỗi. 08:00 thử lại lần 1, lỗi. 08:30 thử lại lần 2, lỗi. 09:00 thử lại lần 3, vẫn lỗi → shop Anker Shopee hiện "Lỗi đồng bộ", Dev hoặc quản lý đăng nhập lại shop và cho đồng bộ lại bằng tay.
 - **Ai xử lý tay:** Dev và quản lý. Dev cấp thêm cho quản lý chức năng xử lý lỗi đồng bộ (vốn là chức năng của Dev) để quản lý tự sửa được.
-- **Chưa rõ:** "xử lý tay" chỉ là kết nối lại và đồng bộ lại, hay quản lý được sửa cả con số (vùng Tổ chức QT-07 nói chỉ Dev và CEO sửa dữ liệu đồng bộ); ai được báo khi có lỗi.
+- **Cách xử lý tay, theo thứ tự:**
+  1. Bấm đồng bộ lại.
+  2. Nếu vẫn không được: tải file Excel báo cáo từ sàn về rồi nhập vào hệ thống.
+- **Ví dụ (tiếp):** 09:15 Quản lý nhóm phụ trách Anker bấm đồng bộ lại, vẫn lỗi. Quản lý tải file Excel đơn hàng ngày 02/12 từ Shopee Anker và nhập vào; báo cáo có đủ số liệu 02/12.
+- **Ghi chú:** đây là ngoại lệ của vùng Tổ chức QT-07 (dữ liệu đồng bộ chỉ Dev và CEO sửa): quản lý được nhập file từ sàn khi đồng bộ lỗi.
+- **Chưa rõ:** dữ liệu nhập từ file có được đánh dấu là "nhập tay" không; nếu sau đó đồng bộ chạy lại được thì lấy số nào.
 
 ### QT-03: Đang lỗi thì báo cáo ghi rõ chưa cập nhật, dữ liệu để trống
 - **Khi:** một shop đang ở trạng thái Lỗi đồng bộ.
@@ -61,7 +66,13 @@ Bấm nút cập nhật: cấp quản lý và Ban Giám đốc (QT-01).
 Dữ liệu đồng bộ chỉ Dev và CEO sửa được (xem `contexts/organization/README.md`, QT-07). Ai cũng xem được báo cáo bán hàng của mọi brand (QT-04 vùng Tổ chức).
 
 ## 7. Thông báo
-Chưa có
+| Khi nào | Báo ai | Báo qua đâu |
+|---|---|---|
+| Đồng bộ ở trạng thái Lỗi đồng bộ | Mọi người xem dashboard | Hiện ngay trên dashboard hằng ngày: hệ thống đang lỗi ở phần nào (shop/brand nào) |
+
+Mục đích: người dùng số liệu biết dữ liệu nào đang lỗi để tự loại ra. Ví dụ: có 5 brand, 4 brand bình thường, 1 brand lỗi → người xem chỉ cần bỏ số của brand lỗi ra, số của 4 brand kia vẫn dùng được.
+
+Chưa rõ: ngoài dashboard có cần báo riêng cho Dev/quản lý (tin nhắn, thông báo) không.
 
 ## 8. Liên quan tới vùng khác
 Chưa có

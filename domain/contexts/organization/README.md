@@ -102,6 +102,7 @@ Khi có hệ thống mới, ai làm gì với người mới (chuyên gia xác n
   - Trưởng bộ phận chỉ sửa được dữ liệu trong phòng mình.
   - Nhân viên thường chỉ sửa được thứ mình tạo, khi chưa được duyệt (QT-08).
   - Dữ liệu đồng bộ quan trọng (lấy tự động từ sàn và các nguồn bên ngoài) chỉ Dev và CEO sửa được. CEO sửa thì phải ghi lý do sửa; hệ thống lưu lại ai sửa gì, và báo cho Dev. Các thành viên Ban Giám đốc khác không sửa được.
+  - Ngoại lệ: khi đồng bộ bị lỗi, quản lý được nhập file Excel tải từ sàn để bù số liệu (xem `contexts/marketplace-data/README.md`, QT-02).
 - **Ví dụ:** trưởng phòng Marketing sửa được kế hoạch đăng bài của phòng Marketing nhưng không sửa được phiếu nhập kho của phòng Kho. Số đơn hàng đồng bộ từ Shopee bị sai: Dev sửa được; CEO sửa được, phải ghi lý do, hệ thống lưu lại và báo cho Dev; CFO không sửa được.
 - **Chưa rõ:** "dữ liệu đồng bộ quan trọng" gồm những gì.
 
