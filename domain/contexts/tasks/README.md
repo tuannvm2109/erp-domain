@@ -31,7 +31,21 @@ Hiện tại (theo lời chuyên gia): giao việc giữa các phòng chủ yế
 - **Ai sửa / ai xem / ai xoá:** Chưa có.
 
 ## 4. Vòng đời / trạng thái
-Chưa có
+### Việc
+Trạng thái: **Cần làm**, **Đang làm**, **Xong**, **Tạm dừng**, **Huỷ**, **Đang trễ hạn**.
+
+| Từ trạng thái | Sang trạng thái | Khi nào / ai làm | Điều kiện |
+|---|---|---|---|
+| (mới) | Cần làm | Người nhận hoặc cấp trên tạo việc (QT-01) | |
+| Cần làm | Đang làm | Người nhận bắt đầu làm | |
+| Đang làm | Xong | Người nhận làm xong; không cần duyệt (QT-02) | |
+| Cần làm, Đang làm | Tạm dừng | Chưa rõ ai | |
+| Tạm dừng | Đang làm | Chưa rõ ai | |
+| Bất kỳ (chưa Xong) | Huỷ | Chưa rõ ai | |
+| Cần làm, Đang làm | Đang trễ hạn | Hệ thống tự chuyển | Quá hạn chót mà chưa Xong |
+| Đang trễ hạn | Xong hoặc Huỷ | Cấp trên duyệt đóng hoặc huỷ (QT-03) | |
+
+Chưa rõ: việc đang Tạm dừng mà quá hạn thì có thành Đang trễ hạn không; gia hạn hạn chót được không.
 
 ## 5. Quy tắc nghiệp vụ
 ### QT-01: Người nhận hoặc cấp trên tạo việc
@@ -43,6 +57,13 @@ Chưa có
 - **Thì:** việc làm xong thì đóng, không cần người giao duyệt kết quả.
 - **Ví dụ (giả định):** nhân viên Thiết kế nộp banner ngày 07/12, chuyển việc sang Xong; việc đóng luôn.
 - **Ghi chú:** danh sách tính năng F-15 ghi "duyệt kết quả"; chuyên gia nói có thể không cần.
+
+### QT-03: Việc quá hạn thành "Đang trễ hạn", cấp trên quyết đóng hay huỷ
+- **Khi:** việc quá hạn chót mà chưa Xong.
+- **Thì:** hệ thống chuyển việc sang "Đang trễ hạn". Hai bên trao đổi xử lý với nhau; cấp trên có thể duyệt đóng việc hoặc huỷ việc.
+- **Ví dụ (giả định):** việc làm banner Anker hạn 08/12; hết ngày 08/12 chưa Xong → 09/12 hệ thống chuyển "Đang trễ hạn". Trưởng phòng Thiết kế xem lại: banner đã gửi qua Zalo nên duyệt đóng; hoặc Sale đã qua nên huỷ.
+- **Ghi chú:** chuyên gia muốn có các tính năng tuỳ chỉnh cho việc.
+- **Chưa rõ:** "cấp trên" là cấp trên của người nhận hay người giao; có báo ai khi việc chuyển sang trễ hạn không.
 
 ## 6. Vai trò và quyền
 Chưa có
@@ -57,6 +78,8 @@ Chưa có
 Chưa có
 
 ## 10. Câu hỏi chưa trả lời
-- [ ] Các trạng thái (cột kanban) của một việc?
-- [ ] Quá hạn thì sao, báo ai?
+- [x] Các trạng thái của một việc? → Cần làm, Đang làm, Xong, Tạm dừng, Huỷ, Đang trễ hạn (mục 4).
+- [x] Quá hạn thì sao? → Thành Đang trễ hạn; cấp trên duyệt đóng hoặc huỷ (QT-03).
+- [ ] Ai được Tạm dừng, Huỷ việc?
+- [ ] Ai xem được việc của ai?
 - [ ] "Dự án" khác "việc" thế nào?
