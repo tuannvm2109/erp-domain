@@ -2,8 +2,8 @@
 
 ## Tiến độ
 - Giai đoạn hiện tại: **3. Làm rõ từng tính năng**
-- Tính năng đang làm rõ: vùng 7 Công việc & dự án (`tasks`: F-15), bước 4–5
-- Lần sau bắt đầu từ: Vùng Công việc: chuyên gia xác nhận tóm tắt vùng; rồi vùng 8 (xem danh sách vùng)
+- Tính năng đang làm rõ: vùng 8 Marketing & nội dung (`marketing-content`: F-16), bước 1 (chưa bắt đầu)
+- Lần sau bắt đầu từ: Vùng Marketing & nội dung (F-16): hiện viết, duyệt, đăng bài làm thế nào, ai làm; order media và lịch quay đang theo dõi ở đâu
 
 Các giai đoạn: 1. Bức tranh tổng thể → 2. Danh sách tính năng → 3. Làm rõ từng tính năng
 
@@ -28,7 +28,7 @@ Trạng thái: `Chưa làm` → `Đang làm` → `Nháp` → `Đã chốt`
 | F-12 | 5 | Kéo chi phí Facebook Ads vào ERP, xem chi phí theo bài và theo brand | Quảng cáo (`advertising`) | Marketing, Vận hành | Nên có | Nháp |
 | F-13 | 5 | Theo dõi ads Shopee/TikTok theo giờ, cảnh báo khi vượt ngưỡng | Quảng cáo (`advertising`) | Marketing, Vận hành | Nên có | Nháp |
 | F-14 | 2 | Thay đổi lớn về ngân sách phải duyệt qua Zalo, có lưu lịch sử thay đổi. Chuyên gia bổ sung: có thể duyệt ngay trên hệ thống | Duyệt dùng chung (`approval`), Quảng cáo (`advertising`) | Marketing, Vận hành | Phải có | Nháp |
-| F-15 | 7 | Giao việc, dự án, kanban, duyệt kết quả | Công việc & dự án (`tasks`) | Tất cả phòng ban | Phải có (chưa ưu tiên cao, chỉ cần nghiệp vụ cơ bản trước) | Chưa làm |
+| F-15 | 7 | Giao việc, dự án, kanban, duyệt kết quả | Công việc & dự án (`tasks`) | Tất cả phòng ban | Phải có (chưa ưu tiên cao, chỉ cần nghiệp vụ cơ bản trước) | Nháp |
 | F-16 | 8 | Marketing: viết, duyệt, đăng bài, order media, lịch quay | Marketing & nội dung (`marketing-content`) | Tất cả phòng ban | Phải có (chưa ưu tiên cao, chỉ cần nghiệp vụ cơ bản trước) | Chưa làm |
 | F-17 | 9 | Số liệu và KPI theo tháng, mục tiêu năm/tháng | KPI & mục tiêu (`kpi`) | Tất cả phòng ban | Phải có (chưa ưu tiên cao, chỉ cần nghiệp vụ cơ bản trước) | Chưa làm |
 | F-18 | 10 | Nhân sự: chấm công, đơn từ, tuyển dụng | Nhân sự & đào tạo (`hr`) | Tất cả phòng ban | Phải có (chưa ưu tiên cao, chỉ cần nghiệp vụ cơ bản trước) | Chưa làm |
@@ -138,3 +138,4 @@ Chuyên gia nói thêm về F-35: DingTalk là nơi lưu trữ cuối cùng củ
 
 | Ngày | Đã làm | Đang dở | Lần sau |
 |---|---|---|---|
+| 2026-12-03 → 2026-12-04 | Giai đoạn 1 (tổng quan), Giai đoạn 2 (37 tính năng, ưu tiên, 16 vùng). Giai đoạn 3: làm rõ và chuyên gia xác nhận tóm tắt 7 vùng: Tổ chức, Duyệt, Dữ liệu sàn, Dashboard & báo cáo, Quảng cáo, Tài liệu & biểu mẫu, Công việc & dự án | Câu hỏi mở: OQ-001, OQ-004, OQ-005, OQ-006 và mục 10 của từng vùng | Vùng 8 Marketing & nội dung (F-16) |

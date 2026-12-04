@@ -1,6 +1,6 @@
 # Công việc & dự án
 
-> Trạng thái: Nháp (đang phỏng vấn) | Người cung cấp: chuyên gia nghiệp vụ (Dev, người phụ trách triển khai) | Cập nhật: 2026-12-04
+> Trạng thái: Nháp (đã đủ 11 bước, chuyên gia xác nhận tóm tắt 2026-12-04) | Người cung cấp: chuyên gia nghiệp vụ (Dev, người phụ trách triển khai) | Cập nhật: 2026-12-04
 
 ## 1. Mục đích
 Giao và theo dõi việc giữa các phòng ban ngay trên hệ thống (F-15: giao việc, dự án, kanban), để không còn cảnh "việc ai người nấy làm, không biết việc của nhau" và sót tin nhắn. Mức ưu tiên: Phải có, nhưng chưa ưu tiên cao; chỉ cần nghiệp vụ cơ bản trước. Ai dùng: tất cả phòng ban.
