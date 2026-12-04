@@ -48,6 +48,7 @@ Mỗi khái niệm chỉ có **một** tên trong code. Agent và dev phải dù
 | Đơn từ | `HrRequest` | Giấy xin phép nhân viên gửi duyệt: nghỉ phép, đi muộn/về sớm, làm thêm giờ, công tác, quên chấm công | Chưa có | Brief, đề nghị thanh toán | Nhân sự | Nháp |
 | Đề nghị thanh toán | `PaymentRequest` | Đơn xin công ty chi tiền, gửi sau khi đã thống nhất nội dung với cấp trên; duyệt quản lý → kế toán → CFO → CEO | Chưa có | Tạm ứng | Thu chi | Nháp |
 | Tạm ứng | `AdvanceRequest` | Xin tiền trước rồi mới chi; chi xong nộp hoá đơn, trả tiền thừa hoặc xin thêm phần thiếu, kế toán xác nhận hoàn ứng | Chưa có | Đề nghị thanh toán | Thu chi | Nháp |
+| Seven Seas (7C) | `SevenSeas` | Kho thuê ngoài, đồng thời cung cấp phần mềm quản lý kho công ty đang dùng; nguồn số tồn kho | Chưa có | | Kho | Nháp |
 | Ngân sách phòng ban | `DepartmentBudget` | Số tiền một phòng được chi trong một kỳ; hiện chưa đặt | Chưa có | Ngân sách đã duyệt (quảng cáo) | Thu chi | Nháp |
 
 ## Thuật ngữ cần chuyên gia định nghĩa

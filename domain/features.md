@@ -2,8 +2,8 @@
 
 ## Tiến độ
 - Giai đoạn hiện tại: **3. Làm rõ từng tính năng**
-- Tính năng đang làm rõ: vùng 12 Kho (`warehouse`: F-20), bước 1
-- Lần sau bắt đầu từ: Vùng Kho: kể lại lần gần nhất nhập một lô hàng (từ đặt mua tới vào kho); kho đang quản lý bằng gì, ai làm (Seven Seas, Excel offline của Supply Chain…)
+- Tính năng đang làm rõ: vùng 13 Thông báo & trao đổi (`communication`: F-21 phần thông báo, F-37), bước 1
+- Lần sau bắt đầu từ: Vùng Thông báo: thông báo của hệ thống gửi tới đâu (trong hệ thống, Zalo, DingTalk, email…); bảng tin và nhắn tin nội bộ để sau có đúng không
 
 Các giai đoạn: 1. Bức tranh tổng thể → 2. Danh sách tính năng → 3. Làm rõ từng tính năng
 
@@ -33,7 +33,7 @@ Trạng thái: `Chưa làm` → `Đang làm` → `Nháp` → `Đã chốt`
 | F-17 | 9 | Số liệu và KPI theo tháng, mục tiêu năm/tháng | KPI & mục tiêu (`kpi`) | Tất cả phòng ban | Phải có (chưa ưu tiên cao, chỉ cần nghiệp vụ cơ bản trước) | Nháp |
 | F-18 | 10 | Nhân sự: chấm công, đơn từ, tuyển dụng | Nhân sự & đào tạo (`hr`) | Tất cả phòng ban | Phải có (chưa ưu tiên cao, chỉ cần nghiệp vụ cơ bản trước) | Nháp |
 | F-19 | 11 | Thu chi: ngân sách phòng ban, đề nghị thanh toán, tạm ứng | Thu chi (`finance`) | Tất cả phòng ban | Phải có (chưa ưu tiên cao, chỉ cần nghiệp vụ cơ bản trước) | Nháp |
-| F-20 | 12 | Kho: phiếu nhập/xuất, đơn mua hàng, trả hàng | Kho (`warehouse`) | Tất cả phòng ban | Phải có (chưa ưu tiên cao, chỉ cần nghiệp vụ cơ bản trước) | Chưa làm |
+| F-20 | 12 | Kho: phiếu nhập/xuất, đơn mua hàng, trả hàng | Kho (`warehouse`) | Tất cả phòng ban | Phải có (chưa ưu tiên cao, chỉ cần nghiệp vụ cơ bản trước) | Nháp (chi tiết bổ sung sau) |
 | F-21 | 1 | Luồng duyệt nhiều cấp, phân quyền theo vai trò, thông báo realtime | Tổ chức & phân quyền (`organization`), Duyệt dùng chung (`approval`), Thông báo & trao đổi (`communication`) | Tất cả phòng ban | Phải có (chưa ưu tiên cao, chỉ cần nghiệp vụ cơ bản trước) | Chưa làm |
 | F-22 | 14 | Trợ lý AI hỏi số liệu bằng lời thường, mỗi người chỉ thấy dữ liệu đúng quyền, có ghi log | Trợ lý AI (`ai-assistant`) | Tất cả phòng ban | Nên có (nâng cấp dần; chủ yếu cần kết nối được với Claude) | Chưa làm |
 | F-23 | 14 | Chế độ Tư vấn: sau số liệu đưa 2-3 gợi ý hành động | Trợ lý AI (`ai-assistant`) | Tất cả phòng ban | Nên có (nâng cấp dần; chủ yếu cần kết nối được với Claude) | Chưa làm |
