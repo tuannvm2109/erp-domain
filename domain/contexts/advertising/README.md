@@ -5,7 +5,9 @@
 ## 1. Mục đích
 Gom chi phí và chỉ số quảng cáo của mọi nền tảng (Shopee, TikTok, Google, Facebook) về một chỗ, để thấy GMV bán ra từ quảng cáo tương ứng với bao nhiêu chi phí quảng cáo. Số này ảnh hưởng lớn tới chiến lược. Tính năng: F-03, F-10, F-11, F-12, F-13, F-14, F-27.
 
-Ai dùng (theo danh sách tính năng): Kế toán, Vận hành, Marketing, Ban Giám đốc. Ban Giám đốc xem chi phí từng brand so với doanh số, và chi phí marketing từng kênh.
+Ai dùng (theo danh sách tính năng): Kế toán, Vận hành, Marketing, Ban Giám đốc.
+- Ban Giám đốc: xem chi phí từng brand so với doanh số, và chi phí marketing từng kênh.
+- Kế toán: dùng chi phí quảng cáo để tính lãi lỗ thực tế của công ty.
 
 Hiện tại (theo lời chuyên gia):
 - Shopee, TikTok: hệ thống (công cụ của chuyên gia) đã lấy được chỉ số quảng cáo.
@@ -24,7 +26,10 @@ Chưa có
 Chưa có
 
 ## 5. Quy tắc nghiệp vụ
-Chưa có
+### QT-01: Chi phí quảng cáo mọi nền tảng lấy tự động bằng công cụ riêng
+- **Thì:** chi phí và chỉ số quảng cáo của Shopee, TikTok, Google, Facebook đều lấy tự động qua kết nối chính thức (API). Trước mắt, chuyên gia (Dev) làm một công cụ riêng chuyên kết nối API, lấy dữ liệu rồi đẩy vào kho dữ liệu của ERP. ERP không nhất thiết tự chứa tính năng lấy dữ liệu; ERP chỉ đọc (giống vùng Dữ liệu sàn).
+- **Ví dụ (giả định):** sáng thứ Hai, thay vì nhân viên mất 2–3 tiếng tải file Facebook, Google rồi điền Google Sheets, công cụ đã tự đưa chi phí Facebook tuần trước của Anker (ví dụ 15 triệu) vào kho dữ liệu; dashboard hiện ngay.
+- **Chưa rõ:** lấy mỗi ngày một lần hay theo giờ (F-13 cần theo giờ); khi lỗi thì xử lý như vùng Dữ liệu sàn (QT-02, QT-03) không.
 
 ## 6. Vai trò và quyền
 Chưa có
@@ -38,11 +43,13 @@ Chưa có
 | Dữ liệu sàn (`marketplace-data`) | Chỉ số quảng cáo Shopee, TikTok lấy qua công cụ đồng bộ | Chi phí ads Anker Shopee 01/12: 7,4 triệu |
 | Dashboard & báo cáo (`reporting`) | Cảnh báo R4, R5, R6, R10 dùng số liệu quảng cáo | Havit R6 |
 | Duyệt dùng chung (`approval`) | F-14: thay đổi lớn về ngân sách phải duyệt | |
+| Tài chính (`finance`) | Kế toán dùng chi phí quảng cáo tính lãi lỗ thực tế | |
 
 ## 9. Số liệu và báo cáo
 - GMV từ quảng cáo so với chi phí quảng cáo (theo brand, theo kênh).
 - Chi phí từng brand so với doanh số; chi phí marketing từng kênh (Ban Giám đốc xem).
 
 ## 10. Câu hỏi chưa trả lời
-- [ ] Google, Facebook: sau này lấy tự động (API) hay vẫn tải file nhưng nhập thẳng vào hệ thống?
-- [ ] Kế toán dùng số chi phí quảng cáo để làm gì?
+- [x] Google, Facebook: lấy tự động hay tải file? → Tự động qua API, bằng công cụ riêng (QT-01).
+- [x] Kế toán dùng chi phí quảng cáo làm gì? → Tính lãi lỗ thực tế.
+- [ ] Chi phí Facebook gắn vào brand thế nào (F-12)?
