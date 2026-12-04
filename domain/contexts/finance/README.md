@@ -1,6 +1,6 @@
 # Thu chi
 
-> Trạng thái: Nháp (đang phỏng vấn, mới xong bước 1–3) | Người cung cấp: chuyên gia nghiệp vụ (Dev, người phụ trách triển khai) | Cập nhật: 2026-12-04
+> Trạng thái: Nháp (đang phỏng vấn, mới xong bước 1–3, 6) | Người cung cấp: chuyên gia nghiệp vụ (Dev, người phụ trách triển khai) | Cập nhật: 2026-12-04
 
 ## 1. Mục đích
 Quản lý việc xin tiền trong công ty (đề nghị thanh toán, tạm ứng) và ngân sách của từng phòng. Mọi phòng ban đều dùng. Hiện nay người xin tiền trao đổi miệng với cấp trên để thống nhất nội dung, rồi gửi đơn đi duyệt từng cấp (quy trình duyệt hiện nằm trên DingTalk, xem vùng Duyệt).
@@ -40,15 +40,20 @@ Chưa có.
 
 ### QT-03: Số tiền có thể thay đổi trong lúc duyệt
 - **Khi:** đơn đang trong quá trình duyệt.
-- **Thì:** số tiền có thể được điều chỉnh tăng hoặc giảm so với mức đã chốt ban đầu. Ai được sửa, sửa xong có phải duyệt lại từ đầu không: Chưa có.
-- **Ví dụ (giả định):** chốt xin 10.000.000đ, trong lúc duyệt điều chỉnh thành 8.000.000đ hoặc 12.000.000đ.
+- **Thì:** số tiền có thể được điều chỉnh tăng hoặc giảm so với mức đã chốt ban đầu. Cách làm giống mọi việc duyệt khác: người duyệt trả đơn về cấp trước đó để sửa, sửa xong trình lại lên (theo vùng Duyệt, trả về từng cấp).
+- **Ví dụ (giả định):** chốt xin 10.000.000đ, tới CFO thì cần sửa thành 12.000.000đ. CFO trả về kế toán, kế toán trả về quản lý (hoặc tới người xin) để sửa số, rồi trình lại lần lượt lên CFO.
+
+### QT-04: Kế toán chuyển tiền; người làm việc lo hoá đơn chứng từ
+- **Khi:** đơn đã được CEO duyệt.
+- **Thì:** kế toán xử lý chuyển tiền. Hoá đơn, chứng từ do chính người trực tiếp làm việc đó lo và điều chỉnh khi cần.
+- **Ví dụ (giả định):** đề nghị thanh toán 12.000.000đ thuê studio được CEO duyệt. Kế toán chuyển tiền cho studio. Nhân viên Marketing thuê studio là người lấy hoá đơn và sửa lại nếu hoá đơn sai.
 
 ## 6. Vai trò và quyền
 | Vai trò | Được làm gì | Không được làm gì |
 |---|---|---|
 | Nhân viên | Tạo đơn xin tiền | Chưa có |
 | Cấp quản lý (trưởng phòng…) | Đồng ý nội dung; duyệt cấp 1 | Chưa có |
-| Kế toán | Duyệt cấp 2 | Chưa có |
+| Kế toán | Duyệt cấp 2; chuyển tiền sau khi CEO duyệt | Chưa có |
 | CFO | Duyệt cấp 3 | Chưa có |
 | CEO | Duyệt cấp cuối | Chưa có |
 
@@ -66,7 +71,7 @@ Chưa có.
 
 ## 10. Câu hỏi chưa trả lời
 - [ ] "Kế toán" ở bước 2 là Kế toán trưởng hay kế toán viên?
-- [ ] Số tiền thay đổi trong lúc duyệt: ai sửa, có phải duyệt lại từ đầu không?
-- [ ] Sau khi CEO duyệt: ai chi tiền, chi bằng cách nào, có cần chứng từ (hoá đơn) không?
+- [x] Số tiền thay đổi trong lúc duyệt → trả về cấp trước, sửa rồi trình lại (QT-03).
+- [x] Sau khi CEO duyệt → kế toán chuyển tiền; người làm việc lo hoá đơn chứng từ (QT-04).
 - [ ] Tạm ứng khác đề nghị thanh toán thế nào (hoàn ứng, quyết toán)?
 - [ ] Có đặt ngân sách phòng ban sau này không?
