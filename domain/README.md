@@ -33,3 +33,5 @@ _(Điền dần. VD: Đơn từ → Duyệt: mọi đơn đi qua cơ chế duy�
 Phác từ một giao diện tham khảo, **chỉ để gợi nhớ khi phỏng vấn**, không phải nghiệp vụ đã chốt:
 công việc & dự án, cơ chế duyệt dùng chung, đơn từ, marketing (nội dung, order media, nhập số liệu, báo cáo),
 chỉ số KPI theo tháng, chấm công, thu chi, kho vận, đào tạo & onboarding, bảng tin & trò chuyện, tổ chức & phân quyền.
+
+Bàn giao cho dev (bản đầu): xem `handoff.md`.
