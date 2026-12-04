@@ -3,7 +3,7 @@
 ## Tiến độ
 - Giai đoạn hiện tại: **3. Làm rõ từng tính năng**
 - Tính năng đang làm rõ: đã đi hết 16 vùng (tất cả Nháp). Câu hỏi mở OQ-001 đến OQ-006 đã trả lời; OQ-007 (máy chủ) chờ dev đề xuất. Tiếp: mục 10 của từng vùng
-- Lần sau bắt đầu từ: mục 10 vùng Nền tảng: ai được thêm/sửa mật khẩu shop trong kho mật khẩu; đổi mật khẩu thì có cần báo ai không?
+- Lần sau bắt đầu từ: mục 10 vùng Nền tảng: đổi mật khẩu shop xong thì hệ thống có báo ai không (đề xuất: báo những người xem được mật khẩu shop đó)?
 
 Các giai đoạn: 1. Bức tranh tổng thể → 2. Danh sách tính năng → 3. Làm rõ từng tính năng
 

@@ -48,6 +48,11 @@ Chưa có.
 - **Thì:** nhân viên phụ trách shop nào xem được mật khẩu shop đó; trưởng phòng xem được mật khẩu các shop trong phòng mình; Ban giám đốc xem tất cả. Mỗi lần xem, hệ thống ghi lại ai xem, lúc nào (agent đề xuất, chuyên gia đồng ý 2026-12-04).
 - **Ví dụ (giả định):** nhân viên A phụ trách brand X (Shopee, TikTok Shop) xem được mật khẩu 2 shop đó, không xem được shop brand Y của nhân viên B. Trưởng phòng Vận hành xem được cả hai. Ngày 04/12 lúc 9:15 A mở mật khẩu shop Shopee brand X: lịch sử ghi "A, shop Shopee brand X, 04/12 9:15".
 
+### QT-06: Ai được thêm/sửa mật khẩu shop
+- **Khi:** cần thêm hoặc đổi mật khẩu một shop trong kho mật khẩu.
+- **Thì:** nhân viên Vận hành phụ trách shop đó và trưởng phòng Vận hành được thêm/sửa. Đổi xong có báo ai không: Chưa có.
+- **Ví dụ (giả định):** nhân viên A phụ trách shop Shopee brand X đổi mật khẩu shop đó được; nhân viên B (brand Y) thì không. Trưởng phòng Vận hành đổi được cả hai.
+
 ## 6. Vai trò và quyền
 | Vai trò | Được làm gì | Không được làm gì |
 |---|---|---|
@@ -73,4 +78,5 @@ Chưa có.
 - [ ] Ngân sách AI mỗi tháng bao nhiêu tiền?
 - [ ] Mặc định ai có quyền AI chuyên nghiệp?
 - [ ] Server riêng: thuê hay tự đặt tại công ty? → Chuyên gia chưa quyết, chuyển dev đề xuất (OQ-007).
-- [ ] Ai được thêm/sửa mật khẩu shop trong kho? Đổi mật khẩu thì có cần báo ai không?
+- [x] Ai được thêm/sửa mật khẩu shop trong kho? → Nhân viên Vận hành phụ trách shop và trưởng phòng (QT-06).
+- [ ] Đổi mật khẩu shop thì có cần báo ai không?
