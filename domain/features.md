@@ -6,8 +6,8 @@
 - Định hướng (chuyên gia, 2026-12-04): giai đoạn này chỉ cần đủ nghiệp vụ cơ bản để làm bản đầu, có thể mở rộng sau. Câu nào chuyên sâu (vd cảnh báo) thì agent đề xuất cách đơn giản, không đi sâu chi tiết.
 - Đã xong mục 10: Nền tảng (trừ OQ-007 chờ dev), Tổ chức (trừ QT-06 thu chi để sau), Duyệt, Văn bản & ấn phẩm, Báo cáo, Kho, Marketing & nội dung, Nhân sự, Kết nối bên ngoài, KPI (các câu chuyên sâu theo gói đề xuất đơn giản, chuyên gia đồng ý 2026-12-04). Thu chi: gác lại cho team Kế toán (đã có trên MISA).
 - 2026-12-04 (chiều): đã trả lời 6 câu hỏi của dev (luồng duyệt tiền, tình trạng đơn duyệt, vùng quyền, quy tắc làm cấu hình, Zalo bot, ERP tự tính cảnh báo).
-- Dev gửi thêm OQ-008 đến OQ-014; đã trả lời OQ-008 đến OQ-013.
-- Lần sau bắt đầu từ: OQ-014 (số liệu bán B2B đang nằm ở đâu, ai giữ); hỏi lại "API bên thứ ba để sau" có gồm Zalo bot (F-09) không; khi dev chạy kiểm tra cuối thì chuyên gia xác nhận để chuyển vùng sang Đã chốt.
+- Dev gửi thêm OQ-008 đến OQ-014; đã trả lời OQ-008 đến OQ-014. Hết câu hỏi dev.
+- Lần sau bắt đầu từ: trả lời câu hỏi mới của dev (nếu có); nhỏ: file Excel B2B đưa vào hệ thống bằng cách nào (Báo cáo QT-21); khi dev chạy kiểm tra cuối thì chuyên gia xác nhận để chuyển vùng sang Đã chốt.
 
 Các giai đoạn: 1. Bức tranh tổng thể → 2. Danh sách tính năng → 3. Làm rõ từng tính năng
 
@@ -26,7 +26,7 @@ Trạng thái: `Chưa làm` → `Đang làm` → `Nháp` → `Đã chốt`
 | F-06 | 4 | Một dashboard cho mọi brand, mọi sàn | Dashboard & báo cáo (`reporting`) | Tất cả phòng ban | Phải có | Nháp |
 | F-07 | 4 | So với hôm qua, cùng kỳ tháng trước và target, chỉ ra nguyên nhân tăng/giảm | Dashboard & báo cáo (`reporting`) | Tất cả phòng ban | Phải có | Nháp |
 | F-08 | 4 | Cảnh báo sớm khi ROAS thấp, chi phí tăng, doanh thu tụt | Dashboard & báo cáo (`reporting`) | Vận hành, Marketing | Nên có | Nháp |
-| F-09 | 4 | Mỗi sáng 08:30 tự gửi tóm tắt AI vào nhóm Zalo, mỗi brand một tin | Dashboard & báo cáo (`reporting`) | Tất cả phòng ban | Nên có | Nháp |
+| F-09 | 4 | Mỗi sáng 08:30 tự gửi tóm tắt AI vào nhóm Zalo, mỗi brand một tin (bản đầu: chỉ hiện trên dashboard, gửi Zalo để sau) | Dashboard & báo cáo (`reporting`) | Tất cả phòng ban | Nên có | Nháp |
 | F-10 | 5 | Tự tổng hợp chi phí ads tuần/tháng từ Shopee, TikTok, Google, Facebook, thay cho báo cáo làm tay | Quảng cáo (`advertising`) | Kế toán, Vận hành, Marketing, Ban Giám đốc | Phải có | Nháp |
 | F-11 | 5 | Agent AI Facebook Ads (mua bên thứ 3): tự tối ưu theo quy tắc, có trần ngân sách | Quảng cáo (`advertising`) | Marketing, Vận hành | Nên có | Nháp |
 | F-12 | 5 | Kéo chi phí Facebook Ads vào ERP, xem chi phí theo bài và theo brand | Quảng cáo (`advertising`) | Marketing, Vận hành | Nên có | Nháp |
@@ -145,3 +145,4 @@ Chuyên gia nói thêm về F-35: DingTalk là nơi lưu trữ cuối cùng củ
 | 2026-12-03 → 2026-12-04 | Giai đoạn 1 (tổng quan), Giai đoạn 2 (37 tính năng, ưu tiên, 16 vùng). Giai đoạn 3: làm rõ và chuyên gia xác nhận tóm tắt 7 vùng: Tổ chức, Duyệt, Dữ liệu sàn, Dashboard & báo cáo, Quảng cáo, Tài liệu & biểu mẫu, Công việc & dự án | Câu hỏi mở: OQ-001, OQ-004, OQ-005, OQ-006 và mục 10 của từng vùng | Vùng 8 Marketing & nội dung (F-16) |
 | 2026-12-04 | Làm vùng 8–16 (F-16, F-28–F-37); trả lời OQ-001–006; xử lý hết mục 10 các vùng (gói đề xuất đơn giản, chuyên gia đồng ý); Thu chi gác cho team Kế toán (MISA); review toàn bộ, chốt gói bổ sung sau review, công thức NMV bản 1; viết `handoff.md` bàn giao dev | OQ-007 chờ dev; các mục "để sau" và chưa rõ nhỏ trong `handoff.md` mục 5 | Trả lời câu hỏi của dev; xác nhận kiểm tra cuối để chuyển Đã chốt |
 | 2026-12-04 (chiều) | Trả lời 6 câu hỏi của dev: duyệt tiền (người duyệt đầu do người gửi chọn → KTT → CFO → CEO), tình trạng đơn duyệt, vùng quyền, quy tắc đề xuất làm cấu hình, Zalo bot, ERP tự tính cảnh báo | Danh sách bảng kho dữ liệu chung (hai dev trao đổi) | Kiểm tra cuối để chuyển Đã chốt |
+| 2026-12-04 (tối) | Trả lời OQ-008 đến OQ-014 của dev (trợ lý AI chỉ trả lời brand mình, chia quyền chéo phòng chỉ BGĐ/Nhân sự, Nhân sự 1 người, lương để sau, BGĐ xem mọi đơn, tên chiến dịch có mã brand, kết nối bên thứ ba để sau, B2B từ Excel) | File Excel B2B đưa vào thế nào | Câu hỏi mới của dev; kiểm tra cuối |

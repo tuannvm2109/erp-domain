@@ -234,14 +234,16 @@ Chuyển mức: Vàng lặp 2 ngày liền thì lên Đỏ (QT-07). Trạng thá
 - **Nguồn số tồn kho:** phần mềm kho Seven Seas (7Smarine).
 - **Báo cáo B2B:** giống các báo cáo cơ bản của bán lẻ (B2C): doanh số, tồn kho… Người xem chủ yếu: phòng B2B và các trưởng phòng.
 - **Ví dụ (giả định):** nhân viên Kho, Trưởng phòng Vận hành và CEO xem được tồn kho của Anker; nhân viên Vận hành (không phải trưởng phòng) không xem được. Báo cáo B2B tháng 12 hiện doanh số bán sỉ Anker và tồn kho dành cho B2B.
-- **Chưa rõ:** danh sách số liệu cụ thể của báo cáo B2B; Ban Giám đốc xem được báo cáo B2B (agent đề xuất, chuyên gia đồng ý 2026-12-04).
+- **Nguồn số liệu B2B:** file Excel của phòng B2B (chuyên gia, 2026-12-04, OQ-014).
+- **Số liệu báo cáo B2B:** chỉ cần cơ bản: tên sản phẩm, SKU, số lượng bán, doanh số bán ra (chuyên gia, 2026-12-04). Ví dụ (giả định): tháng 12, Anker sạc dự phòng 10000mAh, SKU A1263, bán cho Thế Giới Di Động 500 cái, doanh số 250.000.000đ.
+- **Chưa rõ:** file Excel B2B đưa vào hệ thống bằng cách nào (tải lên hay nhập tay). Ban Giám đốc xem được báo cáo B2B (agent đề xuất, chuyên gia đồng ý 2026-12-04).
 
 ## 6. Vai trò và quyền
 Ai cũng xem được báo cáo bán hàng của mọi brand (vùng Tổ chức, QT-04). Người xử lý cảnh báo: xem QT-05, QT-15. Sửa ngưỡng cảnh báo: Dev và Trưởng phòng Vận hành (QT-16). Nhập target tháng: Trưởng phòng Vận hành (QT-19). Xem báo cáo tồn kho: trưởng phòng, Ban Giám đốc, nhân viên Kho. Xem báo cáo B2B: phòng B2B và các trưởng phòng (QT-21). Còn lại: Chưa có.
 
 ## 7. Thông báo
 - Lỗi đồng bộ hiện trên dashboard hằng ngày (vùng Dữ liệu sàn, mục 7).
-- F-09: mỗi sáng 08:30 tự gửi tóm tắt AI vào nhóm Zalo, mỗi brand một tin. Chuyên gia: tóm tắt làm đơn giản thôi, vì mọi người tự mở dashboard xem được chi tiết. Cách gửi: qua Zalo bot (có API Zalo bot, n8n có sẵn node Zalo): hệ thống soạn tin vắn tắt rồi gửi (chuyên gia chốt 2026-12-04, trả lời câu hỏi dev).
+- F-09: mỗi sáng 08:30 tự gửi tóm tắt AI vào nhóm Zalo, mỗi brand một tin. Chuyên gia: tóm tắt làm đơn giản thôi, vì mọi người tự mở dashboard xem được chi tiết. Cách gửi: qua Zalo bot (có API Zalo bot, n8n có sẵn node Zalo): hệ thống soạn tin vắn tắt rồi gửi (chuyên gia chốt 2026-12-04, trả lời câu hỏi dev). **Bản đầu:** chưa gửi Zalo, chỉ hiện tóm tắt trên dashboard; gửi Zalo nâng cấp sau (chuyên gia, 2026-12-04: kết nối bên thứ ba để sau).
 - Cảnh báo Đỏ/Vàng báo cho người xử lý qua đâu: Chưa có.
 
 ## 8. Liên quan tới vùng khác

@@ -24,14 +24,14 @@ Sau khi trả lời: cập nhật tài liệu vùng liên quan, rồi chuyển c
 - Đề xuất của dev (2026-12-04, chi tiết `design/infrastructure.md`): **thuê máy chủ đám mây tại Việt Nam** (8 CPU, 16 GB RAM, khoảng 1–2,5 triệu đồng/tháng), sao lưu mỗi đêm sang một nơi khác. Lý do: không lo mất điện, mất mạng ở văn phòng; sếp và nhân viên ở xa vẫn vào được; không tốn tiền mua máy. Máy vẫn là máy riêng của Eroc, chỉ Eroc có quyền.
 - Trả lời:
 
+## Đã trả lời
+
 ### OQ-014: Số liệu bán B2B đang nằm ở đâu?
 - Vùng: Dashboard & báo cáo (QT-21)
 - Người hỏi: dev — 2026-12-04
 - Ngữ cảnh: Báo cáo B2B cần doanh số bán sỉ cho chuỗi (Thế Giới Di Động, CellphoneS…) nhưng chưa biết lấy số từ đâu.
 - Câu hỏi: Doanh số B2B hiện ghi ở đâu: file Excel, phần mềm Seven Seas (phiếu xuất cho chuỗi), MISA, hay chỗ khác? Ai đang giữ file đó?
-- Trả lời:
-
-## Đã trả lời
+- Trả lời (2026-12-04): File Excel của phòng B2B. Chỉ cần số liệu cơ bản: tên sản phẩm, SKU, số lượng bán, doanh số. Đã ghi vào `contexts/reporting/` QT-21.
 
 ### OQ-013: Tên chiến dịch quảng cáo đặt theo quy ước nào?
 - Đã trả lời một phần (2026-12-04): đồng ý có quy ước; đang dùng `MẢNG_MỤCĐÍCH_SẢNPHẨM_YYMM`, tên quảng cáo = mã bài; kiểm tra cả quảng cáo Meta tự tạo; hướng tới tạo ads từ ERP. Còn hỏi: brand nằm ở đâu trong tên.

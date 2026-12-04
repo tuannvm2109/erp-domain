@@ -10,7 +10,7 @@
 - Luồng duyệt tiền: 1 người duyệt đầu do người gửi chọn → Kế toán trưởng → CFO → CEO (`contexts/approval/` QT-02).
 - Quyền theo vùng quyền, làm rộng; dev đề xuất danh sách (`contexts/organization/` QT-10).
 - Tóm tắt sáng gửi qua Zalo bot (`contexts/integrations/` QT-05).
-- Chuyên gia (2026-12-04): cái gì liên quan tới kết nối API bên thứ ba thì nâng cấp sau. Ví dụ: tạo quảng cáo từ ERP qua Meta (`contexts/advertising/` QT-02).
+- Chuyên gia (2026-12-04): cái gì liên quan tới kết nối API bên thứ ba thì nâng cấp sau. Ví dụ: tạo quảng cáo từ ERP qua Meta (`contexts/advertising/` QT-02); gửi tóm tắt sáng qua Zalo bot, bản đầu chỉ hiện trên dashboard (F-09).
 
 ## 2. Đọc theo thứ tự
 `overview.md` → `glossary.md` → `README.md` (16 vùng) → `features.md` (37 tính năng, mức ưu tiên) → `contexts/<vung>/README.md`. Mỗi QT-xx có ví dụ: dùng làm test case.
@@ -29,7 +29,7 @@
 
 ## 5. Còn chưa rõ (nhỏ, không chặn bản đầu)
 - Duyệt: việc liên quan nhiều phòng ai duyệt (QT-01); hạn 15 ngày có sửa theo loại giấy tờ không (QT-06).
-- Báo cáo: NMV có trừ chi phí quảng cáo không, bao lâu thì đơn ngừng điều chỉnh (QT-13); ngưỡng TikTok có giống Shopee không (QT-14); số liệu cụ thể báo cáo B2B (QT-21).
+- Báo cáo: NMV có trừ chi phí quảng cáo không, bao lâu thì đơn ngừng điều chỉnh (QT-13); ngưỡng TikTok có giống Shopee không (QT-14); file Excel B2B đưa vào hệ thống bằng cách nào (QT-21).
 - Công việc: người giao có được báo khi người nhận tự tạo việc không.
 - Kho dữ liệu chung có những bảng gì: hai dev trao đổi trực tiếp.
 
