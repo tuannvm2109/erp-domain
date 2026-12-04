@@ -55,8 +55,8 @@ Chưa có.
 
 ### QT-05: Trợ lý không trả lời quá quyền mở ERP (agent đề xuất, chuyên gia đồng ý 2026-12-04)
 - **Khi:** một người hỏi trợ lý.
-- **Thì:** trợ lý chỉ trả lời những gì chính người đó tự mở ERP cũng xem được.
-- **Ví dụ (giả định):** nhân viên chỉ phụ trách Anker hỏi doanh số brand khác thì trợ lý báo không có quyền xem.
+- **Thì:** trợ lý chỉ trả lời những gì chính người đó tự mở ERP cũng xem được. Riêng doanh số: trợ lý chỉ trả lời về brand người hỏi phụ trách, dù trên dashboard người đó xem được mọi brand (vùng Tổ chức QT-04) (chuyên gia chốt 2026-12-04, OQ-008).
+- **Ví dụ (giả định):** nhân viên Vận hành chỉ phụ trách Anker hỏi trợ lý doanh số Sharp hôm qua → trợ lý báo chỉ trả lời về brand mình phụ trách. Người này vẫn mở dashboard xem được doanh số Sharp.
 
 ### QT-06: Ghi nhật ký câu hỏi (agent đề xuất, chuyên gia đồng ý 2026-12-04)
 - **Khi:** có người hỏi trợ lý.

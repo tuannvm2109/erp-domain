@@ -24,13 +24,6 @@ Sau khi trả lời: cập nhật tài liệu vùng liên quan, rồi chuyển c
 - Đề xuất của dev (2026-12-04, chi tiết `design/infrastructure.md`): **thuê máy chủ đám mây tại Việt Nam** (8 CPU, 16 GB RAM, khoảng 1–2,5 triệu đồng/tháng), sao lưu mỗi đêm sang một nơi khác. Lý do: không lo mất điện, mất mạng ở văn phòng; sếp và nhân viên ở xa vẫn vào được; không tốn tiền mua máy. Máy vẫn là máy riêng của Eroc, chỉ Eroc có quyền.
 - Trả lời:
 
-### OQ-008: Nhân viên có được hỏi trợ lý AI doanh số của brand mình không phụ trách không?
-- Vùng: Trợ lý AI, Tổ chức
-- Người hỏi: dev — 2026-12-04
-- Ngữ cảnh: Vùng Tổ chức QT-04 ghi "ai cũng xem được báo cáo bán hàng của mọi brand". Vùng Trợ lý AI QT-05 lại có ví dụ "nhân viên chỉ phụ trách Anker hỏi doanh số brand khác thì trợ lý báo không có quyền xem". Hai chỗ đang ngược nhau.
-- Câu hỏi: Nhân viên Vận hành phụ trách Anker mở dashboard có xem được doanh số Sharp không? Hỏi trợ lý AI thì sao? (Thiết kế đang cho xem được cả hai, theo QT-04.)
-- Trả lời:
-
 ### OQ-009: Nhân sự có phải là một phòng riêng không?
 - Vùng: Tổ chức
 - Người hỏi: dev — 2026-12-04
@@ -43,13 +36,6 @@ Sau khi trả lời: cập nhật tài liệu vùng liên quan, rồi chuyển c
 - Người hỏi: dev — 2026-12-04
 - Ngữ cảnh: Tổ chức QT-05 ghi nhân viên xem được lương của mình, Kế toán/Nhân sự/BGĐ xem lương mọi người. Vùng Nhân sự lại ghi lương vẫn tính ngoài hệ thống.
 - Câu hỏi: Mỗi tháng Nhân sự có tải bảng lương (Excel) lên để từng người xem phiếu lương của mình không? Hay hệ thống không cần chứa lương?
-- Trả lời:
-
-### OQ-011: Trưởng phòng có được chia quyền cho người phòng khác không?
-- Vùng: Tổ chức (QT-10)
-- Người hỏi: dev — 2026-12-04
-- Ngữ cảnh: QT-10 ghi "cấp cao hơn có thể chia sẻ quyền, kể cả cho người khác phòng". Ví dụ trong QT-10 là Trưởng phòng Kho tích quyền "xem tồn kho" cho nhân viên Vận hành.
-- Câu hỏi: (a) Trưởng phòng nào cũng chia quyền của phòng mình cho người phòng khác được; hay (b) chỉ Ban Giám đốc và Nhân sự mới chia chéo phòng? (Thiết kế đang để (b); ví dụ của QT-10 nghiêng về (a).)
 - Trả lời:
 
 ### OQ-012: Ban Giám đốc có xem được mọi đơn duyệt không?
@@ -74,6 +60,20 @@ Sau khi trả lời: cập nhật tài liệu vùng liên quan, rồi chuyển c
 - Trả lời:
 
 ## Đã trả lời
+
+### OQ-011: Trưởng phòng có được chia quyền cho người phòng khác không?
+- Vùng: Tổ chức (QT-10)
+- Người hỏi: dev — 2026-12-04
+- Ngữ cảnh: QT-10 ghi "cấp cao hơn có thể chia sẻ quyền, kể cả cho người khác phòng". Ví dụ trong QT-10 là Trưởng phòng Kho tích quyền "xem tồn kho" cho nhân viên Vận hành.
+- Câu hỏi: (a) Trưởng phòng nào cũng chia quyền của phòng mình cho người phòng khác được; hay (b) chỉ Ban Giám đốc và Nhân sự mới chia chéo phòng? (Thiết kế đang để (b); ví dụ của QT-10 nghiêng về (a).)
+- Trả lời (2026-12-04): (b) Chỉ Ban Giám đốc và Nhân sự chia quyền chéo phòng. Đã ghi vào `contexts/organization/` QT-10.
+
+### OQ-008: Nhân viên có được hỏi trợ lý AI doanh số của brand mình không phụ trách không?
+- Vùng: Trợ lý AI, Tổ chức
+- Người hỏi: dev — 2026-12-04
+- Ngữ cảnh: Vùng Tổ chức QT-04 ghi "ai cũng xem được báo cáo bán hàng của mọi brand". Vùng Trợ lý AI QT-05 lại có ví dụ "nhân viên chỉ phụ trách Anker hỏi doanh số brand khác thì trợ lý báo không có quyền xem". Hai chỗ đang ngược nhau.
+- Câu hỏi: Nhân viên Vận hành phụ trách Anker mở dashboard có xem được doanh số Sharp không? Hỏi trợ lý AI thì sao? (Thiết kế đang cho xem được cả hai, theo QT-04.)
+- Trả lời (2026-12-04): (b) Dashboard xem được doanh số mọi brand (Tổ chức QT-04); trợ lý AI chỉ trả lời về brand mình phụ trách. Đã ghi vào `contexts/ai-assistant/` QT-05 và `contexts/organization/` QT-04.
 
 ### OQ-006: Team Booking KOL/KOC và Trưởng Affiliate thuộc phòng nào?
 - Đã trả lời một phần (2026-12-04): Booking KOL/KOC là phòng riêng.

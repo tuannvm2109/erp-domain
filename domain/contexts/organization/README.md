@@ -87,7 +87,7 @@ Khi có hệ thống mới, ai làm gì với người mới (chuyên gia xác n
 - **Khi:** một nhân viên mở báo cáo bán hàng.
 - **Thì:** người đó xem được số liệu bán hàng của mọi brand, không giới hạn theo brand mình phụ trách hay phòng mình. Các vai trò chỉ khác nhau ở quyền sửa và duyệt.
 - **Ví dụ:** một nhân viên Chăm sóc khách hàng (không phụ trách brand nào) vẫn xem được doanh số hôm qua của brand Anker trên Shopee.
-- **Ngoại lệ:** vẫn áp dụng QT-01: tài khoản mới chưa được thêm quyền thì chỉ xem bảng tin. Lương và thu chi có giới hạn riêng (QT-05, QT-06).
+- **Ngoại lệ:** vẫn áp dụng QT-01: tài khoản mới chưa được thêm quyền thì chỉ xem bảng tin. Lương và thu chi có giới hạn riêng (QT-05, QT-06). Trợ lý AI chỉ trả lời doanh số brand người hỏi phụ trách (vùng Trợ lý AI QT-05, chuyên gia chốt 2026-12-04, OQ-008).
 
 ### QT-05: Lương được bảo mật
 - **Được xem:** nhân viên xem lương của chính mình. Kế toán, phòng Nhân sự, Ban Giám đốc xem lương của tất cả mọi người.
@@ -123,9 +123,9 @@ Khi có hệ thống mới, ai làm gì với người mới (chuyên gia xác n
 - **Ví dụ (giả định):** nhân viên A phòng Vận hành nghỉ tháng 03, quay lại tháng 09 vào phòng Marketing. Nhân sự mở lại tài khoản A; A thấy lại các việc cũ đã làm, nhưng ban đầu chỉ xem được bảng tin cho tới khi quản lý Marketing cấp quyền.
 
 ### QT-10: Quyền chia theo vùng quyền, làm rộng, không chi tiết quá
-- **Thì:** mỗi nhóm dữ liệu có một **vùng quyền** riêng, trong đó có vài quyền. Quyền làm rộng theo vai trò một chút, tránh chia quá hẹp, quá chi tiết. Trong phòng ban: quản lý trực tiếp bật/tắt quyền linh hoạt cho nhân viên của mình. Cấp cao hơn có thể chia sẻ quyền (kể cả cho người khác phòng) bằng một danh sách tích chọn các quyền được chia sẻ (chuyên gia chốt 2026-12-04, trả lời câu hỏi dev).
+- **Thì:** mỗi nhóm dữ liệu có một **vùng quyền** riêng, trong đó có vài quyền. Quyền làm rộng theo vai trò một chút, tránh chia quá hẹp, quá chi tiết. Trong phòng ban: quản lý trực tiếp bật/tắt quyền linh hoạt cho nhân viên của mình. Chia quyền cho người phòng khác: chỉ Ban Giám đốc và phòng Nhân sự làm được, bằng một danh sách tích chọn các quyền được chia sẻ; trưởng phòng không tự chia quyền phòng mình sang phòng khác (chuyên gia chốt 2026-12-04, OQ-011) (chuyên gia chốt 2026-12-04, trả lời câu hỏi dev).
 - **Danh sách vùng quyền và quyền cụ thể:** dev đề xuất theo các vùng nghiệp vụ; con số, tên quyền làm thành cấu hình sửa được.
-- **Ví dụ (giả định):** vùng quyền Kho vận có các quyền: xem tồn kho, nhập tồn kho. Trưởng phòng Kho tích "xem tồn kho" cho một nhân viên Vận hành phụ trách Anker để người này theo dõi hàng; nhân viên đó không có quyền "nhập tồn kho".
+- **Ví dụ (giả định):** vùng quyền Kho vận có các quyền: xem tồn kho, nhập tồn kho. Trưởng phòng Kho bật "nhập tồn kho" cho một nhân viên Kho. Nhân viên Vận hành phụ trách Anker cần "xem tồn kho": trưởng phòng Kho không tự cấp được, phải nhờ Ban Giám đốc hoặc Nhân sự tích chọn; nhân viên đó không có quyền "nhập tồn kho".
 
 ## 6. Vai trò và quyền
 | Vai trò | Được làm gì | Không được làm gì |

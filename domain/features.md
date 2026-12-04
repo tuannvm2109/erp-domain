@@ -6,7 +6,8 @@
 - Định hướng (chuyên gia, 2026-12-04): giai đoạn này chỉ cần đủ nghiệp vụ cơ bản để làm bản đầu, có thể mở rộng sau. Câu nào chuyên sâu (vd cảnh báo) thì agent đề xuất cách đơn giản, không đi sâu chi tiết.
 - Đã xong mục 10: Nền tảng (trừ OQ-007 chờ dev), Tổ chức (trừ QT-06 thu chi để sau), Duyệt, Văn bản & ấn phẩm, Báo cáo, Kho, Marketing & nội dung, Nhân sự, Kết nối bên ngoài, KPI (các câu chuyên sâu theo gói đề xuất đơn giản, chuyên gia đồng ý 2026-12-04). Thu chi: gác lại cho team Kế toán (đã có trên MISA).
 - 2026-12-04 (chiều): đã trả lời 6 câu hỏi của dev (luồng duyệt tiền, tình trạng đơn duyệt, vùng quyền, quy tắc làm cấu hình, Zalo bot, ERP tự tính cảnh báo).
-- Lần sau bắt đầu từ: đã review và bàn giao cho dev (`handoff.md`, 2026-12-04). Tiếp: trả lời câu hỏi dev ghi vào `open-questions.md`; khi dev chạy kiểm tra cuối thì chuyên gia xác nhận để chuyển vùng sang Đã chốt.
+- Dev gửi thêm OQ-008 đến OQ-014; đã trả lời OQ-008, OQ-011.
+- Lần sau bắt đầu từ: OQ-009 (Nhân sự có phải phòng riêng không) và OQ-010 (có đưa phiếu lương vào hệ thống không), rồi OQ-012, OQ-013, OQ-014; khi dev chạy kiểm tra cuối thì chuyên gia xác nhận để chuyển vùng sang Đã chốt.
 
 Các giai đoạn: 1. Bức tranh tổng thể → 2. Danh sách tính năng → 3. Làm rõ từng tính năng
 

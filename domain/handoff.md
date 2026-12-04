@@ -30,7 +30,6 @@
 - Quảng cáo: quy ước đặt tên chiến dịch cụ thể.
 - Báo cáo: NMV có trừ chi phí quảng cáo không, bao lâu thì đơn ngừng điều chỉnh (QT-13); ngưỡng TikTok có giống Shopee không (QT-14); số liệu cụ thể báo cáo B2B (QT-21).
 - Công việc: người giao có được báo khi người nhận tự tạo việc không.
-- Tổ chức: "cấp cao hơn" được chia sẻ quyền cho người khác phòng là từ trưởng bộ phận hay chỉ Ban Giám đốc (QT-10).
 - Kho dữ liệu chung có những bảng gì: hai dev trao đổi trực tiếp.
 
 Gặp chỗ chưa rõ khác: ghi vào `open-questions.md`, không tự đoán.
