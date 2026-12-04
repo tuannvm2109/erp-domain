@@ -2,8 +2,8 @@
 
 ## Tiến độ
 - Giai đoạn hiện tại: **3. Làm rõ từng tính năng**
-- Tính năng đang làm rõ: vùng 11 Thu chi (`finance`: F-19), bước 1
-- Lần sau bắt đầu từ: Vùng Thu chi: kể lại lần gần nhất một phòng xin tiền (đề nghị thanh toán / tạm ứng) từ đầu tới cuối; ngân sách phòng ban đang đặt và theo dõi thế nào
+- Tính năng đang làm rõ: vùng 11 Thu chi (`finance`: F-19), bước 3–4
+- Lần sau bắt đầu từ: Vùng Thu chi: số tiền đổi giữa chừng thì ai sửa, có duyệt lại không; sau khi CEO duyệt thì ai chi tiền, cần chứng từ gì; tạm ứng khác đề nghị thanh toán thế nào
 
 Các giai đoạn: 1. Bức tranh tổng thể → 2. Danh sách tính năng → 3. Làm rõ từng tính năng
 
