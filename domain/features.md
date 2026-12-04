@@ -2,8 +2,8 @@
 
 ## Tiến độ
 - Giai đoạn hiện tại: **3. Làm rõ từng tính năng**
-- Tính năng đang làm rõ: vùng 5 Quảng cáo (`advertising`: F-03, F-10, F-11, F-12, F-13, F-14, F-27), bước 1 (mục đích, ai dùng, đang làm thế nào)
-- Lần sau bắt đầu từ: Vùng Quảng cáo, F-10: chi phí ads hiện tổng hợp tay thế nào, ai làm, ai dùng số đó
+- Tính năng đang làm rõ: vùng 5 Quảng cáo (`advertising`: F-03, F-10, F-11, F-12, F-13, F-14, F-27), bước 2–3
+- Lần sau bắt đầu từ: Vùng Quảng cáo: Google/Facebook lấy tự động hay nhập file; Kế toán dùng chi phí ads làm gì
 
 Các giai đoạn: 1. Bức tranh tổng thể → 2. Danh sách tính năng → 3. Làm rõ từng tính năng
 
