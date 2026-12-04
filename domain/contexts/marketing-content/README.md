@@ -43,7 +43,7 @@ Sau Hoàn thành: người gửi brief tự đăng hoặc chạy ads.
 ### QT-01: Phòng nào cần ấn phẩm thì gửi brief cho team Video
 - **Thì:** phòng cần ấn phẩm truyền thông gửi brief (yêu cầu) cho team Video. Team Video lên ý tưởng cho yêu cầu đó rồi làm. Các phòng gửi brief chéo cho nhau được. Team Thiết kế nhận brief (banner, ảnh) theo cùng quy trình (agent đề xuất, chuyên gia đồng ý 2026-12-04). Ví dụ (giả định): phòng Vận hành gửi brief banner Anker Sale 12.12 cho team Thiết kế; Thiết kế lên ý tưởng, người gửi đồng ý, rồi làm.
 - **Ví dụ (giả định):** nhân viên Vận hành phụ trách Anker cần video sạc nhanh cho Sale 12.12 → gửi brief cho team Video; team Video lên ý tưởng, quay, dựng.
-- **Chưa rõ:** ngoài team Video, còn phòng nào nhận brief (ví dụ Thiết kế nhận brief banner)?
+- **Nhận brief:** team Video và team Thiết kế (banner, ảnh), cùng quy trình (agent đề xuất, chuyên gia đồng ý 2026-12-04).
 
 ### QT-02: Không đồng ý ý tưởng hoặc bản cuối thì trả lại kèm góp ý
 - **Thì:** người gửi brief không đồng ý ý tưởng → trả lại team Video làm lại ý tưởng, kèm góp ý, không giới hạn số lần. Người duyệt từ chối bản cuối → trả lại bước Đang làm kèm góp ý.

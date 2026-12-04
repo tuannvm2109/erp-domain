@@ -53,7 +53,7 @@ Hiện tại (theo lời chuyên gia): công ty chấm công trên DingTalk.
 ### QT-03: Tuyển dụng chỉ lưu hồ sơ ứng viên
 - **Thì:** tuyển dụng làm đơn giản: lưu hồ sơ của từng người tham gia tuyển dụng theo một mẫu. Không cần quy trình phức tạp.
 - **Ví dụ (giả định):** Nhân sự lưu hồ sơ "Nguyễn Văn A – ứng tuyển nhân viên Vận hành – phỏng vấn 10/12 – Đạt".
-- **Chưa rõ:** danh sách thông tin trong mẫu hồ sơ (đang chờ xác nhận đề xuất ở mục 3).
+- **Mẫu hồ sơ:** theo mục 3 (chuyên gia đồng ý 2026-12-04).
 
 ## 6. Vai trò và quyền
 | Vai trò | Được làm gì | Không được làm gì |
