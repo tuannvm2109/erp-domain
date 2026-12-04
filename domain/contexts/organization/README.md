@@ -16,6 +16,7 @@ Ghi chú (chuyên gia xác nhận):
 Về các vị trí trưởng phòng (chuyên gia cho biết):
 - Phòng Nội dung thường gọi là Content, làm về viết bài.
 - Có thể có song song hai vị trí: trưởng phòng Video và trưởng phòng Content.
+- Video là phòng riêng, có trưởng phòng Video riêng (2026-12-04).
 - Nhiều khi trưởng phòng Marketing kiêm luôn vị trí trưởng phòng Content hoặc Video. Nghĩa là một người có thể giữ nhiều vị trí trưởng phòng cùng lúc.
 
 Khi có hệ thống mới, ai làm gì với người mới (chuyên gia xác nhận):
@@ -153,7 +154,7 @@ Chỉ quản lý trở lên và phòng Nhân sự được xem:
 - Lịch sử cấp quyền, xoá quyền, khoá tài khoản.
 
 ## 10. Câu hỏi chưa trả lời
-- [ ] Video team thuộc phòng nào? (OQ-005)
+- [x] Video team thuộc phòng nào? → Phòng riêng, có trưởng phòng Video riêng (OQ-005, 2026-12-04)
 - [ ] QT-03: tính 30 ngày từ ngày nào; mỗi lần gia hạn bao lâu.
 - [ ] QT-06: "người liên quan" và "quản lý" gồm ai.
 - [ ] QT-07: "dữ liệu đồng bộ quan trọng" gồm những gì.

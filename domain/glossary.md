@@ -9,7 +9,7 @@ Mỗi khái niệm chỉ có **một** tên trong code. Agent và dev phải dù
 | Quản lý trực tiếp | `directManager` | Người quản lý ngay trên một nhân viên: trưởng bộ phận, hoặc Quản lý nhóm ở phòng Vận hành. Là người giao brand và thêm quyền | Chưa có | Trưởng bộ phận | Tổ chức | Nháp |
 | Trưởng bộ phận | `DepartmentHead` | Người đứng đầu một phòng ban. Mỗi phòng có 1 trưởng bộ phận | Chưa có | Quản lý nhóm | Tổ chức | Nháp |
 | Content | `Content` (phòng) | Phòng Nội dung, làm về viết bài. Thường gọi là Content | Chưa có | Video (phòng/nhóm làm video, có trưởng phòng Video riêng) | Tổ chức | Nháp |
-| Trưởng phòng Video | `VideoHead` | Người đứng đầu mảng video, duyệt order media. Có thể là vị trí riêng, hoặc do trưởng phòng Marketing kiêm | Chưa có | Trưởng phòng Content | Tổ chức, Duyệt | Nháp |
+| Trưởng phòng Video | `VideoHead` | Người đứng đầu phòng Video (phòng riêng), duyệt order media. Có thể do trưởng phòng Marketing kiêm | Chưa có | Trưởng phòng Content | Tổ chức, Duyệt | Nháp |
 | Kế toán trưởng | `ChiefAccountant` | Người đứng đầu phòng Kế toán; duyệt các việc liên quan tới tiền cùng CFO và CEO | Chưa có | CFO | Tổ chức, Duyệt | Nháp |
 | Quản lý nhóm | `TeamManager` | Cấp quản lý dưới trưởng bộ phận, hiện chỉ có ở phòng Vận hành | Chưa có | Trưởng bộ phận | Tổ chức | Nháp |
 | Brand | `Brand` | Nhãn hiệu mà nhân viên Vận hành phụ trách bán. Mỗi nhân viên phụ trách 1–2 brand. Một brand thường có 1–3 shop trên các sàn, có thể nhiều shop trên cùng một sàn | Anker | Shop (gian hàng) | Vận hành | Nháp |

@@ -16,16 +16,6 @@ Sau khi trả lời: cập nhật tài liệu vùng liên quan, rồi chuyển c
 
 ## Đang mở
 
-### OQ-005: "Video team" thuộc phòng nào?
-- Thêm (2026-12-04): team Video hiện quản lý luôn các bạn Content. Vẫn chưa rõ team Video nằm trong phòng nào trong 10 phòng.
-- Thêm (2026-12-03): có thể có vị trí trưởng phòng Video riêng, song song trưởng phòng Content; hoặc trưởng phòng Marketing kiêm. Vẫn chưa rõ Video là phòng riêng hay thuộc phòng nào.
-- Đã trả lời một phần (2026-12-03): B2B là phòng Phát triển kinh doanh, bán sỉ sang chuỗi bán lẻ (Thế Giới Di Động, CellphoneS…).
-- Vùng: Tổ chức
-- Người hỏi: agent (phỏng vấn) — 2026-12-03
-- Ngữ cảnh: Khi xếp người dùng cho F-34 và F-03, chuyên gia nhắc "B2B (cả phòng)" và "Video team". Danh sách 10 phòng ban không có hai tên này.
-- Câu hỏi: "Video team" là một nhóm trong phòng nào (Nội dung, Thiết kế, Marketing…) hay là phòng riêng?
-- Trả lời:
-
 ### OQ-006: Team Booking KOL/KOC và Trưởng Affiliate thuộc phòng nào?
 - Vùng: Tổ chức, Dashboard & báo cáo
 - Người hỏi: agent (phỏng vấn) — 2026-12-04
@@ -34,6 +24,16 @@ Sau khi trả lời: cập nhật tài liệu vùng liên quan, rồi chuyển c
 - Trả lời:
 
 ## Đã trả lời
+
+### OQ-005: "Video team" thuộc phòng nào?
+- Thêm (2026-12-04): team Video hiện quản lý luôn các bạn Content. Vẫn chưa rõ team Video nằm trong phòng nào trong 10 phòng.
+- Thêm (2026-12-03): có thể có vị trí trưởng phòng Video riêng, song song trưởng phòng Content; hoặc trưởng phòng Marketing kiêm. Vẫn chưa rõ Video là phòng riêng hay thuộc phòng nào.
+- Đã trả lời một phần (2026-12-03): B2B là phòng Phát triển kinh doanh, bán sỉ sang chuỗi bán lẻ (Thế Giới Di Động, CellphoneS…).
+- Vùng: Tổ chức
+- Người hỏi: agent (phỏng vấn) — 2026-12-03
+- Ngữ cảnh: Khi xếp người dùng cho F-34 và F-03, chuyên gia nhắc "B2B (cả phòng)" và "Video team". Danh sách 10 phòng ban không có hai tên này.
+- Câu hỏi: "Video team" là một nhóm trong phòng nào (Nội dung, Thiết kế, Marketing…) hay là phòng riêng?
+- Trả lời (2026-12-04): Video là phòng riêng, có trưởng phòng Video riêng. Đã ghi vào `overview.md` và `contexts/organization/`.
 
 ### OQ-001: "Việc đang chờ bạn" gồm những gì?
 - Vùng: Công việc, Duyệt
