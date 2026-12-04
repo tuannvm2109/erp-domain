@@ -21,7 +21,7 @@ Trạng thái: `Chưa bắt đầu` → `Nháp` → `Đang review` → `Đã ch�
 | Kho | `contexts/warehouse/` | Phiếu nhập/xuất, đơn mua hàng, trả hàng | Nháp |
 | Thông báo & trao đổi | `contexts/communication/` | Thông báo realtime, bảng tin, nhắn tin nội bộ | Nháp |
 | Trợ lý AI | `contexts/ai-assistant/` | Hỏi số liệu bằng lời thường, tư vấn, chatbot nội bộ, AI soạn nháp, chatbot trực đêm | Nháp |
-| Hạ tầng & bảo mật | `contexts/platform/` | Server riêng, backup, kho mật khẩu, trần chi phí AI | Chưa bắt đầu |
+| Hạ tầng & bảo mật | `contexts/platform/` | Server riêng, backup, kho mật khẩu, trần chi phí AI | Nháp |
 | Kết nối bên ngoài | `contexts/integrations/` | Kết nối DingTalk, phần mềm kho Seven Seas, Lark | Chưa bắt đầu |
 
 ## Liên kết giữa các vùng

@@ -2,8 +2,8 @@
 
 ## Tiến độ
 - Giai đoạn hiện tại: **3. Làm rõ từng tính năng**
-- Tính năng đang làm rõ: vùng 14 Trợ lý AI (`ai-assistant`: F-22 đến F-26), bước 8 xong, tiếp F-23 và F-25
-- Lần sau bắt đầu từ: Vùng Trợ lý AI: duyệt gói đề xuất cho Tư vấn (F-23) và AI soạn nháp (F-25): AI chỉ gợi ý và soạn nháp, người phải xem lại trước khi dùng
+- Tính năng đang làm rõ: vùng 15 Hạ tầng & bảo mật (`platform`: F-28 đến F-30), bước 1
+- Lần sau bắt đầu từ: Vùng Trợ lý AI: Vùng Hạ tầng: trần chi phí AI mỗi tháng khoảng bao nhiêu, vượt trần thì sao; ai được dùng AI chuyên nghiệp
 
 Các giai đoạn: 1. Bức tranh tổng thể → 2. Danh sách tính năng → 3. Làm rõ từng tính năng
 
@@ -35,10 +35,10 @@ Trạng thái: `Chưa làm` → `Đang làm` → `Nháp` → `Đã chốt`
 | F-19 | 11 | Thu chi: ngân sách phòng ban, đề nghị thanh toán, tạm ứng | Thu chi (`finance`) | Tất cả phòng ban | Phải có (chưa ưu tiên cao, chỉ cần nghiệp vụ cơ bản trước) | Nháp |
 | F-20 | 12 | Kho: phiếu nhập/xuất, đơn mua hàng, trả hàng | Kho (`warehouse`) | Tất cả phòng ban | Phải có (chưa ưu tiên cao, chỉ cần nghiệp vụ cơ bản trước) | Nháp (chi tiết bổ sung sau) |
 | F-21 | 1 | Luồng duyệt nhiều cấp, phân quyền theo vai trò, thông báo realtime | Tổ chức & phân quyền (`organization`), Duyệt dùng chung (`approval`), Thông báo & trao đổi (`communication`) | Tất cả phòng ban | Phải có (chưa ưu tiên cao, chỉ cần nghiệp vụ cơ bản trước) | Chưa làm |
-| F-22 | 14 | Trợ lý AI hỏi số liệu bằng lời thường, mỗi người chỉ thấy dữ liệu đúng quyền, có ghi log | Trợ lý AI (`ai-assistant`) | Tất cả phòng ban | Nên có (nâng cấp dần; chủ yếu cần kết nối được với Claude) | Chưa làm |
-| F-23 | 14 | Chế độ Tư vấn: sau số liệu đưa 2-3 gợi ý hành động | Trợ lý AI (`ai-assistant`) | Tất cả phòng ban | Nên có (nâng cấp dần; chủ yếu cần kết nối được với Claude) | Chưa làm |
-| F-24 | 14 | Chatbot nội bộ trả lời SOP, bảng giá, phí sàn, chính sách brand, có dẫn link nguồn | Trợ lý AI (`ai-assistant`) | Tất cả phòng ban | Nên có (nâng cấp dần; chủ yếu cần kết nối được với Claude) | Chưa làm |
-| F-25 | 14 | AI soạn nháp báo cáo tháng, kế hoạch ngân sách, đối soát ví với đơn hàng để người duyệt | Trợ lý AI (`ai-assistant`) | Tất cả phòng ban | Nên có (nâng cấp dần; chủ yếu cần kết nối được với Claude) | Chưa làm |
+| F-22 | 14 | Trợ lý AI hỏi số liệu bằng lời thường, mỗi người chỉ thấy dữ liệu đúng quyền, có ghi log | Trợ lý AI (`ai-assistant`) | Tất cả phòng ban | Nên có (nâng cấp dần; chủ yếu cần kết nối được với Claude) | Nháp |
+| F-23 | 14 | Chế độ Tư vấn: sau số liệu đưa 2-3 gợi ý hành động | Trợ lý AI (`ai-assistant`) | Tất cả phòng ban | Nên có (nâng cấp dần; chủ yếu cần kết nối được với Claude) | Nháp |
+| F-24 | 14 | Chatbot nội bộ trả lời SOP, bảng giá, phí sàn, chính sách brand, có dẫn link nguồn | Trợ lý AI (`ai-assistant`) | Tất cả phòng ban | Nên có (nâng cấp dần; chủ yếu cần kết nối được với Claude) | Nháp |
+| F-25 | 14 | AI soạn nháp báo cáo tháng, kế hoạch ngân sách, đối soát ví với đơn hàng để người duyệt | Trợ lý AI (`ai-assistant`) | Tất cả phòng ban | Nên có (nâng cấp dần; chủ yếu cần kết nối được với Claude) | Nháp |
 | F-26 | 14 | Chatbot trực đêm trả lời khách trên Shopee/TikTok từ 22:00 đến 08:00, ca khó chuyển cho ca sáng | Trợ lý AI (`ai-assistant`) | Chưa có | Để sau | Chưa làm |
 | F-27 | 5 | Tự động chỉnh ngân sách ads Shopee/TikTok | Quảng cáo (`advertising`) | Chưa có | Để sau | Chưa làm |
 | F-28 | 15 | Chạy trên server riêng của Eroc, backup hằng ngày | Hạ tầng & bảo mật (`platform`) | Người được phỏng vấn phụ trách triển khai | Nên có | Chưa làm |

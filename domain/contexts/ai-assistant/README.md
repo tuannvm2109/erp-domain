@@ -63,6 +63,22 @@ Chưa có.
 - **Thì:** ghi ai hỏi, hỏi gì, lúc nào. Chỉ Ban giám đốc xem nhật ký.
 - **Ví dụ (giả định):** ngày 04/12 nhân viên A hỏi 5 câu; CEO mở nhật ký thấy đủ 5 câu kèm giờ hỏi.
 
+### QT-07: Chế độ Tư vấn chỉ để tham khảo (agent đề xuất, chuyên gia đồng ý 2026-12-04)
+- **Khi:** trợ lý trả lời một câu hỏi số liệu ở chế độ Tư vấn (F-23).
+- **Thì:** sau số liệu, trợ lý đưa thêm 2–3 gợi ý hành động. Người hỏi tự quyết, trợ lý không tự làm gì.
+- **Ví dụ (giả định):** "Doanh số Anker trên Shopee giảm 20% so với tuần trước. Gợi ý: kiểm tra giá đối thủ; tăng ngân sách quảng cáo cho 3 sản phẩm bán chạy."
+
+### QT-08: Bản nháp AI phải có người xem lại (agent đề xuất, chuyên gia đồng ý 2026-12-04)
+- **Khi:** AI soạn nháp báo cáo tháng, kế hoạch ngân sách, hoặc đối soát ví với đơn hàng (F-25).
+- **Thì:** bản nháp chưa có giá trị. Người phụ trách xem lại, sửa nếu cần, rồi mới nộp đi duyệt theo luồng duyệt bình thường.
+- **Ví dụ (giả định):** AI soạn nháp báo cáo tháng 11 của brand Anker; nhân viên phụ trách sửa doanh số Facebook từ 40.000.000đ thành 42.000.000đ rồi mới gửi trưởng phòng duyệt.
+
+### QT-09: Hai mức AI: Đơn giản và Chuyên nghiệp
+- **Khi:** người dùng hỏi trợ lý hoặc nhờ AI làm việc.
+- **Thì:** mặc định dùng mức **Đơn giản** (ít tốn). Câu hỏi hoặc yêu cầu khó thì người dùng tự chọn **AI chuyên nghiệp**: trả lời kỹ hơn, tốn nhiều token (chi phí) hơn. Giống chọn mức độ effort.
+- **Ví dụ (giả định):** hỏi "Doanh số Anker hôm qua?" dùng mức Đơn giản; nhờ "Phân tích vì sao Anker giảm doanh số 3 tháng liền và đề xuất kế hoạch" thì người dùng bấm chọn AI chuyên nghiệp.
+- **Ghi chú:** làm mức Đơn giản trước; AI chuyên nghiệp nâng cấp sau.
+
 ## 6. Vai trò và quyền
 | Vai trò | Được làm gì | Không được làm gì |
 |---|---|---|
@@ -84,4 +100,4 @@ Chưa có.
 Chưa có.
 
 ## 10. Câu hỏi chưa trả lời
-- [ ] Mức chi phí AI tối đa (liên quan F-30).
+- [ ] Ai được dùng AI chuyên nghiệp, có giới hạn số lần không? (liên quan trần chi phí AI F-30, vùng `platform`)
