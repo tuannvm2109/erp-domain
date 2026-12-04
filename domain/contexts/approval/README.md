@@ -116,7 +116,11 @@ Chưa rõ: tự huỷ do quá hạn có báo giống các trường hợp kết 
 Chưa có
 
 ## 9. Số liệu và báo cáo
-Chuyên gia cho biết các loại duyệt chủ yếu là xin chi phí, phiếu xuất kho, phiếu quà tặng, plan marketing, và số liệu cần xoay quanh các loại này. Cụ thể cần xem gì: Chưa có.
+Chuyên gia cho biết các loại duyệt chủ yếu là xin chi phí, phiếu xuất kho, phiếu quà tặng, plan marketing, và số liệu cần xoay quanh các loại này. Cần xem (agent đề xuất, chuyên gia đồng ý 2026-12-04):
+- Số đơn đang chờ của từng người duyệt.
+- Thời gian duyệt trung bình (ví dụ giả định: phiếu quà tặng trung bình 2 ngày mới duyệt xong).
+- Đơn quá hạn 15 ngày chưa ai duyệt (QT-06).
+- Số đơn theo từng loại mỗi tháng (ví dụ giả định: tháng 12 có 40 phiếu quà tặng, 12 plan marketing).
 
 Về biểu mẫu: các loại xin chi phí đã có rất nhiều biểu mẫu online, công ty đang làm qua DingTalk. Chuyên gia đề xuất sao chép các biểu mẫu này về hệ thống mới cho nhanh.
 
@@ -124,6 +128,6 @@ Về biểu mẫu: các loại xin chi phí đã có rất nhiều biểu mẫu 
 - [ ] (Không bắt buộc) Quy trình duyệt hiện tại trên DingTalk: chuyên gia chọn làm quy trình cơ bản trước (QT-01, QT-02).
 - [x] Đơn nghỉ phép: quản lý trực tiếp duyệt trước rồi tới Nhân sự, hay cả hai cùng duyệt, hay một trong hai là đủ? → Quản lý trực tiếp trước rồi Nhân sự (đã chốt ở `contexts/hr/` QT-02).
 - [x] Ai được cấp quyền tự duyệt cho nhân viên (bài viết, media, ads)? → Người đang duyệt loại đó (QT-01).
-- [ ] Số liệu cụ thể cần xem về duyệt.
+- [x] Số liệu cụ thể cần xem về duyệt. → Gói 4 số liệu (mục 9).
 - [x] Các loại khác (đề nghị thanh toán, tạm ứng, kết quả công việc, phiếu kho…) ai duyệt? Đã rõ: phiếu xuất kho do trưởng phòng Kho (QT-01); kết quả công việc không cần duyệt (`contexts/tasks/` QT-02); thanh toán, tạm ứng để sau cùng phần kế toán. Phiếu quà tặng, plan marketing: cấp cao hơn người lập duyệt; phiếu quà tặng qua thêm Kế toán (QT-10).
 - [x] QT-10: người lập là trưởng phòng thì "cấp cao hơn" là ai; Kế toán ở bước phiếu quà tặng duyệt hay chỉ ghi nhận. → Plan: CEO; phiếu quà tặng: luồng Kế toán trưởng → CFO → CEO; Kế toán duyệt thật, sai trả về.
