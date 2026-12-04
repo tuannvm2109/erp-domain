@@ -34,7 +34,7 @@ Mỗi khái niệm chỉ có **một** tên trong code. Agent và dev phải dù
 | GMV Max | `gmvMax` | Hình thức quảng cáo của TikTok Shop, gồm cả quảng cáo sản phẩm (product ad) và quảng cáo video (video ad). Shopee không có quảng cáo video | Chưa có | Quảng cáo Shopee | Dữ liệu sàn, Dashboard & báo cáo | Nháp |
 | Người phụ trách shop | `shopOwner` | Nhân viên Vận hành phụ trách brand/shop đó; người xử lý phần lớn cảnh báo | Chưa có | Người phụ trách kênh | Dashboard & báo cáo | Nháp |
 | Trưởng Affiliate | `AffiliateHead` | Người phụ trách kênh Affiliate, thuộc team Booking KOL/KOC; xử lý cảnh báo GMV Affiliate | Chưa có | Trưởng phòng Video, Trưởng phòng Live | Tổ chức, Dashboard & báo cáo | Nháp |
-| Team Booking KOL/KOC | `KolBookingTeam` | Nhóm làm việc với KOL/KOC (người có ảnh hưởng) bán hàng qua Affiliate. Thuộc phòng nào: Chưa có | Chưa có | | Tổ chức | Nháp |
+| Team Booking KOL/KOC | `KolBookingTeam` | Nhóm làm việc với KOL/KOC (người có ảnh hưởng) bán hàng qua Affiliate. Là phòng riêng | Chưa có | | Tổ chức | Nháp |
 | Target tháng | `MonthlyTarget` | Mục tiêu doanh số của tháng, đặt cho cả brand và từng shop, có cả GMV và NMV. Chốt trong cuộc họp rồi Trưởng phòng Vận hành nhập vào hệ thống | Chưa có | Dự báo doanh số tháng | Dashboard & báo cáo | Nháp |
 | Hiểu shop mỗi ngày | `ShopDailyView` | Trang riêng của từng shop: báo cáo hôm qua, dữ liệu hôm nay (nếu đồng bộ thời gian thực), cảnh báo, việc cần làm | Trang shop Anker Shopee | Dashboard chung mọi brand | Dashboard & báo cáo | Nháp |
 | Trần ngân sách | `budgetCap` | Mức chi tối đa trong ngày mà Agent AI quảng cáo không được vượt, do Trưởng phòng Marketing đặt | 10 triệu/ngày (ví dụ) | Ngân sách đã duyệt | Quảng cáo | Nháp |

@@ -3,7 +3,7 @@
 ## Tiến độ
 - Giai đoạn hiện tại: **3. Làm rõ từng tính năng**
 - Tính năng đang làm rõ: đã đi hết 16 vùng (tất cả Nháp). Tiếp: các câu hỏi mở OQ-006 và mục 10 của từng vùng
-- Lần sau bắt đầu từ: OQ-006: team Booking KOL/KOC (có Trưởng Affiliate) nằm trong phòng nào, hay là phòng riêng?
+- Lần sau bắt đầu từ: OQ-006 (phần còn lại): Trưởng Affiliate có phải là trưởng phòng Booking KOL/KOC không?
 
 Các giai đoạn: 1. Bức tranh tổng thể → 2. Danh sách tính năng → 3. Làm rõ từng tính năng
 
