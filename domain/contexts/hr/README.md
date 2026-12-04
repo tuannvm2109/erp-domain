@@ -1,6 +1,6 @@
 # Nhân sự & đào tạo
 
-> Trạng thái: Nháp (chấm công, đơn từ, bảng công: agent đề xuất, chuyên gia đồng ý 2026-12-04; hồ sơ ứng viên: chờ xác nhận) | Người cung cấp: chuyên gia nghiệp vụ (Dev, người phụ trách triển khai) | Cập nhật: 2026-12-04
+> Trạng thái: Nháp (chấm công, đơn từ, bảng công: agent đề xuất, chuyên gia đồng ý 2026-12-04; hồ sơ ứng viên: chuyên gia đồng ý 2026-12-04; đào tạo: để sau) | Người cung cấp: chuyên gia nghiệp vụ (Dev, người phụ trách triển khai) | Cập nhật: 2026-12-04
 
 ## 1. Mục đích
 Các chức năng cơ bản của phòng Nhân sự (F-18): chấm công, đơn từ, tuyển dụng. Mức ưu tiên: Phải có, nhưng chưa ưu tiên cao; chỉ cần nghiệp vụ cơ bản trước. Ai dùng: tất cả phòng ban.
@@ -79,4 +79,4 @@ Chưa có
 - [x] Giờ làm, đi muộn, chấm công lúc về? → QT-01.
 - [x] Tuyển dụng cần làm gì? → Chỉ lưu hồ sơ ứng viên (QT-03).
 - [ ] Mẫu hồ sơ ứng viên: xác nhận đề xuất ở mục 3.
-- [ ] Đào tạo (khoá học bắt buộc…) có cần không?
+- [x] Đào tạo (khoá học bắt buộc…) có cần không? → Chưa cần, để sau vì tốn thời gian làm (chuyên gia, 2026-12-04).
