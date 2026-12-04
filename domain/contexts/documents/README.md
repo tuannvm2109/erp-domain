@@ -22,11 +22,12 @@ Hiện tại (theo lời chuyên gia):
   | Thông tin | Ý nghĩa | Bắt buộc? | Ví dụ |
   |---|---|---|---|
   | Link | Đường link Google Drive | Có | Chưa có |
-  | Loại | Video, Ảnh sản phẩm, Banner, Bài viết, Livestream | Chưa rõ | Video |
-  | Brand | Brand của ấn phẩm | Chưa rõ | Anker |
-  | Chiến dịch | Chiến dịch dùng ấn phẩm | Chưa rõ | Sale 12.12 |
-  | Ngày làm | | Chưa rõ | 01/12/2026 |
-  | Người làm | | Chưa rõ | Chưa có |
+  | Loại | Video, Ảnh sản phẩm, Banner, Bài viết, Livestream | Có | Video |
+  | Brand | Brand của ấn phẩm | Có | Anker |
+  | Chiến dịch | Chiến dịch dùng ấn phẩm | Không | Sale 12.12 |
+  | Ngày làm | | Không | 01/12/2026 |
+  | Người làm | | Không | Chưa có |
+  | Người thêm (`addedBy`) | Hệ thống tự ghi ai thêm link | Tự động | Chưa có |
 
 - **Ai tạo / ai sửa / ai xem / ai xoá:** team Video, team Thiết kế và các trưởng bộ phận thêm link; mọi người trong công ty xem được. Ai thêm được thì cũng sửa, xoá được (kể cả link do người khác thêm).
 
@@ -37,7 +38,11 @@ Chưa có
 ### QT-01: File gốc để trên Google Drive, hệ thống chỉ lưu link
 - **Thì:** mọi file lưu trữ thô (video, ảnh, ấn phẩm…) để trên Google Drive của công ty. Hệ thống chỉ lưu đường link, sắp theo loại tài liệu.
 - **Ví dụ (giả định):** team Video quay xong video Anker sạc nhanh, để file trên Google Drive, rồi dán link vào hệ thống, chọn loại "Video". Nhân viên Vận hành tìm "Anker" + "Video" là thấy.
-- **Chưa rõ:** thông tin nào bắt buộc khi thêm link.
+- **Bắt buộc khi thêm link:** link, loại, brand. Chiến dịch, ngày làm, người làm không bắt buộc. Hệ thống tự ghi người thêm (agent đề xuất, chuyên gia đồng ý 2026-12-04).
+
+### QT-03: Lưu lại ai sửa, xoá link
+- **Thì:** mỗi lần sửa hoặc xoá link ấn phẩm, hệ thống lưu lại ai làm, làm gì, lúc nào (agent đề xuất, chuyên gia đồng ý 2026-12-04).
+- **Ví dụ (giả định):** trưởng phòng Thiết kế xoá link banner Anker Sale 12.12 do team Video thêm, lúc 10:20 ngày 04/12. Lịch sử ghi "trưởng phòng Thiết kế, xoá link banner Anker Sale 12.12, 04/12 10:20".
 
 ### QT-02: Biểu mẫu làm sau
 - **Thì:** văn bản theo biểu mẫu do nhân viên Vận hành hoặc người phụ trách chiến dịch soạn. Chi tiết từng biểu mẫu điều chỉnh sau. Có thể làm một phần tạo biểu mẫu (người dùng tự tạo mẫu) ở giai đoạn sau.
@@ -65,6 +70,6 @@ Chưa có
 - [x] Ấn phẩm chia theo loại nào, ghi kèm gì? → Video, Ảnh sản phẩm, Banner, Bài viết, Livestream; brand, chiến dịch, ngày làm, người làm.
 - [x] Ai thêm, ai xem? → Team Video, Thiết kế, trưởng bộ phận thêm; cả công ty xem.
 - [x] Ai được sửa, xoá link? → Ai thêm được thì sửa, xoá được.
-- [ ] Thông tin nào bắt buộc khi thêm link?
-- [ ] Sửa/xoá link của người khác: có cần lưu lại ai đã sửa/xoá không?
+- [x] Thông tin nào bắt buộc khi thêm link? → Link, loại, brand (QT-01).
+- [x] Sửa/xoá link của người khác: có cần lưu lại ai đã sửa/xoá không? → Có (QT-03).
 - [ ] Danh sách biểu mẫu cần có (làm sau).
