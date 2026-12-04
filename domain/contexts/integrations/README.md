@@ -27,6 +27,11 @@ Chưa có.
 - **Thì:** trước mắt hệ thống chỉ gửi những file thật sự quan trọng lên DingTalk, mỗi tháng một lần, không cần gửi liên tục ngay khi có (chuyên gia, 2026-12-04). File quan trọng gồm 3 loại: báo cáo doanh số tháng đã chốt, file đối soát ads, invoice Facebook. Khi báo cáo tháng được chốt, hệ thống tự gửi cả 3 lên DingTalk; gửi lỗi thì báo người phụ trách triển khai (agent đề xuất, chuyên gia đồng ý 2026-12-04).
 - **Ví dụ (giả định):** ngày 03/12 báo cáo doanh số tháng 11 được chốt; hệ thống tự gửi lên DingTalk: báo cáo doanh số tháng 11, file đối soát ads tháng 11, invoice Facebook tháng 11. Trong tháng 11 không gửi gì. Nếu lần gửi ngày 03/12 lỗi, người phụ trách triển khai nhận báo.
 
+### QT-03: Lấy tồn kho và phiếu nhập/xuất từ phần mềm Seven Seas
+- **Khi:** hệ thống kết nối với phần mềm kho của Seven Seas (`SevenSeas`).
+- **Thì:** lấy về cả hai: số hàng còn trong kho, và phiếu nhập kho, phiếu xuất kho (chuyên gia, 2026-12-04). Không nhập lại bằng tay (xem vùng `warehouse` QT-01). Lấy bao lâu một lần: Chưa có.
+- **Ví dụ (giả định):** ngày 04/12 Seven Seas có phiếu nhập 500 sản phẩm brand Anker; hệ thống lấy về phiếu nhập đó, và số tồn Anker trên hệ thống tăng theo đúng số Seven Seas báo (1.200 lên 1.700).
+
 ## 6. Vai trò và quyền
 Chưa có.
 
@@ -37,11 +42,12 @@ Gửi file lên DingTalk lỗi: báo người phụ trách triển khai (QT-02).
 | Vùng khác | Liên quan thế nào | Ví dụ |
 |---|---|---|
 | Báo cáo (`reporting`) | Báo cáo gửi lên DingTalk để lưu | Báo cáo tháng gửi công ty mẹ |
+| Kho (`warehouse`) | Tồn kho, phiếu nhập/xuất lấy từ Seven Seas | Brand Anker còn 1.200 sản phẩm |
 | Dữ liệu sàn (`marketplace-data`) | File báo cáo từ sàn đang lưu trên DingTalk | File Excel Shopee |
 
 ## 9. Số liệu và báo cáo
 Chưa có.
 
 ## 10. Câu hỏi chưa trả lời
-- [ ] Kết nối phần mềm kho Seven Seas để làm gì (lấy tồn kho, đơn xuất nhập…)?
+- [ ] Lấy số liệu từ Seven Seas bao lâu một lần (mỗi giờ, mỗi ngày…)?
 - [ ] Lark dùng vào việc gì, kết nối để làm gì?
