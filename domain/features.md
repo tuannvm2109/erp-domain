@@ -3,7 +3,7 @@
 ## Tiến độ
 - Giai đoạn hiện tại: **3. Làm rõ từng tính năng**
 - Tính năng đang làm rõ: đã đi hết 16 vùng (tất cả Nháp). Câu hỏi mở OQ-001 đến OQ-006 đã trả lời; OQ-007 (máy chủ) chờ dev đề xuất. Tiếp: mục 10 của từng vùng
-- Lần sau bắt đầu từ: mục 10 vùng Tổ chức (vùng Nền tảng xong, chỉ còn OQ-007 chờ dev): QT-03 chuyển phòng: 30 ngày giữ quyền cũ tính từ ngày nào, mỗi lần gia hạn thêm bao lâu?
+- Lần sau bắt đầu từ: mục 10 vùng Tổ chức (vùng Nền tảng xong, chỉ còn OQ-007 chờ dev): QT-06 thu chi, tạm ứng: "người liên quan" và "quản lý" gồm ai (đề xuất: người tạo, người nhận tiền; quản lý trực tiếp của người tạo)?
 
 Các giai đoạn: 1. Bức tranh tổng thể → 2. Danh sách tính năng → 3. Làm rõ từng tính năng
 

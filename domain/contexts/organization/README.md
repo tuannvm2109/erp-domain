@@ -78,9 +78,10 @@ Khi có hệ thống mới, ai làm gì với người mới (chuyên gia xác n
 - **Khi:** nhân viên chuyển sang phòng khác.
 - **Thì:** phòng Nhân sự và quản lý trực tiếp mới cấp quyền mới. Quyền ở phòng cũ được giữ 30 ngày để bàn giao dần. Quản lý cũ hoặc phòng Nhân sự có thể tắt quyền cũ sớm hoặc mở lại.
 - **Hết hạn:** hết 30 ngày thì hệ thống tự tắt quyền cũ.
-- **Gia hạn:** phòng Nhân sự hoặc quản lý được gia hạn.
-- **Ví dụ:** một nhân viên chuyển từ Vận hành sang Marketing ngày 01/12. Họ vẫn dùng quyền Vận hành tới khoảng 31/12, rồi hệ thống tự tắt. Nếu bàn giao xong sớm, Quản lý nhóm cũ tắt quyền luôn. Nếu chưa xong, Nhân sự gia hạn thêm.
-- **Ngoại lệ:** Chưa có. Chưa rõ: tính 30 ngày từ ngày nào; mỗi lần gia hạn thêm bao lâu; "quản lý" được gia hạn là quản lý cũ hay mới.
+- **Tính từ:** ngày chuyển phòng có hiệu lực, tức ngày phòng Nhân sự đổi phòng cho người đó trên hệ thống (agent đề xuất, chuyên gia đồng ý 2026-12-04).
+- **Gia hạn:** phòng Nhân sự hoặc quản lý cũ được gia hạn, mỗi lần thêm 15 ngày (agent đề xuất, chuyên gia đồng ý 2026-12-04).
+- **Ví dụ:** một nhân viên chuyển từ Vận hành sang Marketing ngày 01/12. Họ vẫn dùng quyền Vận hành tới khoảng 31/12, rồi hệ thống tự tắt. Nếu bàn giao xong sớm, Quản lý nhóm cũ tắt quyền luôn. Nếu chưa xong, Nhân sự gia hạn thêm 15 ngày, tới khoảng 15/01.
+- **Ngoại lệ:** Chưa có.
 
 ### QT-04: Ai cũng xem được báo cáo bán hàng của mọi brand
 - **Khi:** một nhân viên mở báo cáo bán hàng.
@@ -161,7 +162,7 @@ Chỉ quản lý trở lên và phòng Nhân sự được xem:
 
 ## 10. Câu hỏi chưa trả lời
 - [x] Video team thuộc phòng nào? → Phòng riêng, có trưởng phòng Video riêng (OQ-005, 2026-12-04)
-- [ ] QT-03: tính 30 ngày từ ngày nào; mỗi lần gia hạn bao lâu.
+- [x] QT-03: tính 30 ngày từ ngày nào; mỗi lần gia hạn bao lâu. → Từ ngày Nhân sự đổi phòng trên hệ thống; mỗi lần gia hạn 15 ngày, do Nhân sự hoặc quản lý cũ.
 - [ ] QT-06: "người liên quan" và "quản lý" gồm ai.
 - [ ] QT-07: "dữ liệu đồng bộ quan trọng" gồm những gì.
 - [x] Ai sửa thông tin nhân viên? → Chỉ phòng Nhân sự (mục 3).
