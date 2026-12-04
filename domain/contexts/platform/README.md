@@ -10,7 +10,7 @@ Giữ hệ thống chạy ổn, an toàn và không tốn chi phí ngoài kiểm
 |---|---|---|---|---|
 | Bản sao lưu | `Backup` | Bản chép toàn bộ dữ liệu hệ thống, tự tạo mỗi đêm, giữ 30 ngày gần nhất | Bản sao lưu đêm 03/12 | Chưa có |
 | Kho mật khẩu | `PasswordVault` | Nơi cất tài khoản và mật khẩu shop trên các sàn, thay cho Google Sheet; xem theo phân quyền, có ghi lại ai xem | Mật khẩu shop Shopee của một brand | Chưa có |
-| Ngân sách AI | `AiBudget` | Mức chi tối đa cho AI trong một tháng, có báo ngưỡng; Ban giám đốc có thể duyệt mở thêm | Chưa có số thật | Ngân sách phòng ban (`DepartmentBudget`) |
+| Ngân sách AI | `AiBudget` | Mức chi tối đa cho AI trong một tháng, có báo ngưỡng; Ban giám đốc có thể duyệt mở thêm. Trần hiện tại: 10.000.000đ/tháng | Trần 10.000.000đ/tháng | Ngân sách phòng ban (`DepartmentBudget`) |
 
 ## 3. Đối tượng
 - Mục mật khẩu (`ShopCredential`): shop (`shop`), tên đăng nhập (`username`), mật khẩu (`password`). Các thông tin khác: Chưa có.
@@ -27,6 +27,10 @@ Chưa có.
 - **Từ 90%:** hạn chế AI chuyên nghiệp: chỉ Ban giám đốc còn dùng; người khác tạm chỉ dùng mức Đơn giản (agent đề xuất, chuyên gia đồng ý 2026-12-04).
 - **Chạm 100%:** tắt AI chuyên nghiệp; mức Đơn giản vẫn dùng. Ban giám đốc duyệt mở thêm ngân sách (QT-02) thì AI chuyên nghiệp chạy lại.
 - **Ví dụ (giả định):** ngân sách AI tháng 12 là 5.000.000đ. Dùng 4.000.000đ (80%): báo lần 1. 4.500.000đ (90%): báo lần 2; trưởng phòng Marketing không còn dùng được AI chuyên nghiệp, CEO vẫn dùng được. 4.750.000đ (95%): báo lần 3. 5.000.000đ (100%): báo lần 4, tắt AI chuyên nghiệp.
+
+### QT-07: Mức trần ngân sách AI
+- **Thì:** ngân sách AI tối đa **10.000.000đ/tháng** cho cả công ty (chuyên gia chốt 2026-12-04). Chuyên gia thấy 5–10 triệu là hợp lý; lấy 10 triệu làm trần. Hiệu quả AI mang lại chưa đo được; dev có thể ước tính chi phí thực tế để điều chỉnh sau.
+- **Ví dụ:** trần 10.000.000đ: chạm 8.000.000đ (80%) báo lần 1; 9.000.000đ (90%) hạn chế AI chuyên nghiệp; 10.000.000đ (100%) tắt AI chuyên nghiệp (theo QT-01).
 
 ### QT-02: Ban giám đốc duyệt mở thêm ngân sách AI
 - **Khi:** tháng đó nhiều chiến dịch, làm việc nhiều hơn, cần dùng AI nhiều hơn.
@@ -76,7 +80,7 @@ Sao lưu lỗi: báo người phụ trách triển khai (QT-04).
 Chưa có.
 
 ## 10. Câu hỏi chưa trả lời
-- [ ] Ngân sách AI mỗi tháng bao nhiêu tiền?
+- [x] Ngân sách AI mỗi tháng bao nhiêu tiền? → Trần 10.000.000đ/tháng (QT-07); dev có thể ước tính chi phí để điều chỉnh.
 - [ ] Mặc định ai có quyền AI chuyên nghiệp?
 - [ ] Server riêng: thuê hay tự đặt tại công ty? → Chuyên gia chưa quyết, chuyển dev đề xuất (OQ-007).
 - [x] Ai được thêm/sửa mật khẩu shop trong kho? → Nhân viên Vận hành phụ trách shop và trưởng phòng (QT-06).

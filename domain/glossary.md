@@ -54,7 +54,7 @@ Mỗi khái niệm chỉ có **một** tên trong code. Agent và dev phải dù
 | Mức bảo mật | `ConfidentialityLevel` | Mức gắn cho tài liệu/số liệu: Chung, Phòng ban, Mật | Lợi nhuận là Mật | Chưa có | ai-assistant | Nháp |
 | Nhật ký câu hỏi | `AiQueryLog` | Ghi ai hỏi trợ lý câu gì, lúc nào; chỉ Ban giám đốc xem | Nhân viên A hỏi 5 câu ngày 04/12 | Chưa có | ai-assistant | Nháp |
 | AI chuyên nghiệp | `AiMode.professional` | Mức AI người dùng tự chọn cho câu hỏi/yêu cầu khó, trả lời kỹ hơn, tốn chi phí hơn; mặc định là mức Đơn giản (`AiMode.simple`) | Phân tích vì sao doanh số giảm 3 tháng liền | Chế độ Tư vấn (gợi ý hành động, không phải mức AI) | ai-assistant | Nháp |
-| Ngân sách AI | `AiBudget` | Mức chi tối đa cho AI mỗi tháng, có báo ngưỡng; BGĐ có thể duyệt mở thêm | Tháng 11.11 mở thêm 2.000.000đ (giả định) | Ngân sách phòng ban | platform | Nháp |
+| Ngân sách AI | `AiBudget` | Mức chi tối đa cho AI mỗi tháng, có báo ngưỡng; BGĐ có thể duyệt mở thêm. Trần hiện tại 10.000.000đ/tháng | Tháng 11.11 mở thêm 2.000.000đ (giả định) | Ngân sách phòng ban | platform | Nháp |
 | Bản sao lưu | `Backup` | Bản chép toàn bộ dữ liệu hệ thống, tự tạo mỗi đêm, giữ 30 ngày | Bản sao lưu đêm 03/12 | Chưa có | platform | Nháp |
 | Kho mật khẩu | `PasswordVault` | Nơi cất tài khoản, mật khẩu shop trên các sàn thay Google Sheet; xem theo phân quyền, ghi lại ai xem | Mật khẩu shop Shopee brand X | Chưa có | platform | Nháp |
 | Việc đang chờ bạn | `PendingItems` | Danh sách trên màn hình tổng quan gom những thứ đang chờ một người xử lý: việc, bài viết, order, văn bản. Bốn loại vẫn khác nhau hoàn toàn, mỗi loại theo cách xử lý riêng; chỉ hiện chung cho tiện nhìn | Chị A thấy 2 việc, 1 bài viết chờ duyệt, 1 order (giả định) | Việc (`Task`) | Dashboard & báo cáo | Nháp |
