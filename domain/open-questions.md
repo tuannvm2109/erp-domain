@@ -16,6 +16,13 @@ Sau khi trả lời: cập nhật tài liệu vùng liên quan, rồi chuyển c
 
 ## Đang mở
 
+### OQ-007: Máy chủ thuê ngoài hay đặt tại công ty?
+- Vùng: Nền tảng
+- Người hỏi: agent (phỏng vấn) — 2026-12-04
+- Ngữ cảnh: mục 10 vùng Nền tảng. Chuyên gia chưa quyết, nhờ dev đề xuất.
+- Câu hỏi: Hệ thống chạy trên máy chủ thuê theo tháng (đám mây) hay máy đặt tại công ty? Dev đề xuất kèm chi phí, ưu nhược điểm để chuyên gia chọn.
+- Trả lời:
+
 ## Đã trả lời
 
 ### OQ-006: Team Booking KOL/KOC và Trưởng Affiliate thuộc phòng nào?

@@ -72,5 +72,5 @@ Chưa có.
 ## 10. Câu hỏi chưa trả lời
 - [ ] Ngân sách AI mỗi tháng bao nhiêu tiền?
 - [ ] Mặc định ai có quyền AI chuyên nghiệp?
-- [ ] Server riêng: thuê hay tự đặt tại công ty?
+- [ ] Server riêng: thuê hay tự đặt tại công ty? → Chuyên gia chưa quyết, chuyển dev đề xuất (OQ-007).
 - [ ] Ai được thêm/sửa mật khẩu shop trong kho? Đổi mật khẩu thì có cần báo ai không?

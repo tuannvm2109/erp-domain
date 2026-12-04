@@ -2,8 +2,8 @@
 
 ## Tiến độ
 - Giai đoạn hiện tại: **3. Làm rõ từng tính năng**
-- Tính năng đang làm rõ: đã đi hết 16 vùng (tất cả Nháp). Câu hỏi mở đã trả lời hết. Tiếp: mục 10 của từng vùng
-- Lần sau bắt đầu từ: mục 10 vùng Nền tảng: máy chủ chạy hệ thống thuê ngoài hay đặt tại công ty?
+- Tính năng đang làm rõ: đã đi hết 16 vùng (tất cả Nháp). Câu hỏi mở OQ-001 đến OQ-006 đã trả lời; OQ-007 (máy chủ) chờ dev đề xuất. Tiếp: mục 10 của từng vùng
+- Lần sau bắt đầu từ: mục 10 vùng Nền tảng: ai được thêm/sửa mật khẩu shop trong kho mật khẩu; đổi mật khẩu thì có cần báo ai không?
 
 Các giai đoạn: 1. Bức tranh tổng thể → 2. Danh sách tính năng → 3. Làm rõ từng tính năng
 
