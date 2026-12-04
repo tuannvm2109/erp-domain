@@ -223,8 +223,14 @@ Chuyển mức: Vàng lặp 2 ngày liền thì lên Đỏ (QT-07). Trạng thá
 - **Ví dụ:** 14:00 ngày 02/12, nhân viên Vận hành mở trang shop Anker Shopee: thấy báo cáo trọn ngày 01/12 (cảnh báo Vàng R3), và số đơn, doanh số từ 00:00 tới gần 14:00 ngày 02/12 nếu công cụ đồng bộ thời gian thực đã chạy.
 - **Chưa rõ:** số liệu hôm nay (chưa trọn ngày) có chạy cảnh báo không.
 
+### QT-21: Báo cáo tồn kho và báo cáo B2B (F-34)
+- **Ai xem báo cáo tồn kho:** các trưởng phòng, Ban Giám đốc trở lên, và nhân viên Kho.
+- **Báo cáo B2B:** giống các báo cáo cơ bản của bán lẻ (B2C): doanh số, tồn kho…
+- **Ví dụ (giả định):** nhân viên Kho, Trưởng phòng Vận hành và CEO xem được tồn kho của Anker; nhân viên Vận hành (không phải trưởng phòng) không xem được. Báo cáo B2B tháng 12 hiện doanh số bán sỉ Anker và tồn kho dành cho B2B.
+- **Chưa rõ:** số liệu tồn kho lấy từ đâu (phần mềm kho Seven Seas?); ai xem báo cáo B2B; danh sách số liệu cụ thể của báo cáo B2B.
+
 ## 6. Vai trò và quyền
-Ai cũng xem được báo cáo bán hàng của mọi brand (vùng Tổ chức, QT-04). Người xử lý cảnh báo: xem QT-05, QT-15. Sửa ngưỡng cảnh báo: Dev và Trưởng phòng Vận hành (QT-16). Nhập target tháng: Trưởng phòng Vận hành (QT-19). Còn lại: Chưa có.
+Ai cũng xem được báo cáo bán hàng của mọi brand (vùng Tổ chức, QT-04). Người xử lý cảnh báo: xem QT-05, QT-15. Sửa ngưỡng cảnh báo: Dev và Trưởng phòng Vận hành (QT-16). Nhập target tháng: Trưởng phòng Vận hành (QT-19). Xem báo cáo tồn kho: trưởng phòng, Ban Giám đốc, nhân viên Kho (QT-21). Còn lại: Chưa có.
 
 ## 7. Thông báo
 - Lỗi đồng bộ hiện trên dashboard hằng ngày (vùng Dữ liệu sàn, mục 7).
