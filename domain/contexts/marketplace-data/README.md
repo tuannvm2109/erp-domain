@@ -42,7 +42,7 @@ Tên chính xác của các trạng thái: Chưa có.
 - **Ví dụ:** 07:30 sáng 03/12 hệ thống lấy dữ liệu về; đầu giờ làm mọi người xem được kết quả trọn ngày 02/12. 14:00 cùng ngày, Quản lý nhóm Vận hành bấm cập nhật để xem đơn hàng sáng nay của shop Anker trên Shopee.
 - **Ghi chú:** nút cập nhật cần lấy dữ liệu qua kết nối chính thức của sàn (API). Cách hiện tại (tự đăng nhập từng shop) chỉ lấy mỗi ngày một lần.
 - **Ai được bấm cập nhật:** chỉ cấp quản lý (Quản lý nhóm, trưởng bộ phận) và Ban Giám đốc. Nhân viên thường không bấm được.
-- **Chưa rõ:** có giới hạn số lần bấm không.
+- **Giới hạn:** tối đa 1 lần mỗi 5 phút (agent đề xuất, chuyên gia đồng ý 2026-12-04).
 
 ### QT-02: Đồng bộ lỗi thì thử lại, quá số lần thì báo lỗi để xử lý tay
 - **Khi:** lần đồng bộ 07:30 bị lỗi (ví dụ shop bị đăng xuất, sàn bị lỗi).
@@ -56,7 +56,7 @@ Tên chính xác của các trạng thái: Chưa có.
 - **Ghi chú:** đây là ngoại lệ của vùng Tổ chức QT-07 (dữ liệu đồng bộ chỉ Dev và CEO sửa): quản lý được nhập file từ sàn khi đồng bộ lỗi.
 - **Số nhập tay:** có ghi chú "nhập tay". Sau đó Dev hoặc trưởng phòng làm bước **thống nhất dữ liệu**: thay số nhập tay trên dashboard bằng số chuẩn.
 - **Ghi chú:** bước thống nhất có thể làm ở một công cụ khác, rồi tích hợp kết quả vào dashboard.
-- **Chưa rõ:** "số chuẩn" lấy từ đâu (lần đồng bộ sau thành công, hay nguồn khác); thống nhất làm khi nào.
+- **Số chuẩn:** lấy theo lần đồng bộ thành công tiếp theo (agent đề xuất, chuyên gia đồng ý 2026-12-04).
 
 ### QT-03: Đang lỗi thì báo cáo ghi rõ chưa cập nhật, dữ liệu để trống
 - **Khi:** một shop đang ở trạng thái Lỗi đồng bộ.
@@ -74,7 +74,7 @@ Dữ liệu đồng bộ chỉ Dev và CEO sửa được (xem `contexts/organiz
 
 Mục đích: người dùng số liệu biết dữ liệu nào đang lỗi để tự loại ra. Ví dụ: có 5 brand, 4 brand bình thường, 1 brand lỗi → người xem chỉ cần bỏ số của brand lỗi ra, số của 4 brand kia vẫn dùng được.
 
-Chưa rõ: ngoài dashboard có cần báo riêng cho Dev/quản lý (tin nhắn, thông báo) không.
+Chỉ hiện trên dashboard, không báo riêng (agent đề xuất, chuyên gia đồng ý 2026-12-04).
 
 ## 8. Liên quan tới vùng khác
 | Vùng | Dùng dữ liệu sàn để làm gì |

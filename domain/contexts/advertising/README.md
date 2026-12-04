@@ -29,20 +29,20 @@ Chưa có
 ### QT-01: Chi phí quảng cáo mọi nền tảng lấy tự động bằng công cụ riêng
 - **Thì:** chi phí và chỉ số quảng cáo của Shopee, TikTok, Google, Facebook đều lấy tự động qua kết nối chính thức (API). Trước mắt, chuyên gia (Dev) làm một công cụ riêng chuyên kết nối API, lấy dữ liệu rồi đẩy vào kho dữ liệu của ERP. ERP không nhất thiết tự chứa tính năng lấy dữ liệu; ERP chỉ đọc (giống vùng Dữ liệu sàn).
 - **Ví dụ (giả định):** sáng thứ Hai, thay vì nhân viên mất 2–3 tiếng tải file Facebook, Google rồi điền Google Sheets, công cụ đã tự đưa chi phí Facebook tuần trước của Anker (ví dụ 15 triệu) vào kho dữ liệu; dashboard hiện ngay.
-- **Chưa rõ:** lấy mỗi ngày một lần hay theo giờ (F-13 cần theo giờ); khi lỗi thì xử lý như vùng Dữ liệu sàn (QT-02, QT-03) không.
+- **Tần suất:** lấy theo giờ; khi lỗi xử lý như vùng Dữ liệu sàn (QT-02, QT-03) (agent đề xuất, chuyên gia đồng ý 2026-12-04).
 
 ### QT-02: Gắn chi phí quảng cáo Facebook vào brand
 - **Thì:** biết một quảng cáo thuộc brand nào bằng một trong hai cách:
   - mỗi brand có fanpage và tài khoản quảng cáo riêng → mọi chi phí của tài khoản đó thuộc brand đó;
   - hoặc theo tên chiến dịch có tên brand.
 - **Ví dụ (giả định):** tài khoản quảng cáo "Anker VN" chi 5 triệu tuần này → tính hết cho Anker. Một tài khoản chung chạy chiến dịch "ANKER_Sale12.12" chi 2 triệu → tính cho Anker.
-- **Chưa rõ:** quy ước đặt tên chiến dịch cụ thể; chiến dịch không có tên brand thì tính cho ai.
+- **Chưa rõ:** quy ước đặt tên chiến dịch cụ thể; chiến dịch không có tên brand thì vào mục "chưa gán brand", nhân viên Vận hành gán tay (agent đề xuất, chuyên gia đồng ý 2026-12-04).
 
 ### QT-03: Cảnh báo ads theo giờ báo nhân viên phụ trách brand, CC quản lý
 - **Khi:** theo dõi ads Shopee/TikTok theo giờ (F-13), một chỉ số vượt ngưỡng.
 - **Thì:** báo cùng lúc cho cả nhân viên Vận hành của brand và người chạy ads bên Performance Marketing của brand đó; CC cấp quản lý. Ngưỡng cảnh báo tuỳ chỉnh được, không đặt mặc định cố định; chi tiết làm sau.
 - **Ví dụ (giả định):** 15:00, chi phí ads Anker Shopee trong ngày vượt ngưỡng đã cài → cùng lúc báo nhân viên Vận hành phụ trách Anker và người chạy ads Anker bên Performance Marketing, CC Quản lý nhóm.
-- **Chưa rõ:** ai được cài ngưỡng ads (vùng báo cáo QT-16: Dev và Trưởng phòng Vận hành); "cấp quản lý" là Quản lý nhóm hay cả Trưởng phòng Marketing; báo qua đâu.
+- **Ngưỡng và người nhận:** Dev và Trưởng phòng Vận hành sửa ngưỡng ads; "cấp quản lý" là Trưởng phòng Marketing; cảnh báo hiện trong hệ thống (agent đề xuất, chuyên gia đồng ý 2026-12-04).
 
 ### QT-04: Vượt ngân sách đã duyệt thì phải báo cáo và xin duyệt
 - **Khi:** chi phí/ngân sách quảng cáo muốn vượt mốc ngân sách đã duyệt (F-14).
@@ -54,7 +54,7 @@ Chưa có
 - **Thì:** Agent AI Facebook Ads (mua của bên thứ ba, F-11) được tự tắt quảng cáo kém và tự dồn tiền sang quảng cáo tốt, theo quy tắc cài sẵn. Tổng chi trong ngày không vượt trần ngân sách do Trưởng phòng Marketing đặt.
 - **Ví dụ (chuyên gia xác nhận):** Agent tự tắt quảng cáo có ROAS dưới 5x, dồn tiền sang quảng cáo tốt; tổng chi trong ngày không vượt trần 10 triệu do Trưởng phòng Marketing đặt.
 - **Trần nằm trong ngân sách đã duyệt:** tổng chi của Agent không được vượt ngân sách đã duyệt; muốn chi thêm phải xin duyệt theo QT-04.
-- **Chưa rõ:** Agent có được tự bật lại quảng cáo đã tắt không.
+- **Bật lại:** Agent không được tự bật lại quảng cáo đã tắt (agent đề xuất, chuyên gia đồng ý 2026-12-04).
 
 ### QT-06: Gợi ý loại/giữ video GMV Max: tự động hoặc duyệt tay
 - **Thì:** gợi ý loại hoặc giữ video trong chiến dịch GMV Max của TikTok (F-03) có hai chế độ:
@@ -62,7 +62,7 @@ Chưa có
   - **Duyệt tay:** người chạy ads của brand xác nhận thì mới áp dụng.
 - **Ví dụ (giả định):** hệ thống gợi ý "loại video A của Anker vì 3 ngày không ra đơn". Chế độ Tự động: video A bị loại ngay. Chế độ Duyệt tay: người chạy ads TikTok của Anker bấm đồng ý thì video A mới bị loại.
 - **Ai bật/tắt chế độ Tự động:** nhân viên chạy ads của brand, vì GMV Max thuộc quyền của người đó.
-- **Chưa rõ:** chế độ đặt theo brand hay theo chiến dịch.
+- **Đặt theo:** brand (agent đề xuất, chuyên gia đồng ý 2026-12-04).
 
 ## 6. Vai trò và quyền
 | Vai trò | Được làm gì | Không được làm gì |

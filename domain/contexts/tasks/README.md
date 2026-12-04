@@ -20,13 +20,13 @@ Hiện tại (theo lời chuyên gia): giao việc giữa các phòng chủ yế
 
   | Thông tin | Ý nghĩa | Bắt buộc? | Ví dụ |
   |---|---|---|---|
-  | Tên việc | | Chưa rõ | Làm banner Anker Sale 12.12 |
-  | Người giao | | Chưa rõ | Nhân viên Vận hành phụ trách Anker |
-  | Người nhận | | Chưa rõ | Nhân viên Thiết kế |
-  | Hạn chót | | Chưa rõ | 08/12/2026 |
-  | Brand | | Chưa rõ | Anker |
-  | File đính kèm | | Chưa rõ | Link Google Drive |
-  | Mức ưu tiên | | Chưa rõ | Cao |
+  | Tên việc | | Có | Làm banner Anker Sale 12.12 |
+  | Người giao | | Tự động (người tạo) | Nhân viên Vận hành phụ trách Anker |
+  | Người nhận | | Có | Nhân viên Thiết kế |
+  | Hạn chót | | Có | 08/12/2026 |
+  | Brand | | Không | Anker |
+  | File đính kèm | | Không | Link Google Drive |
+  | Mức ưu tiên | | Không | Cao |
 
 - **Ai tạo:** người nhận việc tự tạo (khi được giao bằng miệng), hoặc cấp trên tạo.
 - **Ai xem:** theo QT-04. **Ai sửa / ai xoá:** Chưa có.
@@ -50,13 +50,13 @@ Trạng thái: **Cần làm**, **Đang làm**, **Xong**, **Tạm dừng**, **Hu�
 | Cần làm, Đang làm | Đang trễ hạn | Hệ thống tự chuyển | Quá hạn chót mà chưa Xong |
 | Đang trễ hạn | Xong hoặc Huỷ | Cấp trên duyệt đóng hoặc huỷ (QT-03) | |
 
-Chưa rõ: việc đang Tạm dừng mà quá hạn thì có thành Đang trễ hạn không; gia hạn hạn chót được không.
+Việc đang Tạm dừng thì không tính trễ hạn. Người giao được dời hạn chót (agent đề xuất, chuyên gia đồng ý 2026-12-04). Ví dụ (giả định): việc hạn 08/12 bị Tạm dừng từ 06/12 tới 10/12: không thành Đang trễ hạn; người giao dời hạn sang 12/12.
 
 ## 5. Quy tắc nghiệp vụ
 ### QT-01: Người nhận hoặc cấp trên tạo việc
 - **Thì:** việc giao bằng miệng thì người nhận tự tạo việc trên hệ thống; cấp trên cũng có thể tự tạo việc rồi giao.
 - **Ví dụ (giả định):** sáng 02/12 Trưởng phòng Vận hành dặn miệng nhân viên Thiết kế làm banner Anker Sale 12.12, hạn 08/12. Nhân viên Thiết kế tự tạo việc, ghi người giao là Trưởng phòng Vận hành. Hoặc Trưởng phòng Vận hành tự tạo việc và giao cho nhân viên Thiết kế.
-- **Chưa rõ:** nhân viên có được tạo việc giao cho người phòng khác không; người giao có được báo khi người nhận tự tạo việc không.
+- **Giao chéo phòng:** nhân viên được giao việc cho người phòng khác (agent đề xuất, chuyên gia đồng ý 2026-12-04). Chưa rõ: người giao có được báo khi người nhận tự tạo việc không.
 
 ### QT-02: Làm xong không cần duyệt kết quả
 - **Thì:** việc làm xong thì đóng, không cần người giao duyệt kết quả.
@@ -69,7 +69,7 @@ Chưa rõ: việc đang Tạm dừng mà quá hạn thì có thành Đang trễ 
 - **Ví dụ (giả định):** việc làm banner Anker hạn 08/12; hết ngày 08/12 chưa Xong → 09/12 hệ thống chuyển "Đang trễ hạn". Trưởng phòng Thiết kế xem lại: banner đã gửi qua Zalo nên duyệt đóng; hoặc Sale đã qua nên huỷ.
 - **Ghi chú:** chuyên gia muốn có các tính năng tuỳ chỉnh cho việc.
 - **Thông báo:** báo người giao và cấp trên của người nhận (mục 7).
-- **Chưa rõ:** "cấp trên" được duyệt đóng/huỷ là cấp trên của người nhận hay người giao.
+- **"Cấp trên":** là cấp trên của người giao (agent đề xuất, chuyên gia đồng ý 2026-12-04).
 
 ### QT-04: Xem việc theo phòng ban và theo brand
 - **Thì:** mỗi người xem được:
@@ -78,7 +78,7 @@ Chưa rõ: việc đang Tạm dừng mà quá hạn thì có thành Đang trễ 
 - **Ví dụ (giả định):** nhân viên Vận hành phụ trách Anker xem được mọi việc của phòng Vận hành, và việc của Marketing gắn brand Anker (ví dụ "set quảng cáo Anker Sale 12.12"). Không xem được việc Marketing gắn brand Sharp.
 - **Ban Giám đốc:** xem được hết việc của mọi phòng.
 - **Trưởng phòng:** chỉ xem việc trong phòng mình (cộng việc theo brand như trên, nếu có phụ trách brand).
-- **Chưa rõ:** việc không gắn brand thì người phòng khác có xem được không.
+- **Việc không gắn brand:** chỉ người trong phòng và người liên quan (người giao, người nhận) xem được (agent đề xuất, chuyên gia đồng ý 2026-12-04).
 
 ## 6. Vai trò và quyền
 | Vai trò | Được làm gì | Không được làm gì |

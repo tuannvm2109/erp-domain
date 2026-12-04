@@ -64,34 +64,34 @@ Chuyên gia yêu cầu làm quy trình duyệt cơ bản trước, chưa cần t
 - **Khi:** giấy tờ bị trả về một cấp, và cấp đó quyết định không triển khai nữa.
 - **Thì:** cấp đó từ chối hẳn (nếu là người duyệt) hoặc rút đơn (nếu là người gửi). Giấy tờ kết thúc, không đi tiếp.
 - **Ví dụ:** đề nghị thanh toán 500.000đ bị CFO trả về Kế toán trưởng. Kế toán trưởng thấy không cần chi nữa nên từ chối hẳn. Hoặc: Kế toán trưởng trả về nhân viên Marketing đã gửi, nhân viên thấy không cần thuê studio nữa nên rút đơn.
-- **Chưa rõ:** người gửi có được rút đơn khi đơn đang chờ duyệt (chưa bị trả về) không.
+- **Rút đơn:** người gửi được rút đơn khi đơn đang chờ duyệt (agent đề xuất, chuyên gia đồng ý 2026-12-04).
 
 ### QT-05: Người duyệt có thể uỷ quyền
 - **Thì:** có tình trạng uỷ quyền: người duyệt vắng mặt có thể uỷ quyền cho người khác duyệt thay. Chỉ được uỷ quyền lên cấp cao hơn mình.
 - **Không áp dụng:** việc liên quan tới tiền (QT-02) không được uỷ quyền, phải đi đúng luồng Kế toán trưởng → CFO → CEO.
 - **Ví dụ:** trưởng phòng Marketing đi công tác, uỷ quyền cho CEO duyệt bài viết thay. Trưởng phòng Marketing không được uỷ quyền cho một nhân viên Marketing. CFO đi công tác 5 ngày thì không uỷ quyền phần duyệt tiền cho Kế toán trưởng được; đề nghị thanh toán phải chờ CFO.
-- **Chưa rõ:** "cấp cao hơn" là quản lý trực tiếp của người uỷ quyền hay bất kỳ ai cấp cao hơn; uỷ quyền theo khoảng ngày hay từng việc.
+- **Cách uỷ quyền:** theo khoảng ngày; uỷ cho người do mình chọn trong phòng hoặc cấp trên của mình (agent đề xuất, chuyên gia đồng ý 2026-12-04). Ví dụ (giả định): trưởng phòng Kho nghỉ 10/12–12/12, uỷ quyền cho phó phòng Kho trong 3 ngày đó.
 
 ### QT-06: Nhắc người duyệt, hạn mặc định 15 ngày
 - **Thì:** có nút "nhắc" để người gửi nhắc người duyệt. Thời hạn duyệt mặc định là 15 ngày, tính cho cả quá trình (từ lúc gửi tới khi người duyệt cuối cùng duyệt xong). Quá hạn mà chưa duyệt xong thì đơn tự huỷ.
 - **Ví dụ:** nhân viên gửi đề nghị thanh toán ngày 01/12. Kế toán trưởng duyệt ngày 05/12, CFO để lâu chưa duyệt; nhân viên bấm nhắc CFO. Tới khoảng 16/12 mà CEO vẫn chưa duyệt xong thì đơn tự huỷ.
-- **Chưa rõ:** tính 15 ngày chính xác từ lúc nào tới lúc nào (lần gửi đầu hay lần gửi lại sau khi bị trả về); ai được bấm nhắc, có giới hạn số lần không; hạn 15 ngày có sửa được cho từng loại giấy tờ không.
+- **Chi tiết:** 15 ngày tính từ lần gửi gần nhất (gửi lại sau khi bị trả về thì tính lại). Người gửi được bấm nhắc, tối đa 1 lần/ngày. Báo trước 3 ngày khi đơn sắp quá hạn (agent đề xuất, chuyên gia đồng ý 2026-12-04). Chưa rõ: hạn 15 ngày có sửa được cho từng loại giấy tờ không.
 
 ### QT-07: Mỗi lần duyệt có bình luận
 - **Thì:** ở mỗi bước duyệt, người duyệt viết được bình luận. Khi trả về, bình luận nói rõ cần bổ sung gì. Người phụ trách bổ sung xong thì gửi duyệt tiếp.
 - **Ví dụ:** sếp trả về một đề xuất với bình luận "em bổ sung chỉ số ROAS cho anh". Người phụ trách bổ sung ROAS xong rồi gửi duyệt tiếp.
-- **Chưa rõ:** bình luận khi trả về hoặc từ chối có bắt buộc không.
+- **Bắt buộc:** trả về hoặc từ chối phải ghi lý do (agent đề xuất, chuyên gia đồng ý 2026-12-04).
 
 ### QT-08: Chỉ người trong luồng và người được CC xem được giấy tờ
 - **Thì:** một giấy tờ đang duyệt chỉ những người sau xem được: người gửi, những người duyệt trong luồng, và người được CC vào giấy tờ đó.
 - **Ví dụ:** nhân viên Kho gửi phiếu xuất kho, luồng duyệt là trưởng phòng Kho, có CC nhân viên Vận hành phụ trách brand. Ba người này xem được phiếu. Nhân viên Kho khác không xem được.
-- **Chưa rõ:** ai được thêm người CC (chỉ người gửi, hay người duyệt cũng được); người được CC có bình luận được không; Ban Giám đốc có xem được mọi giấy tờ không.
+- **CC:** người gửi và người duyệt đều được thêm người CC; người được CC xem và bình luận được. Ban Giám đốc xem được mọi giấy tờ (agent đề xuất, chuyên gia đồng ý 2026-12-04).
 
 ### QT-09: Người gửi chọn người duyệt cho từng cấp
 - **Thì:** khi tạo giấy tờ cần duyệt, có mục để người gửi chọn người duyệt cho từng cấp (cấp 1, cấp 2…). Nhờ vậy luồng duyệt tuỳ chỉnh được theo từng trường hợp.
 - **Ví dụ:** nhân viên gửi order một media bình thường, chọn cấp 1 là trưởng phòng Video. Với một media quan trọng, nhân viên chọn thêm trưởng phòng Content và CEO cùng duyệt.
 - **Không áp dụng:** việc liên quan tới tiền: không được chọn người duyệt, luôn đi đúng luồng QT-02 (chuyên gia xác nhận).
-- **Chưa rõ:** hệ thống có gợi ý sẵn luồng mặc định (theo QT-01) để người gửi sửa, hay người gửi chọn từ đầu.
+- **Gợi ý:** hệ thống gợi ý sẵn người duyệt theo QT-01, người gửi sửa lại được (agent đề xuất, chuyên gia đồng ý 2026-12-04).
 
 ### QT-10: Plan marketing và phiếu quà tặng do cấp cao hơn người lập duyệt
 - **Khi:** có plan marketing hoặc phiếu quà tặng cần duyệt.
@@ -110,7 +110,7 @@ Chưa có
 | Bị trả về (QT-03) | Cấp nhận lại giấy tờ |
 | Duyệt xong hết, bị từ chối hẳn, bị rút (QT-04), hoặc tự huỷ do quá hạn (QT-06) | Người gửi và những người đã duyệt |
 
-Chưa rõ: tự huỷ do quá hạn có báo giống các trường hợp kết thúc khác không (đang ghi chung, cần xác nhận); có báo trước khi sắp hết hạn không.
+Tự huỷ do quá hạn: báo giống các trường hợp kết thúc khác; báo trước 3 ngày khi sắp hết hạn (agent đề xuất, chuyên gia đồng ý 2026-12-04).
 
 ## 8. Liên quan tới vùng khác
 Chưa có

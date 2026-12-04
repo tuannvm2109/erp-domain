@@ -143,7 +143,7 @@ Khi có hệ thống mới, ai làm gì với người mới (chuyên gia xác n
 | Quyền cũ sắp hết hạn 30 ngày (QT-03) | Phòng Nhân sự và quản lý |
 | Tài khoản bị khoá (QT-02) | Phòng Nhân sự và quản lý |
 
-Chưa rõ: "quản lý" ở đây là quản lý trực tiếp, hay cả quản lý cũ và mới khi chuyển phòng; báo trước khi hết hạn bao nhiêu ngày.
+"Quản lý" ở đây: cả quản lý cũ và quản lý mới khi chuyển phòng; báo trước 3 ngày khi quyền cũ hết hạn (agent đề xuất, chuyên gia đồng ý 2026-12-04).
 
 ## 8. Liên quan tới vùng khác
 | Vùng khác | Liên quan thế nào | Ví dụ |

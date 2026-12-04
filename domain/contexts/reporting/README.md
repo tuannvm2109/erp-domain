@@ -163,7 +163,7 @@ Chuyển mức: Vàng lặp 2 ngày liền thì lên Đỏ (QT-07). Trạng thá
 ### QT-12: Doanh số "vì sao thay đổi"
 - **Thì:** tách chênh lệch giữa mốc và hôm nay thành 3 phần: lượng khách vào (traffic), tỉ lệ chuyển đổi, giá trị đơn. Chỉ ra phần chính.
 - **Ví dụ:** Anker 01/12: mốc 166 triệu; khách vào +34,6 triệu, chuyển đổi +80,9 triệu, giá trị đơn −13,8 triệu → 268 triệu. Phần chính: chuyển đổi.
-- **Chưa rõ:** công thức tách cụ thể.
+- **Công thức tách:** dev đề xuất (chuyên gia, 2026-12-04).
 
 ### QT-13: Hiện dùng GMV, sau chuyển sang NMV
 - **Thì:** hiện các chỉ số doanh số dùng GMV, vì công cụ lấy dữ liệu hiện chỉ lấy được GMV. Sau này, khi lấy qua kết nối chính thức (API), đổi công thức để mọi chỉ số tính theo NMV.
@@ -172,7 +172,9 @@ Chuyển mức: Vàng lặp 2 ngày liền thì lên Đỏ (QT-07). Trạng thá
 - **NMV chính là "tiền về ví".**
 - **Số cuối cùng và số gần đúng:** NMV bị thay đổi khi khách trả hàng/hoàn tiền, nên chỉ có số cuối cùng khi đơn đã hoàn tất, ngừng điều chỉnh. Trong lúc chờ, dùng một cách tính NMV gần đúng để phân tích là được.
 - **Ví dụ (giả định, tiếp):** đơn trên được giao ngày 01/12, NMV gần đúng 820.000đ. Ngày 05/12 khách trả hàng, hoàn tiền → NMV cuối cùng của đơn là 0đ. Báo cáo ngày 02/12 dùng 820.000đ; báo cáo sau ngày 05/12 cập nhật lại.
-- **Chưa rõ:** "mọi chi phí" gồm những khoản nào, có trừ chi phí quảng cáo không; cách tính NMV gần đúng (sẽ do Dev đề xuất); sau bao lâu thì đơn coi là ngừng điều chỉnh.
+- **Bản 1 cho dev (chuyên gia, 2026-12-04):** NMV là một cột tính riêng theo công thức. Công thức cơ bản: NMV = GMV − giá trị đơn hoàn/huỷ (trừ thêm phí sàn, voucher nếu dữ liệu có). Dev làm theo bản 1 trước; công ty chưa đồng ý thì điều chỉnh công thức trong quá trình dùng, nên công thức cần sửa được.
+- **Ví dụ (giả định):** ngày 01/12 Anker GMV 100 triệu, đơn hoàn/huỷ 8 triệu → NMV bản 1 = 92 triệu.
+- **Chưa rõ:** có trừ chi phí quảng cáo không; sau bao lâu thì đơn coi là ngừng điều chỉnh.
 
 ### QT-14: Chỉ số chung cho mọi sàn và chỉ số riêng từng sàn
 - **Thì:** TikTok Shop có chỉ số tương đồng Shopee nên áp dụng chung bộ quy tắc cảnh báo. Nhưng hoạt động quảng cáo hai sàn khác nhau, nên tách:
@@ -180,7 +182,7 @@ Chuyển mức: Vàng lặp 2 ngày liền thì lên Đỏ (QT-07). Trạng thá
   - **Chỉ số chuyên sâu riêng từng sàn:** quảng cáo, affiliate, v.v.
 - **Ví dụ:** Shopee không có quảng cáo video, nên không có chỉ số video ad. TikTok có GMV Max gồm cả quảng cáo sản phẩm và quảng cáo video, nên chỉ số quảng cáo TikTok tách riêng.
 - **Ghi chú:** hiện công cụ chưa lấy dữ liệu TikTok (đã từng lấy). Bộ chỉ số và ngưỡng hiện tại do chuyên gia dùng Claude phân tích dữ liệu để xây.
-- **Chưa rõ:** danh sách đầy đủ chỉ số riêng của mỗi sàn; ngưỡng cảnh báo cho TikTok có giống Shopee không.
+- **Chưa rõ:** danh sách đầy đủ chỉ số riêng của mỗi sàn (dev đề xuất); ngưỡng cảnh báo cho TikTok có giống Shopee không.
 
 ### QT-15: Cảnh báo theo kênh gửi trưởng phòng của kênh, CC nhân viên Vận hành
 - **Khi:** cảnh báo về GMV của kênh Live, Video hoặc Affiliate (ví dụ R8).
@@ -206,7 +208,7 @@ Chuyển mức: Vàng lặp 2 ngày liền thì lên Đỏ (QT-07). Trạng thá
   - trung bình: doanh số trung bình/ngày đã qua nhân số ngày của tháng.
 - **Ví dụ (giả định):** ngày 10/12 shop X có MTD 300 triệu. Theo cách trung bình: 300 / 10 × 31 = 930 triệu cho cả tháng 12.
 - **Sau này:** cắm trợ lý AI vào kho dữ liệu của ERP để phân tích, dự báo nâng cao. Vì vậy cần tính năng cơ bản làm khoa học, dữ liệu gọn gàng trước.
-- **Chưa rõ:** dùng cách nào làm số chính trên dashboard; có hiện cả hai cách không.
+- **Số chính:** cách trung bình (agent đề xuất, chuyên gia đồng ý 2026-12-04).
 
 ### QT-19: Target tháng do Trưởng phòng Vận hành nhập
 - **Thì:** target tháng được chốt trong cuộc họp bên ngoài hệ thống, sau đó Trưởng phòng Vận hành nhập vào hệ thống. Dashboard so doanh số với target (F-05).
@@ -214,21 +216,21 @@ Chuyển mức: Vàng lặp 2 ngày liền thì lên Đỏ (QT-07). Trạng thá
 - **Đặt theo:** cả brand và từng shop; mỗi target có cả GMV và NMV.
 - **Ví dụ (giả định, tiếp):** target tháng 12: Anker 8 tỷ GMV / 6,5 tỷ NMV; shop Anker Shopee 6 tỷ GMV / 4,9 tỷ NMV; shop Anker TikTok 2 tỷ GMV / 1,6 tỷ NMV.
 - **Target brand và target shop:** không bắt buộc target brand bằng tổng target các shop; hệ thống hiện phần chênh lệch để tham khảo (agent đề xuất, chuyên gia đồng ý 2026-12-04). Ví dụ (giả định): Anker 8 tỷ, tổng 2 shop 7,5 tỷ → hiện "chênh 0,5 tỷ".
-- **Chưa rõ:** ai khác được nhập/sửa target.
+- **Nhập/sửa target:** Trưởng phòng Vận hành và Ban Giám đốc (agent đề xuất, chuyên gia đồng ý 2026-12-04).
 
 ### QT-20: "Hiểu shop mỗi ngày" là trang riêng từng shop
 - **Thì:** màn hình "Hiểu shop mỗi ngày" (F-04) là trang riêng của từng shop, như trang shop trong báo cáo mẫu (cảnh báo, bảng chỉ số, vì sao doanh số thay đổi, việc cần làm). Trang xem được:
   - báo cáo hôm qua (từ lần đồng bộ 07:30);
   - dữ liệu cả hôm nay, nếu có đồng bộ thời gian thực từ công cụ khác.
 - **Ví dụ:** 14:00 ngày 02/12, nhân viên Vận hành mở trang shop Anker Shopee: thấy báo cáo trọn ngày 01/12 (cảnh báo Vàng R3), và số đơn, doanh số từ 00:00 tới gần 14:00 ngày 02/12 nếu công cụ đồng bộ thời gian thực đã chạy.
-- **Chưa rõ:** số liệu hôm nay (chưa trọn ngày) có chạy cảnh báo không.
+- **Số liệu hôm nay chưa trọn ngày:** không chạy cảnh báo (agent đề xuất, chuyên gia đồng ý 2026-12-04).
 
 ### QT-21: Báo cáo tồn kho và báo cáo B2B (F-34)
 - **Ai xem báo cáo tồn kho:** các trưởng phòng, Ban Giám đốc trở lên, và nhân viên Kho.
 - **Nguồn số tồn kho:** phần mềm kho Seven Seas (7Smarine).
 - **Báo cáo B2B:** giống các báo cáo cơ bản của bán lẻ (B2C): doanh số, tồn kho… Người xem chủ yếu: phòng B2B và các trưởng phòng.
 - **Ví dụ (giả định):** nhân viên Kho, Trưởng phòng Vận hành và CEO xem được tồn kho của Anker; nhân viên Vận hành (không phải trưởng phòng) không xem được. Báo cáo B2B tháng 12 hiện doanh số bán sỉ Anker và tồn kho dành cho B2B.
-- **Chưa rõ:** danh sách số liệu cụ thể của báo cáo B2B; Ban Giám đốc có xem báo cáo B2B không ("chủ yếu" team B2B và trưởng phòng).
+- **Chưa rõ:** danh sách số liệu cụ thể của báo cáo B2B; Ban Giám đốc xem được báo cáo B2B (agent đề xuất, chuyên gia đồng ý 2026-12-04).
 
 ## 6. Vai trò và quyền
 Ai cũng xem được báo cáo bán hàng của mọi brand (vùng Tổ chức, QT-04). Người xử lý cảnh báo: xem QT-05, QT-15. Sửa ngưỡng cảnh báo: Dev và Trưởng phòng Vận hành (QT-16). Nhập target tháng: Trưởng phòng Vận hành (QT-19). Xem báo cáo tồn kho: trưởng phòng, Ban Giám đốc, nhân viên Kho. Xem báo cáo B2B: phòng B2B và các trưởng phòng (QT-21). Còn lại: Chưa có.
