@@ -34,7 +34,7 @@ Chưa có danh sách tình trạng đầy đủ. Đã biết:
 - **Bình luận:** mỗi bước duyệt có bình luận; trả về kèm bình luận cần bổ sung gì (QT-07).
 - **Nhắc:** có nút nhắc, hạn mặc định 15 ngày (QT-06).
 
-Các tình trạng đã nhắc tới: chờ duyệt (ở bước nào), bị trả về, đã duyệt, bị từ chối, đã rút, đã huỷ do quá hạn. Tên gọi chính thức: Chưa có.
+Danh sách tình trạng (chuyên gia chốt 2026-12-04, trả lời câu hỏi dev): **Nháp** (đã lưu, chưa gửi) → **Chờ duyệt** (ghi rõ đang ở bước nào) → **Bị trả về** → kết thúc ở một trong: **Đã duyệt**, **Bị từ chối**, **Đã rút**, **Tự huỷ** (quá 15 ngày, QT-06). Không cần đổi tên cho giống DingTalk.
 
 ## 5. Quy tắc nghiệp vụ
 Chuyên gia yêu cầu làm quy trình duyệt cơ bản trước, chưa cần theo đúng quy trình DingTalk hiện tại.
@@ -46,11 +46,11 @@ Chuyên gia yêu cầu làm quy trình duyệt cơ bản trước, chưa cần t
 - **Ví dụ:** một bài viết của phòng Marketing do trưởng phòng Marketing duyệt. Một phiếu xuất kho do trưởng phòng Kho duyệt.
 - **Ngoại lệ:** việc liên quan tới tiền theo QT-02. Bài viết, media, ads: người đang duyệt loại đó cấp quyền cho nhân viên tự duyệt (media: trưởng phòng Video; ads: trưởng phòng Marketing; bài viết: quản lý duyệt bài) (chuyên gia chốt 2026-12-04). Ví dụ (giả định): nhân viên A phòng Content đăng bài đều, chưa sai lần nào; trưởng phòng Content cho A tự duyệt bài viết, từ đó bài của A không chờ duyệt. Chưa rõ: việc liên quan nhiều phòng thì sao.
 
-### QT-02: Việc liên quan tới tiền thì Kế toán trưởng → CFO → CEO duyệt
+### QT-02: Việc liên quan tới tiền: người duyệt đầu do người gửi chọn, rồi Kế toán trưởng → CFO → CEO
 - **Khi:** có một thứ cần duyệt liên quan tới tiền (đề nghị thanh toán, tạm ứng…).
-- **Thì:** duyệt lần lượt: Kế toán trưởng → CFO → CEO. Người sau chỉ duyệt khi người trước đã duyệt. Khoản nhỏ cũng phải qua đủ 3 người.
-- **Ví dụ:** một nhân viên Marketing đề nghị thanh toán 500.000đ tiền thuê studio quay. Kế toán trưởng duyệt xong mới tới CFO, CFO duyệt xong mới tới CEO. Dù chỉ 500.000đ vẫn phải qua đủ 3 người.
-- **Thêm bước trước:** với một số hoá đơn đơn giản, có thể thêm kế toán viên duyệt trước Kế toán trưởng. Nhưng luồng mặc định luôn là 3 người Kế toán trưởng → CFO → CEO.
+- **Thì:** người gửi chọn 1 người duyệt trước (ví dụ trưởng phòng của mình), sau đó đi đúng luồng Kế toán trưởng → CFO → CEO. Áp dụng cho mọi luồng duyệt liên quan tới tiền. Bước kế toán là Kế toán trưởng (chuyên gia chốt 2026-12-04, trả lời câu hỏi dev). Người sau chỉ duyệt khi người trước đã duyệt. Khoản nhỏ cũng phải qua đủ.
+- **Ví dụ:** một nhân viên Marketing đề nghị thanh toán 500.000đ tiền thuê studio quay. Nhân viên chọn trưởng phòng Marketing duyệt trước; trưởng phòng duyệt xong mới tới Kế toán trưởng, rồi CFO, rồi CEO. Dù chỉ 500.000đ vẫn phải qua đủ.
+- **Người duyệt đầu:** người gửi chọn được bất kỳ ai phù hợp (trưởng phòng, kế toán viên với hoá đơn đơn giản…). Phần sau luôn cố định Kế toán trưởng → CFO → CEO.
 - **Chưa rõ:** hoá đơn "đơn giản" là thế nào, ai quyết định thêm kế toán viên; có cần trưởng phòng của người đề nghị duyệt trước không.
 
 ### QT-03: Không đồng ý thì trả về bước trước để trình lại
@@ -90,7 +90,7 @@ Chuyên gia yêu cầu làm quy trình duyệt cơ bản trước, chưa cần t
 ### QT-09: Người gửi chọn người duyệt cho từng cấp
 - **Thì:** khi tạo giấy tờ cần duyệt, có mục để người gửi chọn người duyệt cho từng cấp (cấp 1, cấp 2…). Nhờ vậy luồng duyệt tuỳ chỉnh được theo từng trường hợp.
 - **Ví dụ:** nhân viên gửi order một media bình thường, chọn cấp 1 là trưởng phòng Video. Với một media quan trọng, nhân viên chọn thêm trưởng phòng Content và CEO cùng duyệt.
-- **Không áp dụng:** việc liên quan tới tiền: không được chọn người duyệt, luôn đi đúng luồng QT-02 (chuyên gia xác nhận).
+- **Việc liên quan tới tiền:** chỉ chọn được 1 người duyệt đầu; phần sau cố định Kế toán trưởng → CFO → CEO (QT-02) (chuyên gia chốt 2026-12-04, trả lời câu hỏi dev).
 - **Gợi ý:** hệ thống gợi ý sẵn người duyệt theo QT-01, người gửi sửa lại được (agent đề xuất, chuyên gia đồng ý 2026-12-04).
 
 ### QT-10: Plan marketing và phiếu quà tặng do cấp cao hơn người lập duyệt

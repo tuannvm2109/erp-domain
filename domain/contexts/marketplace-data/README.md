@@ -12,6 +12,7 @@ Hiện tại (theo lời chuyên gia):
 Cách lấy dữ liệu (chuyên gia quyết định):
 - Việc lấy dữ liệu từ sàn do một công cụ riêng bên ngoài hệ thống ERP làm. Công cụ đó đẩy dữ liệu vào một kho dữ liệu chung.
 - Hệ thống ERP chỉ đọc từ kho dữ liệu đó, không tự lấy trực tiếp từ sàn.
+- Công cụ chỉ lấy dữ liệu thô; mọi chỉ số, cảnh báo do ERP tự tính (vùng Báo cáo QT-00, chuyên gia chốt 2026-12-04).
 
 ## 2. Thuật ngữ
 | Tiếng Việt | Tên trong code | Định nghĩa | Ví dụ thật | Dễ nhầm với |

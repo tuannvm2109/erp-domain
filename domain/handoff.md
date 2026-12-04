@@ -5,7 +5,11 @@
 ## 1. Định hướng bản đầu
 - Làm đủ **nghiệp vụ cơ bản** trước, thiết kế để mở rộng sang nghiệp vụ chuyên sâu sau. Chưa đi sâu chi tiết.
 - Phần chuyên sâu (cảnh báo, NMV, dự báo…) dùng cách đơn giản đã ghi trong từng vùng; công thức cần **sửa được** khi công ty điều chỉnh.
-- Các quyết định ghi "(agent đề xuất, chuyên gia đồng ý 2026-12-04)" là gói đơn giản cho bản đầu, có thể đổi sau khi dùng thử.
+- Các quyết định ghi "(agent đề xuất, chuyên gia đồng ý 2026-12-04)" là gói đơn giản cho bản đầu. Làm các con số và quy tắc này thành **cấu hình**, sửa được không cần code lại; chuyên gia không cần xem lại trước, dùng thử rồi chỉnh.
+- Chỉ số và cảnh báo do ERP tự tính từ dữ liệu thô; công cụ lấy dữ liệu chỉ lấy dữ liệu (`contexts/reporting/` QT-00).
+- Luồng duyệt tiền: 1 người duyệt đầu do người gửi chọn → Kế toán trưởng → CFO → CEO (`contexts/approval/` QT-02).
+- Quyền theo vùng quyền, làm rộng; dev đề xuất danh sách (`contexts/organization/` QT-10).
+- Tóm tắt sáng gửi qua Zalo bot (`contexts/integrations/` QT-05).
 
 ## 2. Đọc theo thứ tự
 `overview.md` → `glossary.md` → `README.md` (16 vùng) → `features.md` (37 tính năng, mức ưu tiên) → `contexts/<vung>/README.md`. Mỗi QT-xx có ví dụ: dùng làm test case.
@@ -26,6 +30,8 @@
 - Quảng cáo: quy ước đặt tên chiến dịch cụ thể.
 - Báo cáo: NMV có trừ chi phí quảng cáo không, bao lâu thì đơn ngừng điều chỉnh (QT-13); ngưỡng TikTok có giống Shopee không (QT-14); số liệu cụ thể báo cáo B2B (QT-21).
 - Công việc: người giao có được báo khi người nhận tự tạo việc không.
+- Tổ chức: "cấp cao hơn" được chia sẻ quyền cho người khác phòng là từ trưởng bộ phận hay chỉ Ban Giám đốc (QT-10).
+- Kho dữ liệu chung có những bảng gì: hai dev trao đổi trực tiếp.
 
 Gặp chỗ chưa rõ khác: ghi vào `open-questions.md`, không tự đoán.
 

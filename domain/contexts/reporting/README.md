@@ -68,6 +68,10 @@ Chuyên gia muốn hệ thống không chỉ hiện chỉ số cơ bản sàn đ
 Chuyển mức: Vàng lặp 2 ngày liền thì lên Đỏ (QT-07). Trạng thái xử lý của cảnh báo (đã nhận, đã xử lý, xác nhận): có cần, nhưng làm ở giai đoạn sau (QT-17). Giai đoạn đầu chỉ hiện cảnh báo.
 
 ## 5. Quy tắc nghiệp vụ
+### QT-00: ERP tự tính chỉ số và cảnh báo từ dữ liệu thô
+- **Thì:** công cụ lấy dữ liệu chỉ lấy dữ liệu thô đẩy vào kho dữ liệu chung. Mọi chỉ số, cảnh báo R1–R10, so sánh đều do ERP tự tính, để giảm vai trò của công cụ lấy dữ liệu (chuyên gia chốt 2026-12-04, trả lời câu hỏi dev).
+- **Ví dụ (giả định):** công cụ đẩy doanh số ngày 01/12 của shop Anker Shopee vào kho; ERP tự so với mốc 4 tuần, thấy giảm 25% thì tự tạo cảnh báo R1 Vàng.
+
 ### QT-01: Các kỳ so sánh trong bảng số liệu
 - **Thì:**
   - Số ngày: so với cùng ngày tháng trước, và so với hôm qua (chuyên gia chốt thêm 2026-12-04).
@@ -237,7 +241,7 @@ Ai cũng xem được báo cáo bán hàng của mọi brand (vùng Tổ chức,
 
 ## 7. Thông báo
 - Lỗi đồng bộ hiện trên dashboard hằng ngày (vùng Dữ liệu sàn, mục 7).
-- F-09: mỗi sáng 08:30 tự gửi tóm tắt AI vào nhóm Zalo, mỗi brand một tin. Chuyên gia: tóm tắt làm đơn giản thôi, vì mọi người tự mở dashboard xem được chi tiết.
+- F-09: mỗi sáng 08:30 tự gửi tóm tắt AI vào nhóm Zalo, mỗi brand một tin. Chuyên gia: tóm tắt làm đơn giản thôi, vì mọi người tự mở dashboard xem được chi tiết. Cách gửi: qua Zalo bot (có API Zalo bot, n8n có sẵn node Zalo): hệ thống soạn tin vắn tắt rồi gửi (chuyên gia chốt 2026-12-04, trả lời câu hỏi dev).
 - Cảnh báo Đỏ/Vàng báo cho người xử lý qua đâu: Chưa có.
 
 ## 8. Liên quan tới vùng khác

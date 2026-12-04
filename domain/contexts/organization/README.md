@@ -122,6 +122,11 @@ Khi có hệ thống mới, ai làm gì với người mới (chuyên gia xác n
 - **Thì:** phòng Nhân sự mở lại tài khoản cũ, không tạo tài khoản mới. Lịch sử công việc cũ vẫn giữ và người đó xem được. Quyền cấp lại từ đầu như người mới (QT-01) (agent đề xuất, chuyên gia đồng ý 2026-12-04).
 - **Ví dụ (giả định):** nhân viên A phòng Vận hành nghỉ tháng 03, quay lại tháng 09 vào phòng Marketing. Nhân sự mở lại tài khoản A; A thấy lại các việc cũ đã làm, nhưng ban đầu chỉ xem được bảng tin cho tới khi quản lý Marketing cấp quyền.
 
+### QT-10: Quyền chia theo vùng quyền, làm rộng, không chi tiết quá
+- **Thì:** mỗi nhóm dữ liệu có một **vùng quyền** riêng, trong đó có vài quyền. Quyền làm rộng theo vai trò một chút, tránh chia quá hẹp, quá chi tiết. Trong phòng ban: quản lý trực tiếp bật/tắt quyền linh hoạt cho nhân viên của mình. Cấp cao hơn có thể chia sẻ quyền (kể cả cho người khác phòng) bằng một danh sách tích chọn các quyền được chia sẻ (chuyên gia chốt 2026-12-04, trả lời câu hỏi dev).
+- **Danh sách vùng quyền và quyền cụ thể:** dev đề xuất theo các vùng nghiệp vụ; con số, tên quyền làm thành cấu hình sửa được.
+- **Ví dụ (giả định):** vùng quyền Kho vận có các quyền: xem tồn kho, nhập tồn kho. Trưởng phòng Kho tích "xem tồn kho" cho một nhân viên Vận hành phụ trách Anker để người này theo dõi hàng; nhân viên đó không có quyền "nhập tồn kho".
+
 ## 6. Vai trò và quyền
 | Vai trò | Được làm gì | Không được làm gì |
 |---|---|---|

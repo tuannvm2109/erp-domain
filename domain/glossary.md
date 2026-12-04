@@ -5,6 +5,7 @@ Mỗi khái niệm chỉ có **một** tên trong code. Agent và dev phải dù
 | Tiếng Việt | Tên trong code | Định nghĩa | Ví dụ thật | Dễ nhầm với | Vùng | Trạng thái |
 |---|---|---|---|---|---|---|
 | _(VD) Đơn nghỉ phép_ | _`LeaveRequest`_ | _Yêu cầu nghỉ làm có hưởng/không hưởng lương, cần quản lý duyệt_ | _Chị Lan xin nghỉ 2 ngày 10–11/12 để đi khám_ | _Đơn đề xuất (không liên quan ngày nghỉ)_ | _Đơn từ_ | _Nháp_ |
+| Vùng quyền | `PermissionArea` | Nhóm các quyền theo một nhóm dữ liệu; quyền làm rộng theo vai trò, không quá chi tiết | Kho vận: xem tồn kho, nhập tồn kho (giả định) | Vai trò | Tổ chức | Nháp |
 | Nhân viên | `Employee` | Người làm việc trong công ty, có tài khoản đăng nhập hệ thống | Chưa có | | Tổ chức | Nháp |
 | Quản lý trực tiếp | `directManager` | Người quản lý ngay trên một nhân viên: trưởng bộ phận, hoặc Quản lý nhóm ở phòng Vận hành. Là người giao brand và thêm quyền | Chưa có | Trưởng bộ phận | Tổ chức | Nháp |
 | Trưởng bộ phận | `DepartmentHead` | Người đứng đầu một phòng ban. Mỗi phòng có 1 trưởng bộ phận | Chưa có | Quản lý nhóm | Tổ chức | Nháp |

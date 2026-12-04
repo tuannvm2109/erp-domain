@@ -37,6 +37,10 @@ Chưa có.
 - **Thì:** khi có hệ thống mới thì có thể không cần dùng Lark nữa, nên chưa cần kết nối Lark (chuyên gia, 2026-12-04).
 - **Ví dụ (giả định):** trước buổi họp tháng, thay vì nhập số vào mẫu phân tích trên Lark, trưởng phòng mở báo cáo trên hệ thống mới.
 
+### QT-05: Gửi tin Zalo qua Zalo bot
+- **Thì:** tin tự động gửi vào Zalo (ví dụ tóm tắt sáng F-09) đi qua API Zalo bot; n8n đã có sẵn node Zalo. Hệ thống soạn tin vắn tắt rồi gửi (chuyên gia chốt 2026-12-04, trả lời câu hỏi dev).
+- **Ví dụ (giả định):** 08:30 hệ thống soạn "Anker 01/12: GMV 120tr (-8% so với hôm qua), 1 cảnh báo Vàng R3" rồi gửi qua Zalo bot vào nhóm brand Anker.
+
 ## 6. Vai trò và quyền
 Chưa có.
 

@@ -32,7 +32,7 @@ Hiện chưa đặt ngân sách cho từng phòng (chuyên gia, 2026-12-04).
 | Từ trạng thái | Sang trạng thái | Khi nào / ai làm | Điều kiện |
 |---|---|---|---|
 | (mới) | Chờ duyệt | Người xin gửi đơn | Đã thống nhất nội dung với cấp trên (QT-01) |
-| Chờ duyệt | Chờ duyệt (cấp tiếp theo) | Từng cấp duyệt: quản lý → kế toán → CFO → CEO | |
+| Chờ duyệt | Chờ duyệt (cấp tiếp theo) | Từng cấp duyệt: người duyệt đầu (người xin chọn) → Kế toán trưởng → CFO → CEO | |
 | Chờ duyệt | Bị trả về | Người duyệt trả về cấp trước để sửa (QT-03) | |
 | Bị trả về | Chờ duyệt | Sửa xong trình lại | |
 | Chờ duyệt / Bị trả về | Từ chối | Người duyệt từ chối hẳn | |
@@ -47,11 +47,11 @@ Hiện chưa đặt ngân sách cho từng phòng (chuyên gia, 2026-12-04).
 - **Thì:** trước tiên trao đổi trực tiếp với trưởng phòng hoặc cấp cao hơn để được đồng ý về nội dung và mức tiền. Bước này làm ngoài hệ thống. Đồng ý xong mới gửi đơn lên hệ thống.
 - **Ví dụ (giả định):** nhân viên Marketing cần thuê studio quay, trao đổi miệng với trưởng phòng Marketing, thống nhất mức 10.000.000đ. Sau đó mới tạo đề nghị thanh toán 10.000.000đ.
 
-### QT-02: Đơn xin tiền duyệt lần lượt: quản lý → kế toán → CFO → CEO
+### QT-02: Đơn xin tiền duyệt lần lượt: người duyệt đầu → Kế toán trưởng → CFO → CEO
 - **Khi:** đơn xin tiền được gửi.
-- **Thì:** duyệt lần lượt từng cấp: cấp quản lý của người xin → kế toán → CFO → CEO. Người sau chỉ duyệt khi người trước đã duyệt.
-- **Ví dụ (giả định):** đề nghị thanh toán 10.000.000đ của nhân viên Marketing: trưởng phòng Marketing duyệt → kế toán duyệt → CFO duyệt → CEO duyệt.
-- **Ghi chú:** khớp với vùng Duyệt QT-02 (Kế toán trưởng → CFO → CEO), thêm bước cấp quản lý ở đầu.
+- **Thì:** duyệt lần lượt từng cấp: 1 người duyệt đầu do người xin chọn (thường là trưởng phòng) → Kế toán trưởng → CFO → CEO (chuyên gia chốt 2026-12-04, trả lời câu hỏi dev). Người sau chỉ duyệt khi người trước đã duyệt.
+- **Ví dụ (giả định):** đề nghị thanh toán 10.000.000đ của nhân viên Marketing: nhân viên chọn trưởng phòng Marketing duyệt đầu → Kế toán trưởng duyệt → CFO duyệt → CEO duyệt.
+- **Ghi chú:** giống vùng Duyệt QT-02.
 
 ### QT-03: Số tiền có thể thay đổi trong lúc duyệt
 - **Khi:** đơn đang trong quá trình duyệt.
@@ -93,7 +93,7 @@ Chưa có.
 
 ## 10. Câu hỏi chưa trả lời
 > Chuyên gia (2026-12-04): các nghiệp vụ kế toán này đã có trong phần mềm kế toán MISA; gác lại để team Kế toán xử lý sau (gồm cả "người liên quan", "quản lý" ở vùng Tổ chức QT-06).
-- [ ] "Kế toán" ở bước 2 là Kế toán trưởng hay kế toán viên? → Để sau, team Kế toán xử lý.
+- [x] "Kế toán" ở bước 2 là Kế toán trưởng hay kế toán viên? → Kế toán trưởng (2026-12-04).
 - [x] Số tiền thay đổi trong lúc duyệt → trả về cấp trước, sửa rồi trình lại (QT-03).
 - [x] Sau khi CEO duyệt → kế toán chuyển tiền; người làm việc lo hoá đơn chứng từ (QT-04).
 - [x] Tạm ứng khác đề nghị thanh toán thế nào → QT-05.

@@ -5,6 +5,7 @@
 - Tính năng đang làm rõ: đã đi hết 16 vùng (tất cả Nháp). Câu hỏi mở OQ-001 đến OQ-006 đã trả lời; OQ-007 (máy chủ) chờ dev đề xuất. Mục 10 của các vùng đã xử lý xong (2026-12-04)
 - Định hướng (chuyên gia, 2026-12-04): giai đoạn này chỉ cần đủ nghiệp vụ cơ bản để làm bản đầu, có thể mở rộng sau. Câu nào chuyên sâu (vd cảnh báo) thì agent đề xuất cách đơn giản, không đi sâu chi tiết.
 - Đã xong mục 10: Nền tảng (trừ OQ-007 chờ dev), Tổ chức (trừ QT-06 thu chi để sau), Duyệt, Văn bản & ấn phẩm, Báo cáo, Kho, Marketing & nội dung, Nhân sự, Kết nối bên ngoài, KPI (các câu chuyên sâu theo gói đề xuất đơn giản, chuyên gia đồng ý 2026-12-04). Thu chi: gác lại cho team Kế toán (đã có trên MISA).
+- 2026-12-04 (chiều): đã trả lời 6 câu hỏi của dev (luồng duyệt tiền, tình trạng đơn duyệt, vùng quyền, quy tắc làm cấu hình, Zalo bot, ERP tự tính cảnh báo).
 - Lần sau bắt đầu từ: đã review và bàn giao cho dev (`handoff.md`, 2026-12-04). Tiếp: trả lời câu hỏi dev ghi vào `open-questions.md`; khi dev chạy kiểm tra cuối thì chuyên gia xác nhận để chuyển vùng sang Đã chốt.
 
 Các giai đoạn: 1. Bức tranh tổng thể → 2. Danh sách tính năng → 3. Làm rõ từng tính năng
@@ -142,3 +143,4 @@ Chuyên gia nói thêm về F-35: DingTalk là nơi lưu trữ cuối cùng củ
 |---|---|---|---|
 | 2026-12-03 → 2026-12-04 | Giai đoạn 1 (tổng quan), Giai đoạn 2 (37 tính năng, ưu tiên, 16 vùng). Giai đoạn 3: làm rõ và chuyên gia xác nhận tóm tắt 7 vùng: Tổ chức, Duyệt, Dữ liệu sàn, Dashboard & báo cáo, Quảng cáo, Tài liệu & biểu mẫu, Công việc & dự án | Câu hỏi mở: OQ-001, OQ-004, OQ-005, OQ-006 và mục 10 của từng vùng | Vùng 8 Marketing & nội dung (F-16) |
 | 2026-12-04 | Làm vùng 8–16 (F-16, F-28–F-37); trả lời OQ-001–006; xử lý hết mục 10 các vùng (gói đề xuất đơn giản, chuyên gia đồng ý); Thu chi gác cho team Kế toán (MISA); review toàn bộ, chốt gói bổ sung sau review, công thức NMV bản 1; viết `handoff.md` bàn giao dev | OQ-007 chờ dev; các mục "để sau" và chưa rõ nhỏ trong `handoff.md` mục 5 | Trả lời câu hỏi của dev; xác nhận kiểm tra cuối để chuyển Đã chốt |
+| 2026-12-04 (chiều) | Trả lời 6 câu hỏi của dev: duyệt tiền (người duyệt đầu do người gửi chọn → KTT → CFO → CEO), tình trạng đơn duyệt, vùng quyền, quy tắc đề xuất làm cấu hình, Zalo bot, ERP tự tính cảnh báo | Danh sách bảng kho dữ liệu chung (hai dev trao đổi) | Kiểm tra cuối để chuyển Đã chốt |

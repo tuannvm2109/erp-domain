@@ -46,7 +46,7 @@ Chưa có
 
 ### QT-04: Vượt ngân sách đã duyệt thì phải báo cáo và xin duyệt
 - **Khi:** chi phí/ngân sách quảng cáo muốn vượt mốc ngân sách đã duyệt (F-14).
-- **Thì:** chỉ cần vượt mốc đã duyệt là phải báo cáo và xin duyệt, lần lượt: người chạy ads → Trưởng phòng Marketing → Kế toán trưởng → CFO → CEO (khớp vùng Duyệt QT-02). Có lưu lịch sử thay đổi; duyệt được ngay trên hệ thống (theo danh sách tính năng).
+- **Thì:** chỉ cần vượt mốc đã duyệt là phải báo cáo và xin duyệt, lần lượt: người chạy ads gửi, chọn 1 người duyệt đầu (thường là Trưởng phòng Marketing) → Kế toán trưởng → CFO → CEO (giống vùng Duyệt QT-02). Có lưu lịch sử thay đổi; duyệt được ngay trên hệ thống (theo danh sách tính năng).
 - **Ví dụ (giả định):** ngân sách ads tháng 12 của Anker đã duyệt 100 triệu. Ngày 15/12 người chạy ads muốn nâng lên 130 triệu (tăng 30%) → gửi yêu cầu; Trưởng phòng Marketing, Kế toán trưởng, CFO, CEO lần lượt duyệt. Nâng lên 101 triệu (vượt 1 triệu) cũng phải xin duyệt đủ luồng.
 - **Lý do:** dòng tiền phải cực kỳ chặt chẽ vì hệ thống đang trong giai đoạn thử nghiệm.
 
