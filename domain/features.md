@@ -3,7 +3,7 @@
 ## Tiến độ
 - Giai đoạn hiện tại: **3. Làm rõ từng tính năng**
 - Tính năng đang làm rõ: đã đi hết 16 vùng (tất cả Nháp). Câu hỏi mở OQ-001 đến OQ-006 đã trả lời; OQ-007 (máy chủ) chờ dev đề xuất. Tiếp: mục 10 của từng vùng
-- Lần sau bắt đầu từ: mục 10 vùng Tổ chức (vùng Nền tảng xong, chỉ còn OQ-007 chờ dev): ai được sửa thông tin nhân viên (đề xuất: phòng Nhân sự)?
+- Lần sau bắt đầu từ: mục 10 vùng Tổ chức (vùng Nền tảng xong, chỉ còn OQ-007 chờ dev): nhân viên nghỉ rồi quay lại làm thì mở lại tài khoản cũ hay tạo tài khoản mới?
 
 Các giai đoạn: 1. Bức tranh tổng thể → 2. Danh sách tính năng → 3. Làm rõ từng tính năng
 

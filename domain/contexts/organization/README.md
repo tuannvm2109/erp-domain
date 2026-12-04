@@ -47,7 +47,7 @@ Khi có hệ thống mới, ai làm gì với người mới (chuyên gia xác n
   | Ngày vào làm | | Có | Chưa có |
   | Brand phụ trách | Nhân viên Vận hành phụ trách 1–2 brand | Chưa có | Chưa có |
 
-- **Ai tạo / ai sửa / ai xem / ai xoá:** Phòng Nhân sự tạo tài khoản. Quản lý trực tiếp giao brand và thêm quyền. Không xoá, chỉ khoá (QT-02). Ai sửa thông tin nhân viên: Chưa có.
+- **Ai tạo / ai sửa / ai xem / ai xoá:** Phòng Nhân sự tạo tài khoản. Quản lý trực tiếp giao brand và thêm quyền. Không xoá, chỉ khoá (QT-02). Chỉ phòng Nhân sự được sửa thông tin nhân viên (số điện thoại, phòng ban, chức vụ…); nhân viên và trưởng phòng không tự sửa (chuyên gia xác nhận 2026-12-04). Ví dụ (giả định): nhân viên A đổi số điện thoại thì báo phòng Nhân sự sửa.
 
 ## 4. Vòng đời / trạng thái
 ### Nhân viên
@@ -122,7 +122,7 @@ Khi có hệ thống mới, ai làm gì với người mới (chuyên gia xác n
 | Mọi nhân viên (đã được thêm quyền) | Xem báo cáo bán hàng của mọi brand; sửa thứ mình tạo khi chưa duyệt (QT-08); xem lương của mình | Xem lương người khác (QT-05); xem thu chi không liên quan tới mình (QT-06) |
 | Quản lý trực tiếp | Giao brand, thêm quyền cho nhân viên của mình; tắt, mở lại, gia hạn quyền | Chưa có |
 | Trưởng bộ phận | Sửa dữ liệu trong phòng mình | Sửa dữ liệu phòng khác; xem lương |
-| Phòng Nhân sự | Tạo tài khoản nhân viên; cấp, xoá, gia hạn quyền; xem lương mọi người | Chưa có |
+| Phòng Nhân sự | Tạo tài khoản nhân viên; sửa thông tin nhân viên (chỉ Nhân sự được sửa); cấp, xoá, gia hạn quyền; xem lương mọi người | Chưa có |
 | Kế toán | Xem thu chi, tạm ứng; xem lương mọi người | Chưa có |
 | Ban Giám đốc | Sửa mọi dữ liệu (trừ dữ liệu đồng bộ); xem thu chi, tạm ứng; xem lương mọi người | Sửa dữ liệu đồng bộ (trừ CEO) |
 | CEO | Như Ban Giám đốc; thêm: sửa dữ liệu đồng bộ (phải ghi lý do, hệ thống báo Dev) | Chưa có |
@@ -159,4 +159,5 @@ Chỉ quản lý trở lên và phòng Nhân sự được xem:
 - [ ] QT-03: tính 30 ngày từ ngày nào; mỗi lần gia hạn bao lâu.
 - [ ] QT-06: "người liên quan" và "quản lý" gồm ai.
 - [ ] QT-07: "dữ liệu đồng bộ quan trọng" gồm những gì.
-- [ ] Ai sửa thông tin nhân viên; nhân viên quay lại làm thì mở lại tài khoản cũ không.
+- [x] Ai sửa thông tin nhân viên? → Chỉ phòng Nhân sự (mục 3).
+- [ ] Nhân viên nghỉ rồi quay lại làm thì mở lại tài khoản cũ không?
