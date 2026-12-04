@@ -50,6 +50,7 @@ Mỗi khái niệm chỉ có **một** tên trong code. Agent và dev phải dù
 | Tạm ứng | `AdvanceRequest` | Xin tiền trước rồi mới chi; chi xong nộp hoá đơn, trả tiền thừa hoặc xin thêm phần thiếu, kế toán xác nhận hoàn ứng | Chưa có | Đề nghị thanh toán | Thu chi | Nháp |
 | Seven Seas (7C) | `SevenSeas` | Kho thuê ngoài, đồng thời cung cấp phần mềm quản lý kho công ty đang dùng; nguồn số tồn kho | Chưa có | | Kho | Nháp |
 | Bảng tin | `Announcement` | Nơi Nhân sự đăng thông báo chung cho cả công ty | Chưa có | Thông báo | Thông báo & trao đổi | Nháp |
+| Trợ lý AI | `AiAssistant` | Claude kết nối vào ERP, trả lời câu hỏi số liệu và tài liệu nội bộ theo quyền người hỏi | "Doanh số Anker trên Shopee hôm qua bao nhiêu?" | Chatbot trực đêm (trả lời khách ngoài) | ai-assistant | Nháp |
 | Ngân sách phòng ban | `DepartmentBudget` | Số tiền một phòng được chi trong một kỳ; hiện chưa đặt | Chưa có | Ngân sách đã duyệt (quảng cáo) | Thu chi | Nháp |
 
 ## Thuật ngữ cần chuyên gia định nghĩa

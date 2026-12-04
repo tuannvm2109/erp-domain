@@ -2,8 +2,8 @@
 
 ## Tiến độ
 - Giai đoạn hiện tại: **3. Làm rõ từng tính năng**
-- Tính năng đang làm rõ: vùng 14 Trợ lý AI (`ai-assistant`: F-22 đến F-26), bước 1
-- Lần sau bắt đầu từ: Vùng Trợ lý AI: ví dụ câu hỏi thật mọi người sẽ hỏi trợ lý; tài liệu SOP, bảng giá, phí sàn, chính sách brand đang để ở đâu
+- Tính năng đang làm rõ: vùng 14 Trợ lý AI (`ai-assistant`: F-22 đến F-26), bước 8 (quyền)
+- Lần sau bắt đầu từ: Vùng Trợ lý AI: duyệt gói đề xuất 3 mức bảo mật (Chung / Phòng ban / Mật) và ai xem nhật ký câu hỏi
 
 Các giai đoạn: 1. Bức tranh tổng thể → 2. Danh sách tính năng → 3. Làm rõ từng tính năng
 
