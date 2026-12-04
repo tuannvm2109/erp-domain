@@ -39,8 +39,8 @@ Chưa có.
 
 ### QT-03: Quyền dùng AI chuyên nghiệp theo phân quyền
 - **Khi:** người dùng muốn chọn AI chuyên nghiệp (xem vùng `ai-assistant` QT-09).
-- **Thì:** chỉ người được phân quyền mới dùng được. Ban giám đốc cấp quyền cho từng người; trưởng phòng chỉ cấp cho người trong phòng mình (agent đề xuất, chuyên gia đồng ý 2026-12-04). Mặc định ai có: Chưa có.
-- **Ví dụ (giả định):** nhân viên chưa được cấp quyền thì không thấy nút AI chuyên nghiệp.
+- **Thì:** chỉ người được phân quyền mới dùng được. Ban giám đốc cấp quyền cho từng người; trưởng phòng chỉ cấp cho người trong phòng mình (agent đề xuất, chuyên gia đồng ý 2026-12-04). Mặc định có sẵn: Ban giám đốc và các trưởng phòng; người khác phải được cấp (agent đề xuất, chuyên gia đồng ý 2026-12-04).
+- **Ví dụ (giả định):** nhân viên chưa được cấp quyền thì không thấy nút AI chuyên nghiệp. Trưởng phòng Marketing mới vào hệ thống đã dùng được ngay.
 
 ### QT-04: Sao lưu dữ liệu hằng đêm
 - **Khi:** mỗi đêm.
@@ -81,7 +81,7 @@ Chưa có.
 
 ## 10. Câu hỏi chưa trả lời
 - [x] Ngân sách AI mỗi tháng bao nhiêu tiền? → Trần 10.000.000đ/tháng (QT-07); dev có thể ước tính chi phí để điều chỉnh.
-- [ ] Mặc định ai có quyền AI chuyên nghiệp?
+- [x] Mặc định ai có quyền AI chuyên nghiệp? → Ban giám đốc và các trưởng phòng (QT-03).
 - [ ] Server riêng: thuê hay tự đặt tại công ty? → Chuyên gia chưa quyết, chuyển dev đề xuất (OQ-007).
 - [x] Ai được thêm/sửa mật khẩu shop trong kho? → Nhân viên Vận hành phụ trách shop và trưởng phòng (QT-06).
 - [x] Đổi mật khẩu shop thì có cần báo ai không? → Báo những người xem được mật khẩu shop đó (QT-06).
