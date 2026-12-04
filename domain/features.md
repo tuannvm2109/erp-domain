@@ -2,8 +2,8 @@
 
 ## Tiến độ
 - Giai đoạn hiện tại: **3. Làm rõ từng tính năng**
-- Tính năng đang làm rõ: vùng 6 Tài liệu & biểu mẫu (`documents`: F-31, F-32), bước 1
-- Lần sau bắt đầu từ: Vùng Tài liệu & biểu mẫu: hiện lưu link ấn phẩm/video ở đâu, ai cần tìm; văn bản lặp lại nào hay phải soạn
+- Tính năng đang làm rõ: vùng 6 Tài liệu & biểu mẫu (`documents`: F-31, F-32), bước 2–3
+- Lần sau bắt đầu từ: Vùng Tài liệu & biểu mẫu: loại tài liệu; mỗi link ghi kèm gì; ai thêm, ai xem
 
 Các giai đoạn: 1. Bức tranh tổng thể → 2. Danh sách tính năng → 3. Làm rõ từng tính năng
 
