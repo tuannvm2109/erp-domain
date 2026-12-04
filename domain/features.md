@@ -2,8 +2,8 @@
 
 ## Tiến độ
 - Giai đoạn hiện tại: **3. Làm rõ từng tính năng**
-- Tính năng đang làm rõ: vùng 10 Nhân sự & đào tạo (`hr`: F-18), bước 1
-- Lần sau bắt đầu từ: Vùng Nhân sự: chấm công hiện làm bằng gì; đơn từ gồm những loại nào (nghỉ phép đã có ở vùng Duyệt)
+- Tính năng đang làm rõ: vùng 10 Nhân sự & đào tạo (`hr`: F-18), bước 2–4
+- Lần sau bắt đầu từ: Vùng Nhân sự: ai duyệt các đơn ngoài nghỉ phép; giờ làm, đi muộn, chấm công lúc về; tuyển dụng
 
 Các giai đoạn: 1. Bức tranh tổng thể → 2. Danh sách tính năng → 3. Làm rõ từng tính năng
 

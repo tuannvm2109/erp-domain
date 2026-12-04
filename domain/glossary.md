@@ -45,6 +45,7 @@ Mỗi khái niệm chỉ có **một** tên trong code. Agent và dev phải dù
 | Brief (order media) | `Brief` | Yêu cầu làm ấn phẩm truyền thông mà một phòng gửi cho team Video, ghi đơn giản trong một đoạn chữ (brand, loại ấn phẩm, ý tưởng, mục đích, hạn cần). "Order media" là cùng một thứ | Chưa có | Việc (`Task`) | Marketing & nội dung | Nháp |
 | Lịch quay | `ShootingSchedule` | Lịch team Video tự xếp để quay các brief đang làm; chi tiết làm sau | Chưa có | | Marketing & nội dung | Nháp |
 | Tiêu chí KPI | `KpiCriterion` | Chỉ tiêu đặt sẵn để đo KPI nhân viên; không dùng thì để trống hoặc bằng 0 | Chưa có | Target tháng | KPI & mục tiêu | Nháp |
+| Đơn từ | `HrRequest` | Giấy xin phép nhân viên gửi duyệt: nghỉ phép, đi muộn/về sớm, làm thêm giờ, công tác, quên chấm công | Chưa có | Brief, đề nghị thanh toán | Nhân sự | Nháp |
 
 ## Thuật ngữ cần chuyên gia định nghĩa
 
@@ -52,7 +53,6 @@ Phác từ giao diện tham khảo, chưa có định nghĩa:
 
 - Việc / Việc đang chờ bạn (có phải là khái niệm chung gom việc, bài viết, order, văn bản?)
 - Chờ duyệt
-- Đơn từ
 - Nội dung / Bài viết / Bài đã đăng
 - Nhập số liệu
 - Chỉ số tháng, Mục tiêu, trạng thái "Tốt" / "Thiếu số"
