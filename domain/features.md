@@ -3,7 +3,7 @@
 ## Tiến độ
 - Giai đoạn hiện tại: **3. Làm rõ từng tính năng**
 - Tính năng đang làm rõ: đã đi hết 16 vùng (tất cả Nháp). Câu hỏi mở OQ-001 đến OQ-006 đã trả lời; OQ-007 (máy chủ) chờ dev đề xuất. Tiếp: mục 10 của từng vùng
-- Lần sau bắt đầu từ: mục 10 vùng Tổ chức (vùng Nền tảng xong, chỉ còn OQ-007 chờ dev): QT-06 thu chi, tạm ứng: "người liên quan" và "quản lý" gồm ai (đề xuất: người tạo, người nhận tiền; quản lý trực tiếp của người tạo)?
+- Lần sau bắt đầu từ: mục 10 vùng Tổ chức (vùng Nền tảng xong, chỉ còn OQ-007 chờ dev): QT-07 "dữ liệu đồng bộ quan trọng" (chỉ Dev và CEO sửa) gồm những gì? Đề xuất: mọi số liệu lấy tự động từ sàn và nguồn ngoài (đơn hàng, doanh số, chi phí ads). QT-06 thu chi, tạm ứng: để sau, làm cùng phần kế toán.
 
 Các giai đoạn: 1. Bức tranh tổng thể → 2. Danh sách tính năng → 3. Làm rõ từng tính năng
 

@@ -97,7 +97,7 @@ Khi có hệ thống mới, ai làm gì với người mới (chuyên gia xác n
 ### QT-06: Thu chi, tạm ứng chỉ người liên quan được xem
 - **Thì:** thông tin thu chi và tạm ứng chỉ những người sau xem được: Kế toán, người liên quan, quản lý, Ban Giám đốc.
 - **Ví dụ:** một nhân viên Marketing xin tạm ứng tiền đi quay. Người đó, quản lý của họ, Kế toán và Ban Giám đốc xem được khoản tạm ứng này. Nhân viên phòng khác không xem được.
-- **Chưa rõ:** "người liên quan" gồm ai ngoài người tạo; "quản lý" là quản lý của người tạo hay mọi trưởng bộ phận.
+- **Để sau:** "người liên quan" và "quản lý" gồm ai: chuyên gia gác lại, vì thuộc nghiệp vụ kế toán, sẽ làm khi phát triển phần kế toán (2026-12-04).
 
 ### QT-07: Ai được sửa dữ liệu
 - **Thì:**
@@ -163,7 +163,7 @@ Chỉ quản lý trở lên và phòng Nhân sự được xem:
 ## 10. Câu hỏi chưa trả lời
 - [x] Video team thuộc phòng nào? → Phòng riêng, có trưởng phòng Video riêng (OQ-005, 2026-12-04)
 - [x] QT-03: tính 30 ngày từ ngày nào; mỗi lần gia hạn bao lâu. → Từ ngày Nhân sự đổi phòng trên hệ thống; mỗi lần gia hạn 15 ngày, do Nhân sự hoặc quản lý cũ.
-- [ ] QT-06: "người liên quan" và "quản lý" gồm ai.
+- [ ] QT-06: "người liên quan" và "quản lý" gồm ai. → Để sau, làm cùng phần kế toán (chuyên gia quyết 2026-12-04).
 - [ ] QT-07: "dữ liệu đồng bộ quan trọng" gồm những gì.
 - [x] Ai sửa thông tin nhân viên? → Chỉ phòng Nhân sự (mục 3).
 - [x] Nhân viên nghỉ rồi quay lại làm thì mở lại tài khoản cũ không? → Mở lại tài khoản cũ, quyền cấp lại từ đầu (QT-09).
