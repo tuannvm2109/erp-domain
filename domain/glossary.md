@@ -35,6 +35,7 @@ Mỗi khái niệm chỉ có **một** tên trong code. Agent và dev phải dù
 | Người phụ trách shop | `shopOwner` | Nhân viên Vận hành phụ trách brand/shop đó; người xử lý phần lớn cảnh báo | Chưa có | Người phụ trách kênh | Dashboard & báo cáo | Nháp |
 | Trưởng Affiliate | `AffiliateHead` | Người phụ trách kênh Affiliate, thuộc team Booking KOL/KOC; xử lý cảnh báo GMV Affiliate | Chưa có | Trưởng phòng Video, Trưởng phòng Live | Tổ chức, Dashboard & báo cáo | Nháp |
 | Team Booking KOL/KOC | `KolBookingTeam` | Nhóm làm việc với KOL/KOC (người có ảnh hưởng) bán hàng qua Affiliate. Thuộc phòng nào: Chưa có | Chưa có | | Tổ chức | Nháp |
+| Target tháng | `MonthlyTarget` | Mục tiêu doanh số của tháng, chốt trong cuộc họp rồi Trưởng phòng Vận hành nhập vào hệ thống | Chưa có | Dự báo doanh số tháng | Dashboard & báo cáo | Nháp |
 
 ## Thuật ngữ cần chuyên gia định nghĩa
 
@@ -60,7 +61,7 @@ Nêu trong danh sách tính năng (2026-12-03), chưa có định nghĩa:
 
 - Soi shop
 - Hiểu shop mỗi ngày
-- Target tháng (có phải giống "Mục tiêu" ở trên?)
+- Mục tiêu (trên giao diện tham khảo) có phải là Target tháng không?
 - Chiến dịch GMV Max (cách quản lý chiến dịch)
 - Live, Video, Affiliate (trong dữ liệu Shopee)
 - Đối soát ví

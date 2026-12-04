@@ -209,12 +209,17 @@ Chuyển mức: Vàng lặp 2 ngày liền thì lên Đỏ (QT-07). Trạng thá
 - **Sau này:** cắm trợ lý AI vào kho dữ liệu của ERP để phân tích, dự báo nâng cao. Vì vậy cần tính năng cơ bản làm khoa học, dữ liệu gọn gàng trước.
 - **Chưa rõ:** dùng cách nào làm số chính trên dashboard; có hiện cả hai cách không.
 
+### QT-19: Target tháng do Trưởng phòng Vận hành nhập
+- **Thì:** target tháng được chốt trong cuộc họp bên ngoài hệ thống, sau đó Trưởng phòng Vận hành nhập vào hệ thống. Dashboard so doanh số với target (F-05).
+- **Ví dụ (giả định):** cuối tháng 11 họp chốt target tháng 12 của Anker là 8 tỷ. Trưởng phòng Vận hành nhập 8 tỷ. Ngày 10/12 MTD Anker 2,4 tỷ → dashboard hiện đạt 30% target.
+- **Chưa rõ:** đặt theo brand hay từng shop; tính bằng GMV hay NMV; ai khác được nhập/sửa target.
+
 ## 6. Vai trò và quyền
-Ai cũng xem được báo cáo bán hàng của mọi brand (vùng Tổ chức, QT-04). Người xử lý cảnh báo: xem QT-05, QT-15. Sửa ngưỡng cảnh báo: Dev và Trưởng phòng Vận hành (QT-16). Còn lại: Chưa có.
+Ai cũng xem được báo cáo bán hàng của mọi brand (vùng Tổ chức, QT-04). Người xử lý cảnh báo: xem QT-05, QT-15. Sửa ngưỡng cảnh báo: Dev và Trưởng phòng Vận hành (QT-16). Nhập target tháng: Trưởng phòng Vận hành (QT-19). Còn lại: Chưa có.
 
 ## 7. Thông báo
 - Lỗi đồng bộ hiện trên dashboard hằng ngày (vùng Dữ liệu sàn, mục 7).
-- F-09: mỗi sáng 08:30 tự gửi tóm tắt AI vào nhóm Zalo, mỗi brand một tin (từ danh sách tính năng; chưa làm rõ).
+- F-09: mỗi sáng 08:30 tự gửi tóm tắt AI vào nhóm Zalo, mỗi brand một tin. Chuyên gia: tóm tắt làm đơn giản thôi, vì mọi người tự mở dashboard xem được chi tiết.
 - Cảnh báo Đỏ/Vàng báo cho người xử lý qua đâu: Chưa có.
 
 ## 8. Liên quan tới vùng khác
@@ -270,4 +275,5 @@ Chỉ số trong bảng: doanh số, số đơn, khách vào, người mua, lư�
 - [ ] Giai đoạn sau: các bước xử lý, xác nhận cụ thể; quá hạn thì báo ai.
 - [x] TikTok Shop có báo cáo tương tự không? → Có, dùng bộ quy tắc chung; tách chỉ số riêng (QT-14).
 - [ ] Phiên bản ngưỡng: mỗi lần đổi ngưỡng có tạo phiên bản mới, ghi ngày hiệu lực không (QT-16)?
-- [ ] Ai mở dashboard đầu tiên mỗi sáng; báo cáo có gửi đi đâu (Zalo, DingTalk) không.
+- [x] Báo cáo có gửi đi đâu không? → Tóm tắt AI gửi Zalo (F-09), làm đơn giản; chi tiết xem trên dashboard.
+- [ ] Target tháng đặt theo brand hay theo từng shop; tính bằng GMV hay NMV (QT-19)?
