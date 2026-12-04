@@ -39,6 +39,13 @@ Sau khi trả lời: cập nhật tài liệu vùng liên quan, rồi chuyển c
 - Câu hỏi: "Video team" là một nhóm trong phòng nào (Nội dung, Thiết kế, Marketing…) hay là phòng riêng?
 - Trả lời:
 
+### OQ-006: Team Booking KOL/KOC và Trưởng Affiliate thuộc phòng nào?
+- Vùng: Tổ chức, Dashboard & báo cáo
+- Người hỏi: agent (phỏng vấn) — 2026-12-04
+- Ngữ cảnh: chuyên gia cho biết có Trưởng Affiliate riêng, thuộc team Booking KOL/KOC. Danh sách 10 phòng ban trong `overview.md` chưa có team này.
+- Câu hỏi: Team Booking KOL/KOC nằm trong phòng nào (ví dụ Marketing)? Trưởng Affiliate có ngang trưởng bộ phận không?
+- Trả lời:
+
 ## Đã trả lời
 
 ### OQ-002: Cơ chế duyệt có dùng chung không?

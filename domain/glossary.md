@@ -33,6 +33,8 @@ Mỗi khái niệm chỉ có **một** tên trong code. Agent và dev phải dù
 | Thiệt hại ước tính/ngày | `estimatedImpactPerDay` | Tiền ước mất mỗi ngày do một vấn đề; dùng xếp thứ tự việc | Anker R3: 60,3 triệu/ngày | | Dashboard & báo cáo | Nháp |
 | GMV Max | `gmvMax` | Hình thức quảng cáo của TikTok Shop, gồm cả quảng cáo sản phẩm (product ad) và quảng cáo video (video ad). Shopee không có quảng cáo video | Chưa có | Quảng cáo Shopee | Dữ liệu sàn, Dashboard & báo cáo | Nháp |
 | Người phụ trách shop | `shopOwner` | Nhân viên Vận hành phụ trách brand/shop đó; người xử lý phần lớn cảnh báo | Chưa có | Người phụ trách kênh | Dashboard & báo cáo | Nháp |
+| Trưởng Affiliate | `AffiliateHead` | Người phụ trách kênh Affiliate, thuộc team Booking KOL/KOC; xử lý cảnh báo GMV Affiliate | Chưa có | Trưởng phòng Video, Trưởng phòng Live | Tổ chức, Dashboard & báo cáo | Nháp |
+| Team Booking KOL/KOC | `KolBookingTeam` | Nhóm làm việc với KOL/KOC (người có ảnh hưởng) bán hàng qua Affiliate. Thuộc phòng nào: Chưa có | Chưa có | | Tổ chức | Nháp |
 
 ## Thuật ngữ cần chuyên gia định nghĩa
 

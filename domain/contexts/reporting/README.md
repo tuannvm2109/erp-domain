@@ -156,7 +156,7 @@ Chuyển mức: Vàng lặp 2 ngày liền thì lên Đỏ (QT-07). Trạng thá
 
     Cảnh báo trên chỉ số liên quan thành "Cần kiểm tra"; shop vẫn tính là hợp lệ.
   - **Không có dữ liệu (NO_DATA):** mọi chỉ số = 0 ở ngày báo cáo và 7 ngày trước → không có trang riêng, không cảnh báo (shop không bán là bình thường).
-  - Shop INCOMPLETE, STALE, có bất thường: thêm một cảnh báo DATA (loại Sự cố) gửi người phụ trách dữ liệu, hạn 12:00.
+  - Shop INCOMPLETE, STALE, có bất thường: thêm một cảnh báo DATA (loại Sự cố), hạn 12:00. Mọi số liệu đáng ngờ đưa hết lên dashboard chung, không gửi riêng cho ai (chuyên gia chốt).
 - **Ví dụ:** báo cáo 01/12: "Shop hợp lệ 8/8"; "Không có dữ liệu: 1hora, QCY, TCL, dahua".
 - **Liên quan:** vùng Dữ liệu sàn, QT-02, QT-03 (lỗi đồng bộ).
 
@@ -187,9 +187,10 @@ Chuyển mức: Vàng lặp 2 ngày liền thì lên Đỏ (QT-07). Trạng thá
 - **Thì:** người xử lý là trưởng phòng phụ trách kênh đó; CC nhân viên Vận hành phụ trách shop đó.
   - Live → Trưởng phòng Live (phòng Phát trực tiếp).
   - Video → Trưởng phòng Video.
-  - Affiliate → người phụ trách Affiliate (chuyên gia nói "tương tự").
+  - Affiliate → Trưởng Affiliate (thuộc team Booking KOL/KOC).
+  - Các kênh, yếu tố khác (ví dụ giỏ hàng sản phẩm) → nhân viên Vận hành của shop.
 - **Ví dụ (giả định):** GMV Live MTD của shop Sharp giảm 35% so với tháng trước (≤ -30%) → cảnh báo Vàng R8 gửi Trưởng phòng Live, CC nhân viên Vận hành phụ trách Sharp.
-- **Chưa rõ:** Affiliate thuộc phòng nào, ai là trưởng.
+- **Chưa rõ:** team Booking KOL/KOC thuộc phòng nào.
 
 ## 6. Vai trò và quyền
 Ai cũng xem được báo cáo bán hàng của mọi brand (vùng Tổ chức, QT-04). Người xử lý cảnh báo: xem QT-05. Còn lại: Chưa có.
@@ -243,8 +244,9 @@ Chỉ số trong bảng: doanh số, số đơn, khách vào, người mua, lư�
 - [ ] R6: ngưỡng 92% dùng làm gì, khi bảng ngưỡng ghi R6 không có mức Đỏ?
 - [x] "Người phụ trách shop" là ai? → Nhân viên Vận hành phụ trách brand đó.
 - [x] "Người phụ trách kênh" là ai? → Trưởng phòng của kênh, CC nhân viên Vận hành của shop (QT-15).
-- [ ] "Người phụ trách dữ liệu" (cảnh báo DATA) là ai?
-- [ ] Kênh Affiliate do phòng nào / ai phụ trách? Kênh "giỏ hàng sản phẩm" có người phụ trách kênh không?
+- [x] "Người phụ trách dữ liệu" (cảnh báo DATA) là ai? → Không gửi riêng; số liệu đáng ngờ đưa hết lên dashboard chung (QT-11).
+- [x] Kênh Affiliate do ai phụ trách? → Trưởng Affiliate, team Booking KOL/KOC. Yếu tố khác → nhân viên Vận hành (QT-15).
+- [ ] Team Booking KOL/KOC thuộc phòng nào?
 - [ ] Ai được sửa bộ ngưỡng cảnh báo?
 - [ ] F-07 ghi "so với hôm qua", nhưng báo cáo mẫu so với cùng ngày tháng trước và trung vị cùng thứ. Có cần thêm so với hôm qua không?
 - [ ] Cảnh báo có cần trạng thái xử lý (đã nhận, đã xử lý, quá hạn) không?
