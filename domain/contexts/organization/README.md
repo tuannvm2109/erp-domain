@@ -115,6 +115,11 @@ Khi có hệ thống mới, ai làm gì với người mới (chuyên gia xác n
 - **Ví dụ:** một nhân viên Marketing viết bài, gửi duyệt nhưng trưởng phòng chưa duyệt: người viết vẫn sửa được. Khi trưởng phòng đã duyệt thì người viết không sửa được nữa. Nhân viên đó cũng không sửa được bài của đồng nghiệp.
 - **Ngoại lệ:** Chưa có. Bị trả về thì xem QT-03 vùng Duyệt dùng chung.
 
+### QT-09: Nhân viên cũ quay lại làm thì mở lại tài khoản cũ
+- **Khi:** người đã nghỉ việc (tài khoản bị khoá, QT-02) quay lại làm.
+- **Thì:** phòng Nhân sự mở lại tài khoản cũ, không tạo tài khoản mới. Lịch sử công việc cũ vẫn giữ và người đó xem được. Quyền cấp lại từ đầu như người mới (QT-01) (agent đề xuất, chuyên gia đồng ý 2026-12-04).
+- **Ví dụ (giả định):** nhân viên A phòng Vận hành nghỉ tháng 03, quay lại tháng 09 vào phòng Marketing. Nhân sự mở lại tài khoản A; A thấy lại các việc cũ đã làm, nhưng ban đầu chỉ xem được bảng tin cho tới khi quản lý Marketing cấp quyền.
+
 ## 6. Vai trò và quyền
 | Vai trò | Được làm gì | Không được làm gì |
 |---|---|---|
@@ -160,4 +165,4 @@ Chỉ quản lý trở lên và phòng Nhân sự được xem:
 - [ ] QT-06: "người liên quan" và "quản lý" gồm ai.
 - [ ] QT-07: "dữ liệu đồng bộ quan trọng" gồm những gì.
 - [x] Ai sửa thông tin nhân viên? → Chỉ phòng Nhân sự (mục 3).
-- [ ] Nhân viên nghỉ rồi quay lại làm thì mở lại tài khoản cũ không?
+- [x] Nhân viên nghỉ rồi quay lại làm thì mở lại tài khoản cũ không? → Mở lại tài khoản cũ, quyền cấp lại từ đầu (QT-09).

@@ -3,7 +3,7 @@
 ## Tiến độ
 - Giai đoạn hiện tại: **3. Làm rõ từng tính năng**
 - Tính năng đang làm rõ: đã đi hết 16 vùng (tất cả Nháp). Câu hỏi mở OQ-001 đến OQ-006 đã trả lời; OQ-007 (máy chủ) chờ dev đề xuất. Tiếp: mục 10 của từng vùng
-- Lần sau bắt đầu từ: mục 10 vùng Tổ chức (vùng Nền tảng xong, chỉ còn OQ-007 chờ dev): nhân viên nghỉ rồi quay lại làm thì mở lại tài khoản cũ hay tạo tài khoản mới?
+- Lần sau bắt đầu từ: mục 10 vùng Tổ chức (vùng Nền tảng xong, chỉ còn OQ-007 chờ dev): QT-03 chuyển phòng: 30 ngày giữ quyền cũ tính từ ngày nào, mỗi lần gia hạn thêm bao lâu?
 
 Các giai đoạn: 1. Bức tranh tổng thể → 2. Danh sách tính năng → 3. Làm rõ từng tính năng
 
