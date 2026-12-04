@@ -71,5 +71,5 @@ Chưa có
 ## 10. Câu hỏi chưa trả lời
 - [x] Danh sách tiêu chí KPI lớn đặt sẵn? → QT-03.
 - [x] Số thực tế lấy thế nào? → Tự động từ các vùng; tiêu chí khác trưởng nhóm nhập tay (QT-03).
-- [ ] Mục tiêu năm (F-17) có cần nhập riêng không, hay cộng từ các tháng?
+- [x] Mục tiêu năm (F-17) có cần nhập riêng không, hay cộng từ các tháng? → Không nhập riêng; hệ thống tự cộng từ 12 tháng (agent đề xuất, chuyên gia đồng ý 2026-12-04). Ví dụ (giả định): mục tiêu doanh số 12 tháng của Anker mỗi tháng 8 tỷ → mục tiêu năm 96 tỷ.
 - [x] KPI có ảnh hưởng lương thưởng không? → Tạm thời không (QT-02).

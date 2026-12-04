@@ -53,7 +53,7 @@ Chuyên gia muốn hệ thống không chỉ hiện chỉ số cơ bản sàn đ
 - **Ai tạo / sửa / xem / xoá:** hệ thống tự tạo. Còn lại: Chưa có.
 
 ### Bộ ngưỡng cảnh báo
-- **Là gì:** các ngưỡng Vàng/Đỏ của R1–R10. Có phiên bản, ghi ngày bắt đầu hiệu lực (bản hiện tại: từ 05/10/2026).
+- **Là gì:** các ngưỡng Vàng/Đỏ của R1–R10. Sửa đè, có lưu lịch sử ai sửa (QT-16). Báo cáo mẫu ghi "bản ngưỡng hiệu lực từ 05/10/2026".
 - **Ai được sửa ngưỡng:** chỉ Dev và Trưởng phòng Vận hành (QT-16).
 
 ## 4. Vòng đời / trạng thái
@@ -193,12 +193,11 @@ Chuyển mức: Vàng lặp 2 ngày liền thì lên Đỏ (QT-07). Trạng thá
 - Team Booking KOL/KOC là phòng riêng; Trưởng Affiliate chính là trưởng phòng Booking KOL/KOC. Không có phòng Affiliate riêng. Việc điều chỉnh tỷ lệ affiliate trên sàn do nhân viên Vận hành quyết định (2026-12-04).
 
 ### QT-16: Chỉ Dev và Trưởng phòng Vận hành được sửa ngưỡng cảnh báo
-- **Thì:** chỉ Dev và Trưởng phòng Vận hành được đổi các ngưỡng Vàng/Đỏ của R1–R10. Mỗi lần đổi tạo phiên bản ngưỡng mới, ghi ngày hiệu lực.
-- **Ví dụ (giả định):** Trưởng phòng Vận hành đổi ngưỡng Vàng của R1 từ -20% thành -15%, hiệu lực từ 10/12/2026. Trưởng phòng Marketing không đổi được.
-- **Chưa rõ:** việc "mỗi lần đổi tạo phiên bản mới" là theo báo cáo mẫu (ghi "bản ngưỡng hiệu lực từ 05/10/2026"); chưa hỏi lại chuyên gia.
+- **Thì:** chỉ Dev và Trưởng phòng Vận hành được đổi các ngưỡng Vàng/Đỏ của R1–R10. Sửa đè lên mức cũ, không làm nhiều phiên bản; hệ thống ghi lại ai sửa, lúc nào, từ mức nào sang mức nào (agent đề xuất, chuyên gia đồng ý 2026-12-04).
+- **Ví dụ (giả định):** Trưởng phòng Vận hành đổi ngưỡng Vàng của R1 từ -20% thành -15%, hiệu lực từ 10/12/2026. Trưởng phòng Marketing không đổi được. Lịch sử ghi: "Trưởng phòng Vận hành, R1 Vàng -20% → -15%, 10/12/2026".
 
 ### QT-17: Giai đoạn đầu chỉ hiện cảnh báo, chưa theo dõi xử lý
-- **Thì:** giai đoạn đầu hệ thống chỉ hiện cảnh báo. Các bước nhận, xử lý, xác nhận đã xử lý làm ở giai đoạn sau.
+- **Thì:** giai đoạn đầu hệ thống chỉ hiện cảnh báo. Các bước nhận, xử lý, xác nhận đã xử lý, quá hạn báo ai: để giai đoạn sau (agent đề xuất, chuyên gia đồng ý 2026-12-04).
 - **Ví dụ:** ngày 01/12 Anker có cảnh báo Vàng R3. Giai đoạn đầu: nhân viên Vận hành thấy cảnh báo trên dashboard, không phải bấm gì. Giai đoạn sau: nhân viên bấm "đã nhận", làm xong ghi lại việc đã làm.
 
 ### QT-18: Dự báo doanh số tháng: cách đơn giản trước
@@ -214,7 +213,8 @@ Chuyển mức: Vàng lặp 2 ngày liền thì lên Đỏ (QT-07). Trạng thá
 - **Ví dụ (giả định):** cuối tháng 11 họp chốt target tháng 12 của Anker là 8 tỷ. Trưởng phòng Vận hành nhập 8 tỷ. Ngày 10/12 MTD Anker 2,4 tỷ → dashboard hiện đạt 30% target.
 - **Đặt theo:** cả brand và từng shop; mỗi target có cả GMV và NMV.
 - **Ví dụ (giả định, tiếp):** target tháng 12: Anker 8 tỷ GMV / 6,5 tỷ NMV; shop Anker Shopee 6 tỷ GMV / 4,9 tỷ NMV; shop Anker TikTok 2 tỷ GMV / 1,6 tỷ NMV.
-- **Chưa rõ:** target brand có bắt buộc bằng tổng target các shop không; ai khác được nhập/sửa target.
+- **Target brand và target shop:** không bắt buộc target brand bằng tổng target các shop; hệ thống hiện phần chênh lệch để tham khảo (agent đề xuất, chuyên gia đồng ý 2026-12-04). Ví dụ (giả định): Anker 8 tỷ, tổng 2 shop 7,5 tỷ → hiện "chênh 0,5 tỷ".
+- **Chưa rõ:** ai khác được nhập/sửa target.
 
 ### QT-20: "Hiểu shop mỗi ngày" là trang riêng từng shop
 - **Thì:** màn hình "Hiểu shop mỗi ngày" (F-04) là trang riêng của từng shop, như trang shop trong báo cáo mẫu (cảnh báo, bảng chỉ số, vì sao doanh số thay đổi, việc cần làm). Trang xem được:
@@ -290,9 +290,9 @@ Chỉ số trong bảng: doanh số, số đơn, khách vào, người mua, lư�
 - [x] Ai được sửa bộ ngưỡng cảnh báo? → Dev và Trưởng phòng Vận hành (QT-16).
 - [x] F-07 ghi "so với hôm qua", nhưng báo cáo mẫu so với cùng ngày tháng trước và trung vị cùng thứ. Có cần thêm so với hôm qua không? → Có, thêm (QT-01).
 - [x] Cảnh báo có cần trạng thái xử lý không? → Có, nhưng giai đoạn sau; giai đoạn đầu chỉ bật cảnh báo (QT-17).
-- [ ] Giai đoạn sau: các bước xử lý, xác nhận cụ thể; quá hạn thì báo ai.
+- [ ] Giai đoạn sau: các bước xử lý, xác nhận cụ thể; quá hạn thì báo ai. → Để giai đoạn sau (QT-17).
 - [x] TikTok Shop có báo cáo tương tự không? → Có, dùng bộ quy tắc chung; tách chỉ số riêng (QT-14).
-- [ ] Phiên bản ngưỡng: mỗi lần đổi ngưỡng có tạo phiên bản mới, ghi ngày hiệu lực không (QT-16)?
+- [x] Phiên bản ngưỡng: mỗi lần đổi ngưỡng có tạo phiên bản mới, ghi ngày hiệu lực không (QT-16)? → Không; sửa đè, lưu lịch sử ai sửa.
 - [x] Báo cáo có gửi đi đâu không? → Tóm tắt AI gửi Zalo (F-09), làm đơn giản; chi tiết xem trên dashboard.
 - [x] Target tháng đặt theo brand hay shop, GMV hay NMV? → Cả brand và shop, cả GMV và NMV (QT-19).
-- [ ] Target brand có bắt buộc bằng tổng target các shop không?
+- [x] Target brand có bắt buộc bằng tổng target các shop không? → Không; hiện chênh lệch (QT-19).

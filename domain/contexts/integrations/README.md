@@ -54,4 +54,4 @@ Gửi file lên DingTalk lỗi: báo người phụ trách triển khai (QT-02).
 Chưa có.
 
 ## 10. Câu hỏi chưa trả lời
-- [ ] Hệ thống mới cần có những mẫu phân tích nào để thay mẫu trên Lark dùng trong buổi họp?
+- [ ] Hệ thống mới cần có những mẫu phân tích nào để thay mẫu trên Lark dùng trong buổi họp? → Để sau; trước mắt dùng dashboard báo cáo bán hàng (agent đề xuất, chuyên gia đồng ý 2026-12-04).

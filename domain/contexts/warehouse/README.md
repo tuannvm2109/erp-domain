@@ -41,5 +41,5 @@ Chưa có.
 Báo cáo tồn kho (xem vùng Dashboard & báo cáo).
 
 ## 10. Câu hỏi chưa trả lời
-- [ ] Phiếu nhập/xuất, đơn mua hàng, trả hàng: làm trên phần mềm Seven Seas hay trên hệ thống mới? (bổ sung sau)
-- [ ] Những hạng mục nào Supply Chain đang làm bằng Excel offline, có cần đưa vào hệ thống không?
+- [x] Phiếu nhập/xuất, đơn mua hàng, trả hàng: làm trên phần mềm Seven Seas hay trên hệ thống mới? (bổ sung sau) → Giai đoạn đầu vẫn làm trên Seven Seas; hệ thống mới chỉ lấy số tồn kho để làm báo cáo (QT-01) (agent đề xuất, chuyên gia đồng ý 2026-12-04).
+- [ ] Những hạng mục nào Supply Chain đang làm bằng Excel offline, có cần đưa vào hệ thống không? → Để sau, khi hỏi kỹ team Supply Chain (agent đề xuất, chuyên gia đồng ý 2026-12-04).

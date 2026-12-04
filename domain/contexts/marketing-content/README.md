@@ -41,7 +41,7 @@ Sau Hoàn thành: người gửi brief tự đăng hoặc chạy ads.
 
 ## 5. Quy tắc nghiệp vụ
 ### QT-01: Phòng nào cần ấn phẩm thì gửi brief cho team Video
-- **Thì:** phòng cần ấn phẩm truyền thông gửi brief (yêu cầu) cho team Video. Team Video lên ý tưởng cho yêu cầu đó rồi làm. Các phòng gửi brief chéo cho nhau được.
+- **Thì:** phòng cần ấn phẩm truyền thông gửi brief (yêu cầu) cho team Video. Team Video lên ý tưởng cho yêu cầu đó rồi làm. Các phòng gửi brief chéo cho nhau được. Team Thiết kế nhận brief (banner, ảnh) theo cùng quy trình (agent đề xuất, chuyên gia đồng ý 2026-12-04). Ví dụ (giả định): phòng Vận hành gửi brief banner Anker Sale 12.12 cho team Thiết kế; Thiết kế lên ý tưởng, người gửi đồng ý, rồi làm.
 - **Ví dụ (giả định):** nhân viên Vận hành phụ trách Anker cần video sạc nhanh cho Sale 12.12 → gửi brief cho team Video; team Video lên ý tưởng, quay, dựng.
 - **Chưa rõ:** ngoài team Video, còn phòng nào nhận brief (ví dụ Thiết kế nhận brief banner)?
 
@@ -92,5 +92,5 @@ Chưa có
 - [x] Brief có phải là "order media" không? → Đúng.
 - [x] Brief cần ghi những thông tin gì? → Một đoạn chữ đơn giản: brand, loại ấn phẩm, ý tưởng, mục đích, hạn cần.
 - [x] Các bước sau khi gửi brief? → Mục 4 (agent đề xuất, chuyên gia đồng ý).
-- [ ] Thiết kế có nhận brief (banner, ảnh) theo cùng quy trình không?
-- [ ] Viết/đăng bài fanpage (không qua brief) có quy trình riêng không?
+- [x] Thiết kế có nhận brief (banner, ảnh) theo cùng quy trình không? → Có, cùng quy trình như team Video (agent đề xuất, chuyên gia đồng ý 2026-12-04).
+- [x] Viết/đăng bài fanpage (không qua brief) có quy trình riêng không? → Không; giao như việc thường (vùng Công việc), bài viết đi duyệt như bài khác (vùng Duyệt) (agent đề xuất, chuyên gia đồng ý 2026-12-04).
