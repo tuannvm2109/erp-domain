@@ -109,7 +109,7 @@ Chuyển mức: Vàng lặp 2 ngày liền thì lên Đỏ (QT-07). Trạng thá
   - Havit R6: % GMV từ quảng cáo MTD 98,70% (≥ 85%) → Vàng.
   - Tecno R6: 86,01% (≥ 85%) → Vàng.
 - **Gộp:** R1 và R2 cùng xảy ra thì gộp thành "Doanh số và số đơn giảm", lấy mức cao hơn; nhật ký vẫn giữ cả hai mã. Mỗi shop một thẻ cảnh báo, liệt kê mọi lý do.
-- **Chưa rõ:** ô cảnh báo R6 ghi "ngưỡng 85% / 92%", nhưng bảng ngưỡng ghi R6 không có mức Đỏ. 92% dùng để làm gì?
+- **Ghi chú:** ô cảnh báo R6 ghi "ngưỡng 85% / 92%". Chuyên gia: các ngưỡng này tuỳ chỉnh được (QT-16), không cần đi sâu.
 
 ### QT-06: Shop nhỏ chỉ để tham khảo
 - **Khi:** shop bán dưới 10 triệu/ngày (ngưỡng nhỏ).
@@ -201,6 +201,14 @@ Chuyển mức: Vàng lặp 2 ngày liền thì lên Đỏ (QT-07). Trạng thá
 - **Thì:** giai đoạn đầu hệ thống chỉ hiện cảnh báo. Các bước nhận, xử lý, xác nhận đã xử lý làm ở giai đoạn sau.
 - **Ví dụ:** ngày 01/12 Anker có cảnh báo Vàng R3. Giai đoạn đầu: nhân viên Vận hành thấy cảnh báo trên dashboard, không phải bấm gì. Giai đoạn sau: nhân viên bấm "đã nhận", làm xong ghi lại việc đã làm.
 
+### QT-18: Dự báo doanh số tháng: cách đơn giản trước
+- **Thì:** giai đoạn đầu dự báo doanh số cả tháng bằng 1–2 cách đơn giản, có cơ sở khoa học. Ví dụ:
+  - tăng tuyến tính: kéo dài xu hướng các ngày đã qua tới hết tháng;
+  - trung bình: doanh số trung bình/ngày đã qua nhân số ngày của tháng.
+- **Ví dụ (giả định):** ngày 10/12 shop X có MTD 300 triệu. Theo cách trung bình: 300 / 10 × 31 = 930 triệu cho cả tháng 12.
+- **Sau này:** cắm trợ lý AI vào kho dữ liệu của ERP để phân tích, dự báo nâng cao. Vì vậy cần tính năng cơ bản làm khoa học, dữ liệu gọn gàng trước.
+- **Chưa rõ:** dùng cách nào làm số chính trên dashboard; có hiện cả hai cách không.
+
 ## 6. Vai trò và quyền
 Ai cũng xem được báo cáo bán hàng của mọi brand (vùng Tổ chức, QT-04). Người xử lý cảnh báo: xem QT-05, QT-15. Sửa ngưỡng cảnh báo: Dev và Trưởng phòng Vận hành (QT-16). Còn lại: Chưa có.
 
@@ -249,8 +257,8 @@ Chỉ số trong bảng: doanh số, số đơn, khách vào, người mua, lư�
 
 ## 10. Câu hỏi chưa trả lời
 - [x] Công thức NMV là gì? → Số tiền thực nhận trên mỗi đơn, sau khi trừ mọi chi phí (QT-13). Còn chưa rõ các khoản trừ.
-- [ ] Dự báo doanh số tháng tính thế nào? (Ngày 01/12: 53,53 tỷ, "tăng 11,3% so với tháng trước", trùng với mức tăng doanh số ngày.)
-- [ ] R6: ngưỡng 92% dùng làm gì, khi bảng ngưỡng ghi R6 không có mức Đỏ?
+- [x] Dự báo doanh số tháng tính thế nào? → 1–2 cách đơn giản trước (QT-18).
+- [x] R6: ngưỡng 92% dùng làm gì? → Ngưỡng tuỳ chỉnh được, không cần đi sâu.
 - [x] "Người phụ trách shop" là ai? → Nhân viên Vận hành phụ trách brand đó.
 - [x] "Người phụ trách kênh" là ai? → Trưởng phòng của kênh, CC nhân viên Vận hành của shop (QT-15).
 - [x] "Người phụ trách dữ liệu" (cảnh báo DATA) là ai? → Không gửi riêng; số liệu đáng ngờ đưa hết lên dashboard chung (QT-11).
@@ -261,4 +269,5 @@ Chỉ số trong bảng: doanh số, số đơn, khách vào, người mua, lư�
 - [x] Cảnh báo có cần trạng thái xử lý không? → Có, nhưng giai đoạn sau; giai đoạn đầu chỉ bật cảnh báo (QT-17).
 - [ ] Giai đoạn sau: các bước xử lý, xác nhận cụ thể; quá hạn thì báo ai.
 - [x] TikTok Shop có báo cáo tương tự không? → Có, dùng bộ quy tắc chung; tách chỉ số riêng (QT-14).
+- [ ] Phiên bản ngưỡng: mỗi lần đổi ngưỡng có tạo phiên bản mới, ghi ngày hiệu lực không (QT-16)?
 - [ ] Ai mở dashboard đầu tiên mỗi sáng; báo cáo có gửi đi đâu (Zalo, DingTalk) không.
