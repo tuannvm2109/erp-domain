@@ -50,8 +50,8 @@ Chưa có.
 
 ### QT-06: Ai được thêm/sửa mật khẩu shop
 - **Khi:** cần thêm hoặc đổi mật khẩu một shop trong kho mật khẩu.
-- **Thì:** nhân viên Vận hành phụ trách shop đó và trưởng phòng Vận hành được thêm/sửa. Đổi xong có báo ai không: Chưa có.
-- **Ví dụ (giả định):** nhân viên A phụ trách shop Shopee brand X đổi mật khẩu shop đó được; nhân viên B (brand Y) thì không. Trưởng phòng Vận hành đổi được cả hai.
+- **Thì:** nhân viên Vận hành phụ trách shop đó và trưởng phòng Vận hành được thêm/sửa. Đổi xong, hệ thống báo cho những người đang xem được mật khẩu shop đó (nhân viên phụ trách, trưởng phòng, Ban giám đốc) (agent đề xuất, chuyên gia đồng ý 2026-12-04).
+- **Ví dụ (giả định):** nhân viên A phụ trách shop Shopee brand X đổi mật khẩu shop đó được; nhân viên B (brand Y) thì không. Trưởng phòng Vận hành đổi được cả hai. Ngày 04/12 A đổi mật khẩu shop Shopee brand X: A, trưởng phòng Vận hành và Ban giám đốc nhận báo.
 
 ## 6. Vai trò và quyền
 | Vai trò | Được làm gì | Không được làm gì |
@@ -64,6 +64,7 @@ Chưa có.
 ## 7. Thông báo
 Báo ngưỡng chi tiêu AI ở 80%, 90%, 95%, 100% (QT-01), gửi Ban giám đốc.
 Sao lưu lỗi: báo người phụ trách triển khai (QT-04).
+Đổi mật khẩu shop: báo những người xem được mật khẩu shop đó (QT-06).
 
 ## 8. Liên quan tới vùng khác
 | Vùng khác | Liên quan thế nào | Ví dụ |
@@ -79,4 +80,4 @@ Chưa có.
 - [ ] Mặc định ai có quyền AI chuyên nghiệp?
 - [ ] Server riêng: thuê hay tự đặt tại công ty? → Chuyên gia chưa quyết, chuyển dev đề xuất (OQ-007).
 - [x] Ai được thêm/sửa mật khẩu shop trong kho? → Nhân viên Vận hành phụ trách shop và trưởng phòng (QT-06).
-- [ ] Đổi mật khẩu shop thì có cần báo ai không?
+- [x] Đổi mật khẩu shop thì có cần báo ai không? → Báo những người xem được mật khẩu shop đó (QT-06).
