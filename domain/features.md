@@ -3,7 +3,7 @@
 ## Tiến độ
 - Giai đoạn hiện tại: **3. Làm rõ từng tính năng**
 - Tính năng đang làm rõ: vùng 10 Nhân sự & đào tạo (`hr`: F-18), bước 2–4
-- Lần sau bắt đầu từ: Vùng Nhân sự: xác nhận mẫu hồ sơ ứng viên đề xuất; đào tạo có cần không; rồi vùng 11 Thu chi
+- Lần sau bắt đầu từ: Vùng Nhân sự: đào tạo (khoá học bắt buộc cho nhân viên mới…) có cần không, hay để sau; rồi vùng 11 Thu chi
 
 Các giai đoạn: 1. Bức tranh tổng thể → 2. Danh sách tính năng → 3. Làm rõ từng tính năng
 

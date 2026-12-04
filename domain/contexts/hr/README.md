@@ -23,7 +23,7 @@ Hiện tại (theo lời chuyên gia): công ty chấm công trên DingTalk.
 - **Ai xem:** Nhân sự xem tất cả; nhân viên xem của mình; quản lý xem nhóm mình.
 - **Chốt:** cuối tháng Nhân sự chốt và xuất ra để tính lương. Lương vẫn tính ngoài hệ thống.
 
-### Hồ sơ ứng viên (đề xuất, chờ chuyên gia xác nhận)
+### Hồ sơ ứng viên (agent đề xuất, chuyên gia đồng ý 2026-12-04)
 - **Là gì:** lưu hồ sơ từng người tham gia tuyển dụng. Chỉ cần đơn giản.
 - **Thông tin cần lưu (đề xuất):** họ tên, vị trí ứng tuyển, số điện thoại, email, link CV (Google Drive), ngày phỏng vấn, kết quả (Đang xét / Đạt / Không đạt), ghi chú.
 - **Ai tạo, xem (đề xuất):** Nhân sự tạo; Nhân sự và trưởng phòng cần tuyển xem.
