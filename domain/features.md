@@ -3,7 +3,7 @@
 ## Tiến độ
 - Giai đoạn hiện tại: **3. Làm rõ từng tính năng**
 - Tính năng đang làm rõ: vùng 4 Dashboard & báo cáo (`reporting`: F-04 đến F-09, F-34); vùng 3 Dữ liệu sàn đã tóm tắt, chờ chuyên gia xác nhận
-- Lần sau bắt đầu từ: Vùng Dashboard & báo cáo: ai được sửa ngưỡng cảnh báo; cảnh báo có cần trạng thái xử lý không; rồi dự báo tháng, ngưỡng 92% R6 (mục 10 của `contexts/reporting/README.md`)
+- Lần sau bắt đầu từ: Vùng Dashboard & báo cáo: dự báo doanh số tháng tính thế nào; ngưỡng 92% của R6; ai mở dashboard đầu tiên, báo cáo gửi đi đâu (Zalo 08:30, F-09)
 
 Các giai đoạn: 1. Bức tranh tổng thể → 2. Danh sách tính năng → 3. Làm rõ từng tính năng
 

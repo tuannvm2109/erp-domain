@@ -54,7 +54,7 @@ Chuyên gia muốn hệ thống không chỉ hiện chỉ số cơ bản sàn đ
 
 ### Bộ ngưỡng cảnh báo
 - **Là gì:** các ngưỡng Vàng/Đỏ của R1–R10. Có phiên bản, ghi ngày bắt đầu hiệu lực (bản hiện tại: từ 05/10/2026).
-- **Ai được sửa ngưỡng:** Chưa có.
+- **Ai được sửa ngưỡng:** chỉ Dev và Trưởng phòng Vận hành (QT-16).
 
 ## 4. Vòng đời / trạng thái
 ### Mức cảnh báo
@@ -65,7 +65,7 @@ Chuyên gia muốn hệ thống không chỉ hiện chỉ số cơ bản sàn đ
 - **Thiếu dữ liệu** (○), **Lỗi dữ liệu** (◇).
 - **Tham khảo** (Info): dưới ngưỡng nhỏ, hoặc dữ liệu cũ; không tô màu.
 
-Chuyển mức: Vàng lặp 2 ngày liền thì lên Đỏ (QT-07). Trạng thái xử lý của cảnh báo (đã nhận, đã xử lý, quá hạn…): Chưa có.
+Chuyển mức: Vàng lặp 2 ngày liền thì lên Đỏ (QT-07). Trạng thái xử lý của cảnh báo (đã nhận, đã xử lý, xác nhận): có cần, nhưng làm ở giai đoạn sau (QT-17). Giai đoạn đầu chỉ hiện cảnh báo.
 
 ## 5. Quy tắc nghiệp vụ
 ### QT-01: Các kỳ so sánh trong bảng số liệu
@@ -192,8 +192,17 @@ Chuyển mức: Vàng lặp 2 ngày liền thì lên Đỏ (QT-07). Trạng thá
 - **Ví dụ (giả định):** GMV Live MTD của shop Sharp giảm 35% so với tháng trước (≤ -30%) → cảnh báo Vàng R8 gửi Trưởng phòng Live, CC nhân viên Vận hành phụ trách Sharp.
 - **Chưa rõ:** team Booking KOL/KOC thuộc phòng nào.
 
+### QT-16: Chỉ Dev và Trưởng phòng Vận hành được sửa ngưỡng cảnh báo
+- **Thì:** chỉ Dev và Trưởng phòng Vận hành được đổi các ngưỡng Vàng/Đỏ của R1–R10. Mỗi lần đổi tạo phiên bản ngưỡng mới, ghi ngày hiệu lực.
+- **Ví dụ (giả định):** Trưởng phòng Vận hành đổi ngưỡng Vàng của R1 từ -20% thành -15%, hiệu lực từ 10/12/2026. Trưởng phòng Marketing không đổi được.
+- **Chưa rõ:** việc "mỗi lần đổi tạo phiên bản mới" là theo báo cáo mẫu (ghi "bản ngưỡng hiệu lực từ 05/10/2026"); chưa hỏi lại chuyên gia.
+
+### QT-17: Giai đoạn đầu chỉ hiện cảnh báo, chưa theo dõi xử lý
+- **Thì:** giai đoạn đầu hệ thống chỉ hiện cảnh báo. Các bước nhận, xử lý, xác nhận đã xử lý làm ở giai đoạn sau.
+- **Ví dụ:** ngày 01/12 Anker có cảnh báo Vàng R3. Giai đoạn đầu: nhân viên Vận hành thấy cảnh báo trên dashboard, không phải bấm gì. Giai đoạn sau: nhân viên bấm "đã nhận", làm xong ghi lại việc đã làm.
+
 ## 6. Vai trò và quyền
-Ai cũng xem được báo cáo bán hàng của mọi brand (vùng Tổ chức, QT-04). Người xử lý cảnh báo: xem QT-05. Còn lại: Chưa có.
+Ai cũng xem được báo cáo bán hàng của mọi brand (vùng Tổ chức, QT-04). Người xử lý cảnh báo: xem QT-05, QT-15. Sửa ngưỡng cảnh báo: Dev và Trưởng phòng Vận hành (QT-16). Còn lại: Chưa có.
 
 ## 7. Thông báo
 - Lỗi đồng bộ hiện trên dashboard hằng ngày (vùng Dữ liệu sàn, mục 7).
@@ -247,8 +256,9 @@ Chỉ số trong bảng: doanh số, số đơn, khách vào, người mua, lư�
 - [x] "Người phụ trách dữ liệu" (cảnh báo DATA) là ai? → Không gửi riêng; số liệu đáng ngờ đưa hết lên dashboard chung (QT-11).
 - [x] Kênh Affiliate do ai phụ trách? → Trưởng Affiliate, team Booking KOL/KOC. Yếu tố khác → nhân viên Vận hành (QT-15).
 - [ ] Team Booking KOL/KOC thuộc phòng nào?
-- [ ] Ai được sửa bộ ngưỡng cảnh báo?
+- [x] Ai được sửa bộ ngưỡng cảnh báo? → Dev và Trưởng phòng Vận hành (QT-16).
 - [ ] F-07 ghi "so với hôm qua", nhưng báo cáo mẫu so với cùng ngày tháng trước và trung vị cùng thứ. Có cần thêm so với hôm qua không?
-- [ ] Cảnh báo có cần trạng thái xử lý (đã nhận, đã xử lý, quá hạn) không?
+- [x] Cảnh báo có cần trạng thái xử lý không? → Có, nhưng giai đoạn sau; giai đoạn đầu chỉ bật cảnh báo (QT-17).
+- [ ] Giai đoạn sau: các bước xử lý, xác nhận cụ thể; quá hạn thì báo ai.
 - [x] TikTok Shop có báo cáo tương tự không? → Có, dùng bộ quy tắc chung; tách chỉ số riêng (QT-14).
 - [ ] Ai mở dashboard đầu tiên mỗi sáng; báo cáo có gửi đi đâu (Zalo, DingTalk) không.
