@@ -116,7 +116,7 @@ Về biểu mẫu: các loại xin chi phí đã có rất nhiều biểu mẫu 
 
 ## 10. Câu hỏi chưa trả lời
 - [ ] (Không bắt buộc) Quy trình duyệt hiện tại trên DingTalk: chuyên gia chọn làm quy trình cơ bản trước (QT-01, QT-02).
-- [ ] Đơn nghỉ phép: quản lý trực tiếp duyệt trước rồi tới Nhân sự, hay cả hai cùng duyệt, hay một trong hai là đủ?
+- [x] Đơn nghỉ phép: quản lý trực tiếp duyệt trước rồi tới Nhân sự, hay cả hai cùng duyệt, hay một trong hai là đủ? → Quản lý trực tiếp trước rồi Nhân sự (đã chốt ở `contexts/hr/` QT-02).
 - [ ] Ai được cấp quyền tự duyệt cho nhân viên (bài viết, media, ads)?
 - [ ] Số liệu cụ thể cần xem về duyệt.
 - [ ] Các loại khác (đề nghị thanh toán, tạm ứng, kết quả công việc, phiếu kho…) ai duyệt?

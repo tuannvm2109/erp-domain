@@ -106,9 +106,9 @@ Khi có hệ thống mới, ai làm gì với người mới (chuyên gia xác n
   - Nhân viên thường chỉ sửa được thứ mình tạo, khi chưa được duyệt (QT-08).
   - Dữ liệu đồng bộ quan trọng (lấy tự động từ sàn và các nguồn bên ngoài) chỉ Dev và CEO sửa được. CEO sửa thì phải ghi lý do sửa; hệ thống lưu lại ai sửa gì, và báo cho Dev. Các thành viên Ban Giám đốc khác không sửa được.
   - Dữ liệu đồng bộ gồm **mọi số liệu hệ thống tự lấy về** từ sàn và nguồn bên ngoài (đơn hàng, doanh số, chi phí quảng cáo, tồn kho trên sàn, chỉ số video…) (chuyên gia chốt 2026-12-04).
-  - Trưởng phòng có thể được cấp quyền sửa một số loại dữ liệu đồng bộ, ví dụ chỉ số video. Ai cấp quyền, sửa có phải ghi lý do và báo Dev không: Chưa có.
+  - Trưởng phòng có thể được cấp quyền sửa một số loại dữ liệu đồng bộ, ví dụ chỉ số video. Chỉ CEO cấp quyền này. Trưởng phòng sửa thì giống CEO: phải ghi lý do; hệ thống lưu lại ai sửa gì và báo cho Dev (chuyên gia chốt 2026-12-04).
   - Ngoại lệ: khi đồng bộ bị lỗi, quản lý được nhập file Excel tải từ sàn để bù số liệu (xem `contexts/marketplace-data/README.md`, QT-02).
-- **Ví dụ:** trưởng phòng Marketing sửa được kế hoạch đăng bài của phòng Marketing nhưng không sửa được phiếu nhập kho của phòng Kho. Số đơn hàng đồng bộ từ Shopee bị sai: Dev sửa được; CEO sửa được, phải ghi lý do, hệ thống lưu lại và báo cho Dev; CFO không sửa được. Lượt xem video TikTok bị sai: trưởng phòng Video đã được cấp quyền sửa chỉ số video thì sửa được; trưởng phòng chưa được cấp thì không.
+- **Ví dụ:** trưởng phòng Marketing sửa được kế hoạch đăng bài của phòng Marketing nhưng không sửa được phiếu nhập kho của phòng Kho. Số đơn hàng đồng bộ từ Shopee bị sai: Dev sửa được; CEO sửa được, phải ghi lý do, hệ thống lưu lại và báo cho Dev; CFO không sửa được. Lượt xem video TikTok bị sai: trưởng phòng Video đã được CEO cấp quyền sửa chỉ số video thì sửa được, phải ghi lý do, Dev nhận báo; trưởng phòng chưa được cấp thì không.
 
 ### QT-08: Nhân viên chỉ sửa được thứ mình tạo, khi chưa duyệt
 - **Khi:** nhân viên muốn sửa một việc, bài viết, đơn…
@@ -138,7 +138,7 @@ Khi có hệ thống mới, ai làm gì với người mới (chuyên gia xác n
 ## 7. Thông báo
 | Khi nào | Ai nhận |
 |---|---|
-| CEO sửa dữ liệu đồng bộ (QT-07) | Dev |
+| CEO hoặc trưởng phòng được cấp quyền sửa dữ liệu đồng bộ (QT-07) | Dev |
 | Có người mới được tạo tài khoản | Phòng Nhân sự và quản lý |
 | Quyền cũ sắp hết hạn 30 ngày (QT-03) | Phòng Nhân sự và quản lý |
 | Tài khoản bị khoá (QT-02) | Phòng Nhân sự và quản lý |
@@ -166,6 +166,6 @@ Chỉ quản lý trở lên và phòng Nhân sự được xem:
 - [x] QT-03: tính 30 ngày từ ngày nào; mỗi lần gia hạn bao lâu. → Từ ngày Nhân sự đổi phòng trên hệ thống; mỗi lần gia hạn 15 ngày, do Nhân sự hoặc quản lý cũ.
 - [ ] QT-06: "người liên quan" và "quản lý" gồm ai. → Để sau, làm cùng phần kế toán (chuyên gia quyết 2026-12-04).
 - [x] QT-07: "dữ liệu đồng bộ quan trọng" gồm những gì. → Mọi số liệu tự lấy về; trưởng phòng có thể được cấp quyền sửa một số loại, ví dụ chỉ số video.
-- [ ] QT-07: ai cấp quyền sửa dữ liệu đồng bộ cho trưởng phòng; trưởng phòng sửa có phải ghi lý do, báo Dev không.
+- [x] QT-07: ai cấp quyền sửa dữ liệu đồng bộ cho trưởng phòng; trưởng phòng sửa có phải ghi lý do, báo Dev không. → Chỉ CEO cấp; sửa phải ghi lý do, báo Dev.
 - [x] Ai sửa thông tin nhân viên? → Chỉ phòng Nhân sự (mục 3).
 - [x] Nhân viên nghỉ rồi quay lại làm thì mở lại tài khoản cũ không? → Mở lại tài khoản cũ, quyền cấp lại từ đầu (QT-09).
