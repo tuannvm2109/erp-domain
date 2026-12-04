@@ -24,14 +24,6 @@ Sau khi trả lời: cập nhật tài liệu vùng liên quan, rồi chuyển c
 - Đề xuất của dev (2026-12-04, chi tiết `design/infrastructure.md`): **thuê máy chủ đám mây tại Việt Nam** (8 CPU, 16 GB RAM, khoảng 1–2,5 triệu đồng/tháng), sao lưu mỗi đêm sang một nơi khác. Lý do: không lo mất điện, mất mạng ở văn phòng; sếp và nhân viên ở xa vẫn vào được; không tốn tiền mua máy. Máy vẫn là máy riêng của Eroc, chỉ Eroc có quyền.
 - Trả lời:
 
-### OQ-013: Tên chiến dịch quảng cáo đặt theo quy ước nào?
-- Đã trả lời một phần (2026-12-04): đồng ý có quy ước; đang dùng `MẢNG_MỤCĐÍCH_SẢNPHẨM_YYMM`, tên quảng cáo = mã bài; kiểm tra cả quảng cáo Meta tự tạo; hướng tới tạo ads từ ERP. Còn hỏi: brand nằm ở đâu trong tên.
-- Vùng: Quảng cáo (QT-02)
-- Người hỏi: dev — 2026-12-04
-- Ngữ cảnh: Tài khoản quảng cáo dùng chung nhiều brand thì hệ thống nhận brand qua tên chiến dịch.
-- Câu hỏi: Dev đề xuất tên chiến dịch bắt đầu bằng mã brand và dấu gạch dưới, ví dụ `ANKER_Sale12.12`, `HAVIT_Tet`. Team ads dùng được quy ước này không? Hiện các tài khoản Facebook/Google có tách riêng theo brand không?
-- Trả lời:
-
 ### OQ-014: Số liệu bán B2B đang nằm ở đâu?
 - Vùng: Dashboard & báo cáo (QT-21)
 - Người hỏi: dev — 2026-12-04
@@ -40,6 +32,14 @@ Sau khi trả lời: cập nhật tài liệu vùng liên quan, rồi chuyển c
 - Trả lời:
 
 ## Đã trả lời
+
+### OQ-013: Tên chiến dịch quảng cáo đặt theo quy ước nào?
+- Đã trả lời một phần (2026-12-04): đồng ý có quy ước; đang dùng `MẢNG_MỤCĐÍCH_SẢNPHẨM_YYMM`, tên quảng cáo = mã bài; kiểm tra cả quảng cáo Meta tự tạo; hướng tới tạo ads từ ERP. Còn hỏi: brand nằm ở đâu trong tên.
+- Vùng: Quảng cáo (QT-02)
+- Người hỏi: dev — 2026-12-04
+- Ngữ cảnh: Tài khoản quảng cáo dùng chung nhiều brand thì hệ thống nhận brand qua tên chiến dịch.
+- Câu hỏi: Dev đề xuất tên chiến dịch bắt đầu bằng mã brand và dấu gạch dưới, ví dụ `ANKER_Sale12.12`, `HAVIT_Tet`. Team ads dùng được quy ước này không? Hiện các tài khoản Facebook/Google có tách riêng theo brand không?
+- Trả lời (2026-12-04): `BRAND_MẢNG_MỤCĐÍCH_SẢNPHẨM_YYMM` (VD `ANKER_B2C_MESS_TBGTR_2611`); tên quảng cáo = mã bài; tăng/tắt ngân sách do Trưởng phòng Marketing duyệt; tạo ads từ ERP để sau. Đã ghi vào `contexts/advertising/` QT-02.
 
 ### OQ-012: Ban Giám đốc có xem được mọi đơn duyệt không?
 - Vùng: Duyệt (QT-08)

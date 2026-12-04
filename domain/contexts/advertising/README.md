@@ -37,14 +37,15 @@ Chưa có
   - hoặc theo tên chiến dịch có tên brand.
 - **Ví dụ (giả định):** tài khoản quảng cáo "Anker VN" chi 5 triệu tuần này → tính hết cho Anker. Một tài khoản chung chạy chiến dịch "ANKER_Sale12.12" chi 2 triệu → tính cho Anker.
 - **Chưa rõ:** quy ước đặt tên chiến dịch cụ thể; chiến dịch không có tên brand thì vào mục "chưa gán brand", nhân viên Vận hành gán tay (agent đề xuất, chuyên gia đồng ý 2026-12-04).
-- **Quy ước đặt tên (OQ-013, 2026-12-04):** chuyên gia đồng ý có quy ước tên chiến dịch để hệ thống nhận brand. Phải kiểm tra cả quảng cáo tạo tự động trên Meta Ads (nhiều quảng cáo giờ do Meta tự tạo). Hướng tới tạo quảng cáo từ ERP qua kết nối chính thức với Meta.
+- **Quy ước đặt tên (OQ-013, 2026-12-04):** chuyên gia đồng ý có quy ước tên chiến dịch để hệ thống nhận brand. Phải kiểm tra cả quảng cáo tạo tự động trên Meta Ads (nhiều quảng cáo giờ do Meta tự tạo). Tạo quảng cáo từ ERP qua kết nối chính thức với Meta: để sau, nâng cấp sau (chuyên gia, 2026-12-04: cái gì liên quan tới kết nối bên thứ ba thì nâng cấp sau).
 - **Thực tế đang dùng (ảnh chuyên gia gửi 2026-12-04, mục "Việc Ads hôm nay"):**
   - Tên chiến dịch: `MẢNG_MỤCĐÍCH_SẢNPHẨM_YYMM`, ví dụ `B2C_MESS_TBGTR_2611`.
+  - **Chốt (2026-12-04):** thêm mã brand vào đầu tên chiến dịch: `BRAND_MẢNG_MỤCĐÍCH_SẢNPHẨM_YYMM`, ví dụ `ANKER_B2C_MESS_TBGTR_2611`. Hệ thống nhận brand từ phần đầu tên; tên sai quy tắc thì liệt kê ra và vào mục "chưa gán brand".
   - Tên quảng cáo = mã bài (chép ở trang Chạy Ads). Quảng cáo chưa gắn bài thì tiền chưa tính về content; đổi tên quảng cáo thành mã bài hoặc gắn tay ở Nhập số liệu → Ads Facebook.
   - Bài phải có trên web trước rồi mới chạy Ads; bài chưa có thì nhờ Content tạo trước.
   - Người viết đề xuất chạy Ads cho bài; người chạy Ads trả lời Nhận / Không nhận.
   - Hệ thống liệt kê quảng cáo đặt tên sai quy tắc, ví dụ "2210_TBG", "1811_PF_LAL_TBG TR_Lan".
-  - Tăng, tắt ngân sách thì báo một người duyệt (vai trò: Chưa rõ).
+  - Tăng, tắt ngân sách thì báo Trưởng phòng Marketing duyệt (chuyên gia xác nhận 2026-12-04). Vượt ngân sách đã duyệt vẫn đi luồng QT-04.
 
 ### QT-03: Cảnh báo ads theo giờ báo nhân viên phụ trách brand, CC quản lý
 - **Khi:** theo dõi ads Shopee/TikTok theo giờ (F-13), một chỉ số vượt ngưỡng.
