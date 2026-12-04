@@ -50,6 +50,18 @@ Chưa có
 - **Ví dụ (giả định):** ngân sách ads tháng 12 của Anker đã duyệt 100 triệu. Ngày 15/12 người chạy ads muốn nâng lên 130 triệu (tăng 30%) → gửi yêu cầu; Trưởng phòng Marketing, Kế toán trưởng, CFO, CEO lần lượt duyệt. Nâng lên 101 triệu (vượt 1 triệu) cũng phải xin duyệt đủ luồng.
 - **Lý do:** dòng tiền phải cực kỳ chặt chẽ vì hệ thống đang trong giai đoạn thử nghiệm.
 
+### QT-05: Agent AI Facebook Ads tự tối ưu trong trần ngân sách
+- **Thì:** Agent AI Facebook Ads (mua của bên thứ ba, F-11) được tự tắt quảng cáo kém và tự dồn tiền sang quảng cáo tốt, theo quy tắc cài sẵn. Tổng chi trong ngày không vượt trần ngân sách do Trưởng phòng Marketing đặt.
+- **Ví dụ (chuyên gia xác nhận):** Agent tự tắt quảng cáo có ROAS dưới 5x, dồn tiền sang quảng cáo tốt; tổng chi trong ngày không vượt trần 10 triệu do Trưởng phòng Marketing đặt.
+- **Chưa rõ:** trần ngân sách của Agent có phải nằm trong ngân sách đã duyệt (QT-04) không; Agent có được tự bật lại quảng cáo đã tắt không.
+
+### QT-06: Gợi ý loại/giữ video GMV Max: tự động hoặc duyệt tay
+- **Thì:** gợi ý loại hoặc giữ video trong chiến dịch GMV Max của TikTok (F-03) có hai chế độ:
+  - **Tự động:** Agent AI tự áp dụng gợi ý.
+  - **Duyệt tay:** người chạy ads của brand xác nhận thì mới áp dụng.
+- **Ví dụ (giả định):** hệ thống gợi ý "loại video A của Anker vì 3 ngày không ra đơn". Chế độ Tự động: video A bị loại ngay. Chế độ Duyệt tay: người chạy ads TikTok của Anker bấm đồng ý thì video A mới bị loại.
+- **Chưa rõ:** ai được bật/tắt chế độ Tự động; chế độ đặt theo brand hay theo chiến dịch.
+
 ## 6. Vai trò và quyền
 Chưa có
 

@@ -37,6 +37,8 @@ Mỗi khái niệm chỉ có **một** tên trong code. Agent và dev phải dù
 | Team Booking KOL/KOC | `KolBookingTeam` | Nhóm làm việc với KOL/KOC (người có ảnh hưởng) bán hàng qua Affiliate. Thuộc phòng nào: Chưa có | Chưa có | | Tổ chức | Nháp |
 | Target tháng | `MonthlyTarget` | Mục tiêu doanh số của tháng, đặt cho cả brand và từng shop, có cả GMV và NMV. Chốt trong cuộc họp rồi Trưởng phòng Vận hành nhập vào hệ thống | Chưa có | Dự báo doanh số tháng | Dashboard & báo cáo | Nháp |
 | Hiểu shop mỗi ngày | `ShopDailyView` | Trang riêng của từng shop: báo cáo hôm qua, dữ liệu hôm nay (nếu đồng bộ thời gian thực), cảnh báo, việc cần làm | Trang shop Anker Shopee | Dashboard chung mọi brand | Dashboard & báo cáo | Nháp |
+| Trần ngân sách | `budgetCap` | Mức chi tối đa trong ngày mà Agent AI quảng cáo không được vượt, do Trưởng phòng Marketing đặt | 10 triệu/ngày (ví dụ) | Ngân sách đã duyệt | Quảng cáo | Nháp |
+| Ngân sách đã duyệt | `approvedBudget` | Ngân sách quảng cáo đã qua luồng duyệt; vượt dù 1 triệu cũng phải xin duyệt lại | Anker tháng 12: 100 triệu (ví dụ) | Trần ngân sách | Quảng cáo | Nháp |
 
 ## Thuật ngữ cần chuyên gia định nghĩa
 
