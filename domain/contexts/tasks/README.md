@@ -10,7 +10,7 @@ Hiện tại (theo lời chuyên gia): giao việc giữa các phòng chủ yế
 ## 2. Thuật ngữ
 | Tiếng Việt | Tên trong code | Định nghĩa | Ví dụ thật | Dễ nhầm với |
 |---|---|---|---|---|
-| Việc | `Task` | Một đầu việc được giao cho một người, có hạn chót | Làm banner Anker cho Sale 12.12 (ví dụ) | Việc đang chờ bạn (OQ-001) |
+| Việc | `Task` | Một đầu việc được giao cho một người, có hạn chót | Làm banner Anker cho Sale 12.12 (ví dụ) | Việc đang chờ bạn: chỉ là danh sách gom chung trên màn hình tổng quan, không phải Việc (OQ-001) |
 | Dự án | `Project` | Nhóm nhiều việc của nhiều phòng cho cùng một mục tiêu; mở ra thấy mọi việc bên trong và tiến độ chung | Sale 12.12 Anker: làm banner (Thiết kế), quay video (Video), set quảng cáo (Performance) — ví dụ chuyên gia xác nhận | Việc |
 
 ## 3. Đối tượng

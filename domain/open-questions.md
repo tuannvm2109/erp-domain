@@ -16,13 +16,6 @@ Sau khi trả lời: cập nhật tài liệu vùng liên quan, rồi chuyển c
 
 ## Đang mở
 
-### OQ-001: "Việc đang chờ bạn" gồm những gì?
-- Vùng: Công việc, Duyệt
-- Người hỏi: dev — 2026-12-03
-- Ngữ cảnh: Màn hình tổng quan ghi "Gồm việc, bài viết, order, văn bản".
-- Câu hỏi: Đây là 4 loại hoàn toàn khác nhau chỉ được hiển thị chung một chỗ, hay chúng có chung một cách xử lý (cùng có người phụ trách, hạn chót, trạng thái, duyệt)?
-- Trả lời:
-
 ### OQ-005: "Video team" thuộc phòng nào?
 - Thêm (2026-12-04): team Video hiện quản lý luôn các bạn Content. Vẫn chưa rõ team Video nằm trong phòng nào trong 10 phòng.
 - Thêm (2026-12-03): có thể có vị trí trưởng phòng Video riêng, song song trưởng phòng Content; hoặc trưởng phòng Marketing kiêm. Vẫn chưa rõ Video là phòng riêng hay thuộc phòng nào.
@@ -41,6 +34,13 @@ Sau khi trả lời: cập nhật tài liệu vùng liên quan, rồi chuyển c
 - Trả lời:
 
 ## Đã trả lời
+
+### OQ-001: "Việc đang chờ bạn" gồm những gì?
+- Vùng: Công việc, Duyệt
+- Người hỏi: dev — 2026-12-03
+- Ngữ cảnh: Màn hình tổng quan ghi "Gồm việc, bài viết, order, văn bản".
+- Câu hỏi: Đây là 4 loại hoàn toàn khác nhau chỉ được hiển thị chung một chỗ, hay chúng có chung một cách xử lý (cùng có người phụ trách, hạn chót, trạng thái, duyệt)?
+- Trả lời (2026-12-04): Bốn loại khác nhau hoàn toàn, mỗi loại có cách xử lý riêng; chỉ hiện chung một danh sách cho tiện nhìn. Đã ghi vào `glossary.md` (Việc đang chờ bạn).
 
 ### OQ-004: Hệ thống mới và DingTalk trao đổi dữ liệu theo chiều nào?
 - Vùng: Kết nối bên ngoài

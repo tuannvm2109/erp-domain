@@ -2,8 +2,8 @@
 
 ## Tiến độ
 - Giai đoạn hiện tại: **3. Làm rõ từng tính năng**
-- Tính năng đang làm rõ: đã đi hết 16 vùng (tất cả Nháp). Tiếp: các câu hỏi mở OQ-001, OQ-005, OQ-006 và mục 10 của từng vùng
-- Lần sau bắt đầu từ: OQ-001: "Việc đang chờ bạn" (việc, bài viết, order, văn bản) chỉ hiện chung một chỗ, hay có chung cách xử lý (người phụ trách, hạn chót, tình trạng, duyệt)?
+- Tính năng đang làm rõ: đã đi hết 16 vùng (tất cả Nháp). Tiếp: các câu hỏi mở OQ-005, OQ-006 và mục 10 của từng vùng
+- Lần sau bắt đầu từ: OQ-005: team Video (đang quản lý luôn các bạn Content) nằm trong phòng nào, hay là phòng riêng?
 
 Các giai đoạn: 1. Bức tranh tổng thể → 2. Danh sách tính năng → 3. Làm rõ từng tính năng
 

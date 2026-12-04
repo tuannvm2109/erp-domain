@@ -57,13 +57,13 @@ Mỗi khái niệm chỉ có **một** tên trong code. Agent và dev phải dù
 | Ngân sách AI | `AiBudget` | Mức chi tối đa cho AI mỗi tháng, có báo ngưỡng; BGĐ có thể duyệt mở thêm | Tháng 11.11 mở thêm 2.000.000đ (giả định) | Ngân sách phòng ban | platform | Nháp |
 | Bản sao lưu | `Backup` | Bản chép toàn bộ dữ liệu hệ thống, tự tạo mỗi đêm, giữ 30 ngày | Bản sao lưu đêm 03/12 | Chưa có | platform | Nháp |
 | Kho mật khẩu | `PasswordVault` | Nơi cất tài khoản, mật khẩu shop trên các sàn thay Google Sheet; xem theo phân quyền, ghi lại ai xem | Mật khẩu shop Shopee brand X | Chưa có | platform | Nháp |
+| Việc đang chờ bạn | `PendingItems` | Danh sách trên màn hình tổng quan gom những thứ đang chờ một người xử lý: việc, bài viết, order, văn bản. Bốn loại vẫn khác nhau hoàn toàn, mỗi loại theo cách xử lý riêng; chỉ hiện chung cho tiện nhìn | Chị A thấy 2 việc, 1 bài viết chờ duyệt, 1 order (giả định) | Việc (`Task`) | Dashboard & báo cáo | Nháp |
 | Ngân sách phòng ban | `DepartmentBudget` | Số tiền một phòng được chi trong một kỳ; hiện chưa đặt | Chưa có | Ngân sách đã duyệt (quảng cáo) | Thu chi | Nháp |
 
 ## Thuật ngữ cần chuyên gia định nghĩa
 
 Phác từ giao diện tham khảo, chưa có định nghĩa:
 
-- Việc / Việc đang chờ bạn (có phải là khái niệm chung gom việc, bài viết, order, văn bản?)
 - Chờ duyệt
 - Nội dung / Bài viết / Bài đã đăng
 - Nhập số liệu
