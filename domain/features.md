@@ -2,8 +2,8 @@
 
 ## Tiến độ
 - Giai đoạn hiện tại: **3. Làm rõ từng tính năng**
-- Tính năng đang làm rõ: vùng 11 Thu chi (`finance`: F-19), bước 3–4
-- Lần sau bắt đầu từ: Vùng Thu chi: xác nhận gói đề xuất (tạm ứng, tình trạng đơn, thông báo); rồi vùng 12 Kho
+- Tính năng đang làm rõ: vùng 12 Kho (`warehouse`: F-20), bước 1
+- Lần sau bắt đầu từ: Vùng Kho: kể lại lần gần nhất nhập một lô hàng (từ đặt mua tới vào kho); kho đang quản lý bằng gì, ai làm (Seven Seas, Excel offline của Supply Chain…)
 
 Các giai đoạn: 1. Bức tranh tổng thể → 2. Danh sách tính năng → 3. Làm rõ từng tính năng
 
@@ -32,7 +32,7 @@ Trạng thái: `Chưa làm` → `Đang làm` → `Nháp` → `Đã chốt`
 | F-16 | 8 | Marketing: viết, duyệt, đăng bài, order media, lịch quay | Marketing & nội dung (`marketing-content`) | Tất cả phòng ban | Phải có (chưa ưu tiên cao, chỉ cần nghiệp vụ cơ bản trước) | Nháp |
 | F-17 | 9 | Số liệu và KPI theo tháng, mục tiêu năm/tháng | KPI & mục tiêu (`kpi`) | Tất cả phòng ban | Phải có (chưa ưu tiên cao, chỉ cần nghiệp vụ cơ bản trước) | Nháp |
 | F-18 | 10 | Nhân sự: chấm công, đơn từ, tuyển dụng | Nhân sự & đào tạo (`hr`) | Tất cả phòng ban | Phải có (chưa ưu tiên cao, chỉ cần nghiệp vụ cơ bản trước) | Nháp |
-| F-19 | 11 | Thu chi: ngân sách phòng ban, đề nghị thanh toán, tạm ứng | Thu chi (`finance`) | Tất cả phòng ban | Phải có (chưa ưu tiên cao, chỉ cần nghiệp vụ cơ bản trước) | Chưa làm |
+| F-19 | 11 | Thu chi: ngân sách phòng ban, đề nghị thanh toán, tạm ứng | Thu chi (`finance`) | Tất cả phòng ban | Phải có (chưa ưu tiên cao, chỉ cần nghiệp vụ cơ bản trước) | Nháp |
 | F-20 | 12 | Kho: phiếu nhập/xuất, đơn mua hàng, trả hàng | Kho (`warehouse`) | Tất cả phòng ban | Phải có (chưa ưu tiên cao, chỉ cần nghiệp vụ cơ bản trước) | Chưa làm |
 | F-21 | 1 | Luồng duyệt nhiều cấp, phân quyền theo vai trò, thông báo realtime | Tổ chức & phân quyền (`organization`), Duyệt dùng chung (`approval`), Thông báo & trao đổi (`communication`) | Tất cả phòng ban | Phải có (chưa ưu tiên cao, chỉ cần nghiệp vụ cơ bản trước) | Chưa làm |
 | F-22 | 14 | Trợ lý AI hỏi số liệu bằng lời thường, mỗi người chỉ thấy dữ liệu đúng quyền, có ghi log | Trợ lý AI (`ai-assistant`) | Tất cả phòng ban | Nên có (nâng cấp dần; chủ yếu cần kết nối được với Claude) | Chưa làm |

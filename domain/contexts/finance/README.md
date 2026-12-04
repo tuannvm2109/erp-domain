@@ -1,6 +1,6 @@
 # Thu chi
 
-> Trạng thái: Nháp (đang phỏng vấn, mới xong bước 1–3, 6) | Người cung cấp: chuyên gia nghiệp vụ (Dev, người phụ trách triển khai) | Cập nhật: 2026-12-04
+> Trạng thái: Nháp (QT-01 đến QT-04 chuyên gia kể; tạm ứng, tình trạng, thông báo: agent đề xuất, chuyên gia đồng ý 2026-12-04) | Người cung cấp: chuyên gia nghiệp vụ (Dev, người phụ trách triển khai) | Cập nhật: 2026-12-04
 
 ## 1. Mục đích
 Quản lý việc xin tiền trong công ty (đề nghị thanh toán, tạm ứng) và ngân sách của từng phòng. Mọi phòng ban đều dùng. Hiện nay người xin tiền trao đổi miệng với cấp trên để thống nhất nội dung, rồi gửi đơn đi duyệt từng cấp (quy trình duyệt hiện nằm trên DingTalk, xem vùng Duyệt).
@@ -8,7 +8,9 @@ Quản lý việc xin tiền trong công ty (đề nghị thanh toán, tạm ứ
 ## 2. Thuật ngữ
 | Tiếng Việt | Tên trong code | Định nghĩa | Ví dụ thật | Dễ nhầm với |
 |---|---|---|---|---|
-| Đề nghị thanh toán | `PaymentRequest` | Đơn xin công ty chi tiền cho một khoản đã được cấp trên đồng ý về nội dung | Chưa có ví dụ thật; giả định: xin 10.000.000đ thuê studio quay | Tạm ứng (chưa làm rõ khác nhau thế nào) |
+| Đề nghị thanh toán | `PaymentRequest` | Đơn xin công ty chi tiền cho một khoản đã được cấp trên đồng ý về nội dung | Chưa có ví dụ thật; giả định: xin 10.000.000đ thuê studio quay | Tạm ứng: tạm ứng là nhận tiền trước rồi mới chi, sau đó phải hoàn ứng |
+| Tạm ứng | `AdvanceRequest` | Xin tiền trước rồi mới chi; chi xong nộp hoá đơn, trả tiền thừa hoặc xin thêm phần thiếu | Giả định: tạm ứng 5.000.000đ đi công tác | Đề nghị thanh toán |
+| Hoàn ứng | `advanceSettled` | Kế toán xác nhận khoản tạm ứng đã đủ hoá đơn và tiền thừa/thiếu đã xử lý xong | Chưa có | |
 | Ngân sách phòng ban | `DepartmentBudget` | Số tiền một phòng được chi trong một kỳ | Hiện chưa đặt | Ngân sách đã duyệt (quảng cáo) |
 
 ## 3. Đối tượng
@@ -18,13 +20,26 @@ Quản lý việc xin tiền trong công ty (đề nghị thanh toán, tạm ứ
 - **Ai tạo / ai sửa / ai xem / ai xoá:** người cần chi tiền tạo. Các quyền khác: Chưa có.
 
 ### Tạm ứng
-Chưa có.
+- **Là gì:** xin tiền trước rồi mới chi. Luồng duyệt giống đề nghị thanh toán (QT-02).
+- **Thông tin cần lưu:** Chưa có chi tiết.
+- **Ai tạo:** người cần chi tiền. Kế toán xác nhận hoàn ứng.
 
 ### Ngân sách phòng ban
 Hiện chưa đặt ngân sách cho từng phòng (chuyên gia, 2026-12-04).
 
 ## 4. Vòng đời / trạng thái
-Chưa có.
+### Đề nghị thanh toán và Tạm ứng (agent đề xuất, chuyên gia đồng ý 2026-12-04)
+| Từ trạng thái | Sang trạng thái | Khi nào / ai làm | Điều kiện |
+|---|---|---|---|
+| (mới) | Chờ duyệt | Người xin gửi đơn | Đã thống nhất nội dung với cấp trên (QT-01) |
+| Chờ duyệt | Chờ duyệt (cấp tiếp theo) | Từng cấp duyệt: quản lý → kế toán → CFO → CEO | |
+| Chờ duyệt | Bị trả về | Người duyệt trả về cấp trước để sửa (QT-03) | |
+| Bị trả về | Chờ duyệt | Sửa xong trình lại | |
+| Chờ duyệt / Bị trả về | Từ chối | Người duyệt từ chối hẳn | |
+| Chờ duyệt / Bị trả về | Huỷ | Người xin rút đơn | |
+| Chờ duyệt | Đã duyệt | CEO duyệt | |
+| Đã duyệt | Đã chi | Kế toán chuyển tiền | |
+| Đã chi | Đã hoàn ứng | Kế toán xác nhận (chỉ với tạm ứng) | Đã nộp hoá đơn; tiền thừa đã trả hoặc phần thiếu đã làm đề nghị thanh toán |
 
 ## 5. Quy tắc nghiệp vụ
 ### QT-01: Thống nhất nội dung trước, rồi mới gửi đơn
@@ -48,6 +63,11 @@ Chưa có.
 - **Thì:** kế toán xử lý chuyển tiền. Hoá đơn, chứng từ do chính người trực tiếp làm việc đó lo và điều chỉnh khi cần.
 - **Ví dụ (giả định):** đề nghị thanh toán 12.000.000đ thuê studio được CEO duyệt. Kế toán chuyển tiền cho studio. Nhân viên Marketing thuê studio là người lấy hoá đơn và sửa lại nếu hoá đơn sai.
 
+### QT-05: Tạm ứng phải hoàn ứng
+- **Khi:** khoản tạm ứng đã chi.
+- **Thì:** người xin nộp hoá đơn. Tiền thừa thì trả lại; thiếu thì làm thêm một đề nghị thanh toán cho phần thiếu. Kế toán bấm "Đã hoàn ứng" để đóng.
+- **Ví dụ (giả định):** tạm ứng 5.000.000đ đi công tác, chi hết 4.200.000đ: nộp hoá đơn 4.200.000đ, trả lại 800.000đ, kế toán bấm Đã hoàn ứng. Nếu chi 5.600.000đ: nộp hoá đơn, làm đề nghị thanh toán 600.000đ.
+
 ## 6. Vai trò và quyền
 | Vai trò | Được làm gì | Không được làm gì |
 |---|---|---|
@@ -58,7 +78,9 @@ Chưa có.
 | CEO | Duyệt cấp cuối | Chưa có |
 
 ## 7. Thông báo
-Chưa có.
+(agent đề xuất, chuyên gia đồng ý 2026-12-04)
+- Người đến lượt duyệt: khi đơn tới lượt mình.
+- Người xin: khi đơn bị trả về, bị từ chối, được duyệt xong, đã chi tiền.
 
 ## 8. Liên quan tới vùng khác
 | Vùng khác | Liên quan thế nào | Ví dụ |
@@ -73,5 +95,6 @@ Chưa có.
 - [ ] "Kế toán" ở bước 2 là Kế toán trưởng hay kế toán viên?
 - [x] Số tiền thay đổi trong lúc duyệt → trả về cấp trước, sửa rồi trình lại (QT-03).
 - [x] Sau khi CEO duyệt → kế toán chuyển tiền; người làm việc lo hoá đơn chứng từ (QT-04).
-- [ ] Tạm ứng khác đề nghị thanh toán thế nào (hoàn ứng, quyết toán)?
+- [x] Tạm ứng khác đề nghị thanh toán thế nào → QT-05.
+- [ ] Thông tin cần ghi trong đơn xin tiền (nội dung, số tiền, người nhận, hạn…)?
 - [ ] Có đặt ngân sách phòng ban sau này không?
