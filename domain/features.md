@@ -3,7 +3,7 @@
 ## Tiến độ
 - Giai đoạn hiện tại: **3. Làm rõ từng tính năng**
 - Tính năng đang làm rõ: vùng 4 Dashboard & báo cáo (`reporting`: F-04 đến F-09, F-34); vùng 3 Dữ liệu sàn đã tóm tắt, chờ chuyên gia xác nhận
-- Lần sau bắt đầu từ: Vùng Dashboard & báo cáo: target theo brand hay shop, GMV hay NMV; F-04 "Hiểu shop mỗi ngày" có phải trang từng shop + việc cần làm hôm nay không; F-34 tồn kho & B2B
+- Lần sau bắt đầu từ: Vùng Dashboard & báo cáo: F-34 báo cáo tồn kho (lấy từ đâu, ai xem) và báo cáo B2B (gồm số gì); sau đó tóm tắt vùng để chuyên gia xác nhận
 
 Các giai đoạn: 1. Bức tranh tổng thể → 2. Danh sách tính năng → 3. Làm rõ từng tính năng
 

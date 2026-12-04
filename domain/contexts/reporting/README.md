@@ -212,7 +212,16 @@ Chuyển mức: Vàng lặp 2 ngày liền thì lên Đỏ (QT-07). Trạng thá
 ### QT-19: Target tháng do Trưởng phòng Vận hành nhập
 - **Thì:** target tháng được chốt trong cuộc họp bên ngoài hệ thống, sau đó Trưởng phòng Vận hành nhập vào hệ thống. Dashboard so doanh số với target (F-05).
 - **Ví dụ (giả định):** cuối tháng 11 họp chốt target tháng 12 của Anker là 8 tỷ. Trưởng phòng Vận hành nhập 8 tỷ. Ngày 10/12 MTD Anker 2,4 tỷ → dashboard hiện đạt 30% target.
-- **Chưa rõ:** đặt theo brand hay từng shop; tính bằng GMV hay NMV; ai khác được nhập/sửa target.
+- **Đặt theo:** cả brand và từng shop; mỗi target có cả GMV và NMV.
+- **Ví dụ (giả định, tiếp):** target tháng 12: Anker 8 tỷ GMV / 6,5 tỷ NMV; shop Anker Shopee 6 tỷ GMV / 4,9 tỷ NMV; shop Anker TikTok 2 tỷ GMV / 1,6 tỷ NMV.
+- **Chưa rõ:** target brand có bắt buộc bằng tổng target các shop không; ai khác được nhập/sửa target.
+
+### QT-20: "Hiểu shop mỗi ngày" là trang riêng từng shop
+- **Thì:** màn hình "Hiểu shop mỗi ngày" (F-04) là trang riêng của từng shop, như trang shop trong báo cáo mẫu (cảnh báo, bảng chỉ số, vì sao doanh số thay đổi, việc cần làm). Trang xem được:
+  - báo cáo hôm qua (từ lần đồng bộ 07:30);
+  - dữ liệu cả hôm nay, nếu có đồng bộ thời gian thực từ công cụ khác.
+- **Ví dụ:** 14:00 ngày 02/12, nhân viên Vận hành mở trang shop Anker Shopee: thấy báo cáo trọn ngày 01/12 (cảnh báo Vàng R3), và số đơn, doanh số từ 00:00 tới gần 14:00 ngày 02/12 nếu công cụ đồng bộ thời gian thực đã chạy.
+- **Chưa rõ:** số liệu hôm nay (chưa trọn ngày) có chạy cảnh báo không.
 
 ## 6. Vai trò và quyền
 Ai cũng xem được báo cáo bán hàng của mọi brand (vùng Tổ chức, QT-04). Người xử lý cảnh báo: xem QT-05, QT-15. Sửa ngưỡng cảnh báo: Dev và Trưởng phòng Vận hành (QT-16). Nhập target tháng: Trưởng phòng Vận hành (QT-19). Còn lại: Chưa có.
@@ -276,4 +285,5 @@ Chỉ số trong bảng: doanh số, số đơn, khách vào, người mua, lư�
 - [x] TikTok Shop có báo cáo tương tự không? → Có, dùng bộ quy tắc chung; tách chỉ số riêng (QT-14).
 - [ ] Phiên bản ngưỡng: mỗi lần đổi ngưỡng có tạo phiên bản mới, ghi ngày hiệu lực không (QT-16)?
 - [x] Báo cáo có gửi đi đâu không? → Tóm tắt AI gửi Zalo (F-09), làm đơn giản; chi tiết xem trên dashboard.
-- [ ] Target tháng đặt theo brand hay theo từng shop; tính bằng GMV hay NMV (QT-19)?
+- [x] Target tháng đặt theo brand hay shop, GMV hay NMV? → Cả brand và shop, cả GMV và NMV (QT-19).
+- [ ] Target brand có bắt buộc bằng tổng target các shop không?
