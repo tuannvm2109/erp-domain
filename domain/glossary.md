@@ -54,6 +54,7 @@ Mỗi khái niệm chỉ có **một** tên trong code. Agent và dev phải dù
 | Mức bảo mật | `ConfidentialityLevel` | Mức gắn cho tài liệu/số liệu: Chung, Phòng ban, Mật | Lợi nhuận là Mật | Chưa có | ai-assistant | Nháp |
 | Nhật ký câu hỏi | `AiQueryLog` | Ghi ai hỏi trợ lý câu gì, lúc nào; chỉ Ban giám đốc xem | Nhân viên A hỏi 5 câu ngày 04/12 | Chưa có | ai-assistant | Nháp |
 | AI chuyên nghiệp | `AiMode.professional` | Mức AI người dùng tự chọn cho câu hỏi/yêu cầu khó, trả lời kỹ hơn, tốn chi phí hơn; mặc định là mức Đơn giản (`AiMode.simple`) | Phân tích vì sao doanh số giảm 3 tháng liền | Chế độ Tư vấn (gợi ý hành động, không phải mức AI) | ai-assistant | Nháp |
+| Ngân sách AI | `AiBudget` | Mức chi tối đa cho AI mỗi tháng, có báo ngưỡng; BGĐ có thể duyệt mở thêm | Tháng 11.11 mở thêm 2.000.000đ (giả định) | Ngân sách phòng ban | platform | Nháp |
 | Ngân sách phòng ban | `DepartmentBudget` | Số tiền một phòng được chi trong một kỳ; hiện chưa đặt | Chưa có | Ngân sách đã duyệt (quảng cáo) | Thu chi | Nháp |
 
 ## Thuật ngữ cần chuyên gia định nghĩa

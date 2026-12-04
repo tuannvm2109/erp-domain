@@ -2,8 +2,8 @@
 
 ## Tiến độ
 - Giai đoạn hiện tại: **3. Làm rõ từng tính năng**
-- Tính năng đang làm rõ: vùng 15 Hạ tầng & bảo mật (`platform`: F-28 đến F-30), bước 1
-- Lần sau bắt đầu từ: Vùng Trợ lý AI: Vùng Hạ tầng: trần chi phí AI mỗi tháng khoảng bao nhiêu, vượt trần thì sao; ai được dùng AI chuyên nghiệp
+- Tính năng đang làm rõ: vùng 15 Hạ tầng & bảo mật (`platform`: F-28 đến F-30), F-30 bước 7 (con số)
+- Lần sau bắt đầu từ: Vùng Trợ lý AI: Vùng Hạ tầng: duyệt gói đề xuất báo ngưỡng AI 80%/100%, chạm 100% chỉ tắt AI chuyên nghiệp; quyền AI chuyên nghiệp do BGĐ cấp; hỏi số tiền ngân sách AI/tháng
 
 Các giai đoạn: 1. Bức tranh tổng thể → 2. Danh sách tính năng → 3. Làm rõ từng tính năng
 
