@@ -2,8 +2,8 @@
 
 ## Tiến độ
 - Giai đoạn hiện tại: **3. Làm rõ từng tính năng**
-- Tính năng đang làm rõ: vùng 13 Thông báo & trao đổi (`communication`: F-21 phần thông báo, F-37), bước 4
-- Lần sau bắt đầu từ: Vùng Thông báo: xác nhận đề xuất bảng tin; rồi vùng 14 Trợ lý AI
+- Tính năng đang làm rõ: vùng 14 Trợ lý AI (`ai-assistant`: F-22 đến F-26), bước 1
+- Lần sau bắt đầu từ: Vùng Trợ lý AI: ví dụ câu hỏi thật mọi người sẽ hỏi trợ lý; tài liệu SOP, bảng giá, phí sàn, chính sách brand đang để ở đâu
 
 Các giai đoạn: 1. Bức tranh tổng thể → 2. Danh sách tính năng → 3. Làm rõ từng tính năng
 
@@ -50,7 +50,7 @@ Trạng thái: `Chưa làm` → `Đang làm` → `Nháp` → `Đã chốt`
 | F-34 | 4 | Báo cáo tồn kho và báo cáo B2B | Dashboard & báo cáo (`reporting`) | B2B (cả phòng), Vận hành, Chuỗi cung ứng, Kế toán | Nên có | Nháp |
 | F-35 | 16 | Kết nối với DingTalk, phần mềm kho của Seven Seas (7Smarine, bên cho công ty thuê kho), và nếu được thì Lark (của ByteDance), vì dữ liệu đang nằm nhiều nơi | Kết nối bên ngoài (`integrations`) | Chưa có | Để sau | Chưa làm |
 | F-36 | 10 | Đào tạo: onboarding nhân viên mới, khoá học bắt buộc | Nhân sự & đào tạo (`hr`) | Chưa có | Để sau | Chưa làm |
-| F-37 | 13 | Trao đổi nội bộ: bảng tin, nhắn tin trong hệ thống | Thông báo & trao đổi (`communication`) | Chưa có | Để sau | Chưa làm |
+| F-37 | 13 | Trao đổi nội bộ: bảng tin, nhắn tin trong hệ thống | Thông báo & trao đổi (`communication`) | Chưa có | Để sau | Nháp (bảng tin đơn giản; nhắn tin để sau) |
 
 ## Vùng nghiệp vụ và thứ tự làm rõ
 

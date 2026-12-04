@@ -1,6 +1,6 @@
 # Thông báo & trao đổi
 
-> Trạng thái: Nháp (bảng tin: agent đề xuất, chờ chuyên gia xác nhận) | Người cung cấp: chuyên gia nghiệp vụ (Dev, người phụ trách triển khai) | Cập nhật: 2026-12-04
+> Trạng thái: Nháp (bảng tin: agent đề xuất, chuyên gia đồng ý 2026-12-04) | Người cung cấp: chuyên gia nghiệp vụ (Dev, người phụ trách triển khai) | Cập nhật: 2026-12-04
 
 ## 1. Mục đích
 Báo cho từng người những việc liên quan tới họ (việc, đơn chờ duyệt, cảnh báo…) và đăng thông báo chung của công ty. Hiện mọi người phải dùng cùng lúc nhiều ứng dụng (Zalo, DingTalk…) nên dễ sót tin. Trước mắt chỉ thông báo trong hệ thống, không gửi nhiều.
@@ -19,7 +19,7 @@ Báo cho từng người những việc liên quan tới họ (việc, đơn ch�
 ### Bảng tin
 - **Là gì:** bảng đơn giản để Nhân sự ghi những thông báo chung quan trọng.
 - **Thông tin cần lưu (đề xuất):** tiêu đề, nội dung, người đăng, ngày đăng, ghim lên đầu hay không.
-- **Ai tạo / sửa / xoá (đề xuất):** Nhân sự (và BGĐ). **Ai xem:** mọi người trong công ty.
+- **Ai tạo / sửa / xoá:** Nhân sự và BGĐ. **Ai xem:** mọi người trong công ty. Không có bình luận.
 
 ## 4. Vòng đời / trạng thái
 Chưa có.
@@ -38,8 +38,8 @@ Chưa có.
 ## 6. Vai trò và quyền
 | Vai trò | Được làm gì | Không được làm gì |
 |---|---|---|
-| Nhân sự | Đăng, sửa, xoá bài trên bảng tin | |
-| Mọi người | Xem bảng tin; xem thông báo của mình | Đăng bài bảng tin (đề xuất) |
+| Nhân sự, BGĐ | Đăng, sửa, xoá bài trên bảng tin | |
+| Mọi người | Xem bảng tin; xem thông báo của mình | Đăng bài, bình luận trên bảng tin |
 
 ## 7. Thông báo
 Xem QT-01.
@@ -55,4 +55,4 @@ Chưa có.
 
 ## 10. Câu hỏi chưa trả lời
 - [ ] Nhắn tin nội bộ trong hệ thống: để sau (chuyên gia, 2026-12-04).
-- [ ] Bảng tin: xác nhận đề xuất (thông tin, ai đăng, có ghim).
+- [x] Bảng tin: chuyên gia đồng ý đề xuất (2026-12-04).
