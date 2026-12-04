@@ -23,13 +23,6 @@ Sau khi trả lời: cập nhật tài liệu vùng liên quan, rồi chuyển c
 - Câu hỏi: Đây là 4 loại hoàn toàn khác nhau chỉ được hiển thị chung một chỗ, hay chúng có chung một cách xử lý (cùng có người phụ trách, hạn chót, trạng thái, duyệt)?
 - Trả lời:
 
-### OQ-004: Hệ thống mới và DingTalk trao đổi dữ liệu theo chiều nào?
-- Vùng: Kết nối bên ngoài
-- Người hỏi: agent (phỏng vấn) — 2026-12-03
-- Ngữ cảnh: F-35. Hiện DingTalk là nơi lưu trữ cuối cùng các file Excel báo cáo từ sàn, file ads đối soát, invoice Facebook.
-- Câu hỏi: Sau khi có hệ thống mới, (a) hệ thống lấy các file trên DingTalk về để đọc số liệu, (b) hệ thống tự gửi báo cáo/file lên DingTalk để lưu, hay (c) cả hai? DingTalk có tiếp tục là nơi lưu trữ cuối cùng không?
-- Trả lời:
-
 ### OQ-005: "Video team" thuộc phòng nào?
 - Thêm (2026-12-04): team Video hiện quản lý luôn các bạn Content. Vẫn chưa rõ team Video nằm trong phòng nào trong 10 phòng.
 - Thêm (2026-12-03): có thể có vị trí trưởng phòng Video riêng, song song trưởng phòng Content; hoặc trưởng phòng Marketing kiêm. Vẫn chưa rõ Video là phòng riêng hay thuộc phòng nào.
@@ -48,6 +41,13 @@ Sau khi trả lời: cập nhật tài liệu vùng liên quan, rồi chuyển c
 - Trả lời:
 
 ## Đã trả lời
+
+### OQ-004: Hệ thống mới và DingTalk trao đổi dữ liệu theo chiều nào?
+- Vùng: Kết nối bên ngoài
+- Người hỏi: agent (phỏng vấn) — 2026-12-03
+- Ngữ cảnh: F-35. Hiện DingTalk là nơi lưu trữ cuối cùng các file Excel báo cáo từ sàn, file ads đối soát, invoice Facebook.
+- Câu hỏi: Sau khi có hệ thống mới, (a) hệ thống lấy các file trên DingTalk về để đọc số liệu, (b) hệ thống tự gửi báo cáo/file lên DingTalk để lưu, hay (c) cả hai? DingTalk có tiếp tục là nơi lưu trữ cuối cùng không?
+- Trả lời (2026-12-04): (c) cả hai chiều. DingTalk vẫn là nơi lưu trữ cuối cùng vì công ty mẹ ở bên Trung Quốc. Đã ghi vào `contexts/integrations/` QT-01.
 
 ### OQ-002: Cơ chế duyệt có dùng chung không?
 - Vùng: Duyệt
