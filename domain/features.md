@@ -2,8 +2,8 @@
 
 ## Tiến độ
 - Giai đoạn hiện tại: **3. Làm rõ từng tính năng**
-- Tính năng đang làm rõ: vùng 13 Thông báo & trao đổi (`communication`: F-21 phần thông báo, F-37), bước 1
-- Lần sau bắt đầu từ: Vùng Thông báo: thông báo của hệ thống gửi tới đâu (trong hệ thống, Zalo, DingTalk, email…); bảng tin và nhắn tin nội bộ để sau có đúng không
+- Tính năng đang làm rõ: vùng 13 Thông báo & trao đổi (`communication`: F-21 phần thông báo, F-37), bước 4
+- Lần sau bắt đầu từ: Vùng Thông báo: xác nhận đề xuất bảng tin; rồi vùng 14 Trợ lý AI
 
 Các giai đoạn: 1. Bức tranh tổng thể → 2. Danh sách tính năng → 3. Làm rõ từng tính năng
 

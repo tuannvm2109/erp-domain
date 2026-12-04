@@ -19,7 +19,7 @@ Trạng thái: `Chưa bắt đầu` → `Nháp` → `Đang review` → `Đã ch�
 | Nhân sự & đào tạo | `contexts/hr/` | Chấm công, đơn từ, tuyển dụng, đào tạo | Nháp |
 | Thu chi | `contexts/finance/` | Ngân sách phòng ban, đề nghị thanh toán, tạm ứng, kết nối MISA | Nháp |
 | Kho | `contexts/warehouse/` | Phiếu nhập/xuất, đơn mua hàng, trả hàng | Nháp |
-| Thông báo & trao đổi | `contexts/communication/` | Thông báo realtime, bảng tin, nhắn tin nội bộ | Chưa bắt đầu |
+| Thông báo & trao đổi | `contexts/communication/` | Thông báo realtime, bảng tin, nhắn tin nội bộ | Nháp |
 | Trợ lý AI | `contexts/ai-assistant/` | Hỏi số liệu bằng lời thường, tư vấn, chatbot nội bộ, AI soạn nháp, chatbot trực đêm | Chưa bắt đầu |
 | Hạ tầng & bảo mật | `contexts/platform/` | Server riêng, backup, kho mật khẩu, trần chi phí AI | Chưa bắt đầu |
 | Kết nối bên ngoài | `contexts/integrations/` | Kết nối DingTalk, phần mềm kho Seven Seas, Lark | Chưa bắt đầu |
