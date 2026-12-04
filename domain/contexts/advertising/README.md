@@ -40,9 +40,9 @@ Chưa có
 
 ### QT-03: Cảnh báo ads theo giờ báo nhân viên phụ trách brand, CC quản lý
 - **Khi:** theo dõi ads Shopee/TikTok theo giờ (F-13), một chỉ số vượt ngưỡng.
-- **Thì:** báo nhân viên phụ trách brand đó trước, CC cấp quản lý.
-- **Ví dụ (giả định):** 15:00, chi phí ads Anker Shopee trong ngày vượt ngưỡng → báo nhân viên phụ trách Anker, CC Quản lý nhóm.
-- **Chưa rõ:** ngưỡng nào (dùng chung R4, R5, R10 của vùng Dashboard & báo cáo theo giờ, hay ngưỡng riêng); "nhân viên phụ trách" là nhân viên Vận hành hay người chạy ads bên Performance Marketing; báo qua đâu.
+- **Thì:** báo cùng lúc cho cả nhân viên Vận hành của brand và người chạy ads bên Performance Marketing của brand đó; CC cấp quản lý. Ngưỡng cảnh báo tuỳ chỉnh được, không đặt mặc định cố định; chi tiết làm sau.
+- **Ví dụ (giả định):** 15:00, chi phí ads Anker Shopee trong ngày vượt ngưỡng đã cài → cùng lúc báo nhân viên Vận hành phụ trách Anker và người chạy ads Anker bên Performance Marketing, CC Quản lý nhóm.
+- **Chưa rõ:** ai được cài ngưỡng ads (vùng báo cáo QT-16: Dev và Trưởng phòng Vận hành); "cấp quản lý" là Quản lý nhóm hay cả Trưởng phòng Marketing; báo qua đâu.
 
 ## 6. Vai trò và quyền
 Chưa có
@@ -50,7 +50,7 @@ Chưa có
 ## 7. Thông báo
 | Khi nào | Báo ai | CC |
 |---|---|---|
-| Ads theo giờ vượt ngưỡng (QT-03) | Nhân viên phụ trách brand | Cấp quản lý |
+| Ads theo giờ vượt ngưỡng (QT-03) | Nhân viên Vận hành của brand và người chạy ads Performance Marketing (cùng lúc) | Cấp quản lý |
 
 ## 8. Liên quan tới vùng khác
 | Vùng khác | Liên quan thế nào | Ví dụ |
