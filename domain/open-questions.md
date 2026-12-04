@@ -24,14 +24,8 @@ Sau khi trả lời: cập nhật tài liệu vùng liên quan, rồi chuyển c
 - Đề xuất của dev (2026-12-04, chi tiết `design/infrastructure.md`): **thuê máy chủ đám mây tại Việt Nam** (8 CPU, 16 GB RAM, khoảng 1–2,5 triệu đồng/tháng), sao lưu mỗi đêm sang một nơi khác. Lý do: không lo mất điện, mất mạng ở văn phòng; sếp và nhân viên ở xa vẫn vào được; không tốn tiền mua máy. Máy vẫn là máy riêng của Eroc, chỉ Eroc có quyền.
 - Trả lời:
 
-### OQ-012: Ban Giám đốc có xem được mọi đơn duyệt không?
-- Vùng: Duyệt (QT-08)
-- Người hỏi: dev — 2026-12-04
-- Ngữ cảnh: QT-08 ghi chỉ người gửi, người duyệt trong luồng và người được CC xem được đơn. Chưa rõ BGĐ.
-- Câu hỏi: CEO có cần mở xem được mọi đơn (đơn nghỉ, bài viết, phiếu quà tặng…) kể cả khi không nằm trong luồng duyệt không?
-- Trả lời:
-
 ### OQ-013: Tên chiến dịch quảng cáo đặt theo quy ước nào?
+- Đã trả lời một phần (2026-12-04): đồng ý có quy ước; đang dùng `MẢNG_MỤCĐÍCH_SẢNPHẨM_YYMM`, tên quảng cáo = mã bài; kiểm tra cả quảng cáo Meta tự tạo; hướng tới tạo ads từ ERP. Còn hỏi: brand nằm ở đâu trong tên.
 - Vùng: Quảng cáo (QT-02)
 - Người hỏi: dev — 2026-12-04
 - Ngữ cảnh: Tài khoản quảng cáo dùng chung nhiều brand thì hệ thống nhận brand qua tên chiến dịch.
@@ -46,6 +40,13 @@ Sau khi trả lời: cập nhật tài liệu vùng liên quan, rồi chuyển c
 - Trả lời:
 
 ## Đã trả lời
+
+### OQ-012: Ban Giám đốc có xem được mọi đơn duyệt không?
+- Vùng: Duyệt (QT-08)
+- Người hỏi: dev — 2026-12-04
+- Ngữ cảnh: QT-08 ghi chỉ người gửi, người duyệt trong luồng và người được CC xem được đơn. Chưa rõ BGĐ.
+- Câu hỏi: CEO có cần mở xem được mọi đơn (đơn nghỉ, bài viết, phiếu quà tặng…) kể cả khi không nằm trong luồng duyệt không?
+- Trả lời (2026-12-04): Có, BGĐ xem được mọi đơn, kể cả đơn nghỉ phép. Đã ghi vào `contexts/approval/` QT-08.
 
 ### OQ-010: Có đưa phiếu lương vào hệ thống không?
 - Vùng: Nhân sự, Tổ chức

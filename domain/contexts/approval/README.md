@@ -85,7 +85,7 @@ Chuyên gia yêu cầu làm quy trình duyệt cơ bản trước, chưa cần t
 ### QT-08: Chỉ người trong luồng và người được CC xem được giấy tờ
 - **Thì:** một giấy tờ đang duyệt chỉ những người sau xem được: người gửi, những người duyệt trong luồng, và người được CC vào giấy tờ đó.
 - **Ví dụ:** nhân viên Kho gửi phiếu xuất kho, luồng duyệt là trưởng phòng Kho, có CC nhân viên Vận hành phụ trách brand. Ba người này xem được phiếu. Nhân viên Kho khác không xem được.
-- **CC:** người gửi và người duyệt đều được thêm người CC; người được CC xem và bình luận được. Ban Giám đốc xem được mọi giấy tờ (agent đề xuất, chuyên gia đồng ý 2026-12-04).
+- **CC:** người gửi và người duyệt đều được thêm người CC; người được CC xem và bình luận được. Ban Giám đốc xem được mọi giấy tờ, kể cả đơn nghỉ phép, dù không nằm trong luồng duyệt (agent đề xuất, chuyên gia đồng ý 2026-12-04; xác nhận lại OQ-012).
 
 ### QT-09: Người gửi chọn người duyệt cho từng cấp
 - **Thì:** khi tạo giấy tờ cần duyệt, có mục để người gửi chọn người duyệt cho từng cấp (cấp 1, cấp 2…). Nhờ vậy luồng duyệt tuỳ chỉnh được theo từng trường hợp.

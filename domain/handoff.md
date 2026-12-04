@@ -28,7 +28,7 @@
 
 ## 5. Còn chưa rõ (nhỏ, không chặn bản đầu)
 - Duyệt: việc liên quan nhiều phòng ai duyệt (QT-01); hạn 15 ngày có sửa theo loại giấy tờ không (QT-06).
-- Quảng cáo: quy ước đặt tên chiến dịch cụ thể.
+- Quảng cáo: quy ước đặt tên đang làm rõ (`contexts/advertising/` QT-02).
 - Báo cáo: NMV có trừ chi phí quảng cáo không, bao lâu thì đơn ngừng điều chỉnh (QT-13); ngưỡng TikTok có giống Shopee không (QT-14); số liệu cụ thể báo cáo B2B (QT-21).
 - Công việc: người giao có được báo khi người nhận tự tạo việc không.
 - Kho dữ liệu chung có những bảng gì: hai dev trao đổi trực tiếp.
