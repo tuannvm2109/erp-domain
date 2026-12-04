@@ -1,6 +1,6 @@
 # Dữ liệu sàn
 
-> Trạng thái: Nháp (đang phỏng vấn) | Người cung cấp: chuyên gia nghiệp vụ (Dev, người phụ trách triển khai) | Cập nhật: 2026-12-03
+> Trạng thái: Nháp (đã đủ 11 bước, chuyên gia xác nhận tóm tắt 2026-12-04) | Người cung cấp: chuyên gia nghiệp vụ (Dev, người phụ trách triển khai) | Cập nhật: 2026-12-04
 
 ## 1. Mục đích
 Lấy dữ liệu bán hàng từ các sàn thương mại điện tử về một chỗ để các vùng khác (báo cáo, quảng cáo, trợ lý AI) dùng. Tính năng: F-01 (Shopee, cho 8 brand: sản phẩm, đơn hàng, quảng cáo, Live, Video, Affiliate, hoàn/huỷ, tiền về ví), F-02 (TikTok Shop: tổng quan, quảng cáo GMV Max). Làm Shopee và TikTok Shop trước; Lazada để sau.

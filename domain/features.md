@@ -2,8 +2,8 @@
 
 ## Tiến độ
 - Giai đoạn hiện tại: **3. Làm rõ từng tính năng**
-- Tính năng đang làm rõ: vùng 4 Dashboard & báo cáo (`reporting`: F-04 đến F-09, F-34); vùng 3 Dữ liệu sàn đã tóm tắt, chờ chuyên gia xác nhận
-- Lần sau bắt đầu từ: Chuyên gia xác nhận tóm tắt vùng Dữ liệu sàn và vùng Dashboard & báo cáo; rồi sang vùng 5 Quảng cáo (`advertising`)
+- Tính năng đang làm rõ: vùng 5 Quảng cáo (`advertising`: F-03, F-10, F-11, F-12, F-13, F-14, F-27), bước 1 (mục đích, ai dùng, đang làm thế nào)
+- Lần sau bắt đầu từ: Vùng Quảng cáo, F-10: chi phí ads hiện tổng hợp tay thế nào, ai làm, ai dùng số đó
 
 Các giai đoạn: 1. Bức tranh tổng thể → 2. Danh sách tính năng → 3. Làm rõ từng tính năng
 
@@ -14,15 +14,15 @@ Trạng thái: `Chưa làm` → `Đang làm` → `Nháp` → `Đã chốt`
 
 | # | Thứ tự làm rõ | Tính năng | Vùng | Ai dùng | Ưu tiên | Trạng thái |
 |---|---|---|---|---|---|---|
-| F-01 | 3 | Tự đồng bộ dữ liệu Shopee hằng ngày cho 8 brand: sản phẩm, đơn hàng, quảng cáo, Live, Video, Affiliate, hoàn/hủy, tiền về ví | Dữ liệu sàn (`marketplace-data`) | Tất cả phòng ban | Phải có | Chưa làm |
-| F-02 | 3 | Đồng bộ dữ liệu TikTok Shop: tổng quan, quảng cáo GMV Max | Dữ liệu sàn (`marketplace-data`) | Tất cả phòng ban | Phải có | Chưa làm |
+| F-01 | 3 | Tự đồng bộ dữ liệu Shopee hằng ngày cho 8 brand: sản phẩm, đơn hàng, quảng cáo, Live, Video, Affiliate, hoàn/hủy, tiền về ví | Dữ liệu sàn (`marketplace-data`) | Tất cả phòng ban | Phải có | Nháp |
+| F-02 | 3 | Đồng bộ dữ liệu TikTok Shop: tổng quan, quảng cáo GMV Max | Dữ liệu sàn (`marketplace-data`) | Tất cả phòng ban | Phải có | Nháp |
 | F-03 | 5 | Gợi ý loại/giữ video trong chiến dịch GMV Max, có người xác nhận mới chạy | Quảng cáo (`advertising`) | Marketing, Vận hành, Video team | Nên có | Chưa làm |
-| F-04 | 4 | Màn hình "Hiểu shop mỗi ngày": việc cần xử lý hôm nay của từng shop | Dashboard & báo cáo (`reporting`) | Tất cả phòng ban | Phải có | Chưa làm |
-| F-05 | 4 | Gom tất cả brand vào một màn hình, so với target tháng | Dashboard & báo cáo (`reporting`) | Tất cả phòng ban | Phải có | Chưa làm |
-| F-06 | 4 | Một dashboard cho mọi brand, mọi sàn | Dashboard & báo cáo (`reporting`) | Tất cả phòng ban | Phải có | Chưa làm |
-| F-07 | 4 | So với hôm qua, cùng kỳ tháng trước và target, chỉ ra nguyên nhân tăng/giảm | Dashboard & báo cáo (`reporting`) | Tất cả phòng ban | Phải có | Chưa làm |
-| F-08 | 4 | Cảnh báo sớm khi ROAS thấp, chi phí tăng, doanh thu tụt | Dashboard & báo cáo (`reporting`) | Vận hành, Marketing | Nên có | Chưa làm |
-| F-09 | 4 | Mỗi sáng 08:30 tự gửi tóm tắt AI vào nhóm Zalo, mỗi brand một tin | Dashboard & báo cáo (`reporting`) | Tất cả phòng ban | Nên có | Chưa làm |
+| F-04 | 4 | Màn hình "Hiểu shop mỗi ngày": việc cần xử lý hôm nay của từng shop | Dashboard & báo cáo (`reporting`) | Tất cả phòng ban | Phải có | Nháp |
+| F-05 | 4 | Gom tất cả brand vào một màn hình, so với target tháng | Dashboard & báo cáo (`reporting`) | Tất cả phòng ban | Phải có | Nháp |
+| F-06 | 4 | Một dashboard cho mọi brand, mọi sàn | Dashboard & báo cáo (`reporting`) | Tất cả phòng ban | Phải có | Nháp |
+| F-07 | 4 | So với hôm qua, cùng kỳ tháng trước và target, chỉ ra nguyên nhân tăng/giảm | Dashboard & báo cáo (`reporting`) | Tất cả phòng ban | Phải có | Nháp |
+| F-08 | 4 | Cảnh báo sớm khi ROAS thấp, chi phí tăng, doanh thu tụt | Dashboard & báo cáo (`reporting`) | Vận hành, Marketing | Nên có | Nháp |
+| F-09 | 4 | Mỗi sáng 08:30 tự gửi tóm tắt AI vào nhóm Zalo, mỗi brand một tin | Dashboard & báo cáo (`reporting`) | Tất cả phòng ban | Nên có | Nháp |
 | F-10 | 5 | Tự tổng hợp chi phí ads tuần/tháng từ Shopee, TikTok, Google, Facebook, thay cho báo cáo làm tay | Quảng cáo (`advertising`) | Kế toán, Vận hành, Marketing, Ban Giám đốc | Phải có | Chưa làm |
 | F-11 | 5 | Agent AI Facebook Ads (mua bên thứ 3): tự tối ưu theo quy tắc, có trần ngân sách | Quảng cáo (`advertising`) | Marketing, Vận hành | Nên có | Chưa làm |
 | F-12 | 5 | Kéo chi phí Facebook Ads vào ERP, xem chi phí theo bài và theo brand | Quảng cáo (`advertising`) | Marketing, Vận hành | Nên có | Chưa làm |
@@ -47,7 +47,7 @@ Trạng thái: `Chưa làm` → `Đang làm` → `Nháp` → `Đã chốt`
 | F-31 | 6 | Lưu link ấn phẩm truyền thông, video… theo từng loại tài liệu | Tài liệu & biểu mẫu (`documents`) | Chưa có | Phải có | Chưa làm |
 | F-32 | 6 | Tạo nhanh văn bản lặp đi lặp lại theo biểu mẫu có sẵn | Tài liệu & biểu mẫu (`documents`) | Chưa có | Phải có | Chưa làm |
 | F-33 | 11 | Kết nối phần mềm kế toán MISA | Thu chi (`finance`) | Chưa có | Để sau | Chưa làm |
-| F-34 | 4 | Báo cáo tồn kho và báo cáo B2B | Dashboard & báo cáo (`reporting`) | B2B (cả phòng), Vận hành, Chuỗi cung ứng, Kế toán | Nên có | Chưa làm |
+| F-34 | 4 | Báo cáo tồn kho và báo cáo B2B | Dashboard & báo cáo (`reporting`) | B2B (cả phòng), Vận hành, Chuỗi cung ứng, Kế toán | Nên có | Nháp |
 | F-35 | 16 | Kết nối với DingTalk, phần mềm kho của Seven Seas (7Smarine, bên cho công ty thuê kho), và nếu được thì Lark (của ByteDance), vì dữ liệu đang nằm nhiều nơi | Kết nối bên ngoài (`integrations`) | Chưa có | Để sau | Chưa làm |
 | F-36 | 10 | Đào tạo: onboarding nhân viên mới, khoá học bắt buộc | Nhân sự & đào tạo (`hr`) | Chưa có | Để sau | Chưa làm |
 | F-37 | 13 | Trao đổi nội bộ: bảng tin, nhắn tin trong hệ thống | Thông báo & trao đổi (`communication`) | Chưa có | Để sau | Chưa làm |

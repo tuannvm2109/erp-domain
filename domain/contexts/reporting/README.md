@@ -1,6 +1,6 @@
 # Dashboard & báo cáo
 
-> Trạng thái: Nháp (đang phỏng vấn) | Người cung cấp: chuyên gia nghiệp vụ (Dev, người phụ trách triển khai) | Cập nhật: 2026-12-03
+> Trạng thái: Nháp (đã đủ 11 bước, chuyên gia xác nhận tóm tắt 2026-12-04) | Người cung cấp: chuyên gia nghiệp vụ (Dev, người phụ trách triển khai) | Cập nhật: 2026-12-04
 
 Nguồn chính của vùng này: báo cáo mẫu "Shopee Daily Brief" ngày 01/12/2026 do chuyên gia cung cấp. Báo cáo này do công cụ của chuyên gia tạo ra (bản 2.6.1), dùng bộ ngưỡng cảnh báo có hiệu lực từ 05/10/2026. Nội dung dưới đây chép lại cách báo cáo đang làm. Chỗ nào báo cáo không nói rõ thì ghi "Chưa rõ".
 
