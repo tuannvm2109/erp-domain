@@ -13,7 +13,7 @@ Trạng thái: `Chưa bắt đầu` → `Nháp` → `Đang review` → `Đã ch�
 | Dashboard & báo cáo | `contexts/reporting/` | Dashboard mọi brand/sàn, so sánh, cảnh báo, tóm tắt sáng, báo cáo tồn kho & B2B | Nháp |
 | Quảng cáo | `contexts/advertising/` | Chi phí và theo dõi ads các nền tảng, Agent AI Facebook Ads, duyệt thay đổi ngân sách | Nháp |
 | Tài liệu & biểu mẫu | `contexts/documents/` | Lưu link ấn phẩm theo loại tài liệu, tạo văn bản theo biểu mẫu | Nháp |
-| Công việc & dự án | `contexts/tasks/` | Giao việc, dự án, kanban, duyệt kết quả | Chưa bắt đầu |
+| Công việc & dự án | `contexts/tasks/` | Giao việc, dự án, kanban, duyệt kết quả | Nháp |
 | Marketing & nội dung | `contexts/marketing-content/` | Viết, duyệt, đăng bài, order media, lịch quay | Chưa bắt đầu |
 | KPI & mục tiêu | `contexts/kpi/` | Số liệu và KPI theo tháng, mục tiêu năm/tháng | Chưa bắt đầu |
 | Nhân sự & đào tạo | `contexts/hr/` | Chấm công, đơn từ, tuyển dụng, đào tạo | Chưa bắt đầu |

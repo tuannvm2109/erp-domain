@@ -2,8 +2,8 @@
 
 ## Tiến độ
 - Giai đoạn hiện tại: **3. Làm rõ từng tính năng**
-- Tính năng đang làm rõ: vùng 6 Tài liệu & biểu mẫu (`documents`: F-31, F-32), bước 2–3
-- Lần sau bắt đầu từ: Chuyên gia xác nhận tóm tắt vùng Tài liệu & biểu mẫu; rồi vùng 7 Công việc (`tasks`)
+- Tính năng đang làm rõ: vùng 7 Công việc & dự án (`tasks`: F-15), bước 4–5
+- Lần sau bắt đầu từ: Vùng Công việc: các trạng thái (cột kanban) của việc; quá hạn thì báo ai; dự án khác việc thế nào
 
 Các giai đoạn: 1. Bức tranh tổng thể → 2. Danh sách tính năng → 3. Làm rõ từng tính năng
 
@@ -44,8 +44,8 @@ Trạng thái: `Chưa làm` → `Đang làm` → `Nháp` → `Đã chốt`
 | F-28 | 15 | Chạy trên server riêng của Eroc, backup hằng ngày | Hạ tầng & bảo mật (`platform`) | Người được phỏng vấn phụ trách triển khai | Nên có | Chưa làm |
 | F-29 | 15 | Tài khoản và mật khẩu shop chuyển vào kho mật khẩu, không để trong Google Sheet | Hạ tầng & bảo mật (`platform`) | Người được phỏng vấn phụ trách triển khai | Nên có | Chưa làm |
 | F-30 | 15 | Chi phí AI có đặt trần hằng tháng | Hạ tầng & bảo mật (`platform`) | Người được phỏng vấn phụ trách triển khai; quản lý và Kế toán dùng | Nên có | Chưa làm |
-| F-31 | 6 | Lưu link ấn phẩm truyền thông, video… theo từng loại tài liệu | Tài liệu & biểu mẫu (`documents`) | Chưa có | Phải có | Chưa làm |
-| F-32 | 6 | Tạo nhanh văn bản lặp đi lặp lại theo biểu mẫu có sẵn | Tài liệu & biểu mẫu (`documents`) | Chưa có | Phải có | Chưa làm |
+| F-31 | 6 | Lưu link ấn phẩm truyền thông, video… theo từng loại tài liệu | Tài liệu & biểu mẫu (`documents`) | Chưa có | Phải có | Nháp |
+| F-32 | 6 | Tạo nhanh văn bản lặp đi lặp lại theo biểu mẫu có sẵn | Tài liệu & biểu mẫu (`documents`) | Chưa có | Phải có | Nháp |
 | F-33 | 11 | Kết nối phần mềm kế toán MISA | Thu chi (`finance`) | Chưa có | Để sau | Chưa làm |
 | F-34 | 4 | Báo cáo tồn kho và báo cáo B2B | Dashboard & báo cáo (`reporting`) | B2B (cả phòng), Vận hành, Chuỗi cung ứng, Kế toán | Nên có | Nháp |
 | F-35 | 16 | Kết nối với DingTalk, phần mềm kho của Seven Seas (7Smarine, bên cho công ty thuê kho), và nếu được thì Lark (của ByteDance), vì dữ liệu đang nằm nhiều nơi | Kết nối bên ngoài (`integrations`) | Chưa có | Để sau | Chưa làm |

@@ -1,6 +1,6 @@
 # Tài liệu & biểu mẫu
 
-> Trạng thái: Nháp (đang phỏng vấn) | Người cung cấp: chuyên gia nghiệp vụ (Dev, người phụ trách triển khai) | Cập nhật: 2026-12-04
+> Trạng thái: Nháp (đã đủ các bước; đã gửi tóm tắt 2026-12-04, chuyên gia không sửa và chuyển vùng) | Người cung cấp: chuyên gia nghiệp vụ (Dev, người phụ trách triển khai) | Cập nhật: 2026-12-04
 
 ## 1. Mục đích
 Giúp tìm nhanh ấn phẩm truyền thông, video… theo từng loại tài liệu (F-31), và tạo nhanh văn bản lặp đi lặp lại theo biểu mẫu có sẵn (F-32).
