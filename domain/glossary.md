@@ -43,6 +43,7 @@ Mỗi khái niệm chỉ có **một** tên trong code. Agent và dev phải dù
 | Việc | `Task` | Một đầu việc giao cho một người, có hạn chót; trạng thái Cần làm, Đang làm, Xong, Tạm dừng, Huỷ, Đang trễ hạn | Làm banner Anker Sale 12.12 (ví dụ) | Việc đang chờ bạn | Công việc | Nháp |
 | Dự án | `Project` | Nhóm nhiều việc của nhiều phòng cho cùng một mục tiêu, có tiến độ chung | Sale 12.12 Anker (ví dụ) | Việc | Công việc | Nháp |
 | Brief (order media) | `Brief` | Yêu cầu làm ấn phẩm truyền thông mà một phòng gửi cho team Video, ghi đơn giản trong một đoạn chữ (brand, loại ấn phẩm, ý tưởng, mục đích, hạn cần). "Order media" là cùng một thứ | Chưa có | Việc (`Task`) | Marketing & nội dung | Nháp |
+| Lịch quay | `ShootingSchedule` | Lịch team Video tự xếp để quay các brief đang làm; chi tiết làm sau | Chưa có | | Marketing & nội dung | Nháp |
 
 ## Thuật ngữ cần chuyên gia định nghĩa
 
@@ -70,7 +71,6 @@ Nêu trong danh sách tính năng (2026-12-03), chưa có định nghĩa:
 - Live, Video, Affiliate (trong dữ liệu Shopee)
 - Đối soát ví
 - Nhịp vận hành
-- Lịch quay
 - Chế độ Tư vấn
 - SOP, chính sách brand, phí sàn
 - Ngân sách phòng ban, đề nghị thanh toán, tạm ứng

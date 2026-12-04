@@ -2,8 +2,8 @@
 
 ## Tiến độ
 - Giai đoạn hiện tại: **3. Làm rõ từng tính năng**
-- Tính năng đang làm rõ: vùng 8 Marketing & nội dung (`marketing-content`: F-16), bước 2–3
-- Lần sau bắt đầu từ: Vùng Marketing & nội dung: sau khi người gửi brief đồng ý ý tưởng thì làm gì tiếp tới lúc đăng, ai đăng; không đồng ý ý tưởng thì sao
+- Tính năng đang làm rõ: vùng 9 KPI & mục tiêu (`kpi`: F-17), bước 1
+- Lần sau bắt đầu từ: Vùng KPI & mục tiêu: hiện KPI theo tháng do ai đặt, cho ai (người, phòng, brand), theo chỉ số nào; nhập số liệu tay những gì
 
 Các giai đoạn: 1. Bức tranh tổng thể → 2. Danh sách tính năng → 3. Làm rõ từng tính năng
 
@@ -29,7 +29,7 @@ Trạng thái: `Chưa làm` → `Đang làm` → `Nháp` → `Đã chốt`
 | F-13 | 5 | Theo dõi ads Shopee/TikTok theo giờ, cảnh báo khi vượt ngưỡng | Quảng cáo (`advertising`) | Marketing, Vận hành | Nên có | Nháp |
 | F-14 | 2 | Thay đổi lớn về ngân sách phải duyệt qua Zalo, có lưu lịch sử thay đổi. Chuyên gia bổ sung: có thể duyệt ngay trên hệ thống | Duyệt dùng chung (`approval`), Quảng cáo (`advertising`) | Marketing, Vận hành | Phải có | Nháp |
 | F-15 | 7 | Giao việc, dự án, kanban, duyệt kết quả | Công việc & dự án (`tasks`) | Tất cả phòng ban | Phải có (chưa ưu tiên cao, chỉ cần nghiệp vụ cơ bản trước) | Nháp |
-| F-16 | 8 | Marketing: viết, duyệt, đăng bài, order media, lịch quay | Marketing & nội dung (`marketing-content`) | Tất cả phòng ban | Phải có (chưa ưu tiên cao, chỉ cần nghiệp vụ cơ bản trước) | Chưa làm |
+| F-16 | 8 | Marketing: viết, duyệt, đăng bài, order media, lịch quay | Marketing & nội dung (`marketing-content`) | Tất cả phòng ban | Phải có (chưa ưu tiên cao, chỉ cần nghiệp vụ cơ bản trước) | Nháp |
 | F-17 | 9 | Số liệu và KPI theo tháng, mục tiêu năm/tháng | KPI & mục tiêu (`kpi`) | Tất cả phòng ban | Phải có (chưa ưu tiên cao, chỉ cần nghiệp vụ cơ bản trước) | Chưa làm |
 | F-18 | 10 | Nhân sự: chấm công, đơn từ, tuyển dụng | Nhân sự & đào tạo (`hr`) | Tất cả phòng ban | Phải có (chưa ưu tiên cao, chỉ cần nghiệp vụ cơ bản trước) | Chưa làm |
 | F-19 | 11 | Thu chi: ngân sách phòng ban, đề nghị thanh toán, tạm ứng | Thu chi (`finance`) | Tất cả phòng ban | Phải có (chưa ưu tiên cao, chỉ cần nghiệp vụ cơ bản trước) | Chưa làm |
