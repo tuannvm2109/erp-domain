@@ -1,6 +1,6 @@
 # Quảng cáo
 
-> Trạng thái: Nháp (đang phỏng vấn) | Người cung cấp: chuyên gia nghiệp vụ (Dev, người phụ trách triển khai) | Cập nhật: 2026-12-04
+> Trạng thái: Nháp (đã đủ 11 bước, chuyên gia xác nhận tóm tắt 2026-12-04) | Người cung cấp: chuyên gia nghiệp vụ (Dev, người phụ trách triển khai) | Cập nhật: 2026-12-04
 
 ## 1. Mục đích
 Gom chi phí và chỉ số quảng cáo của mọi nền tảng (Shopee, TikTok, Google, Facebook) về một chỗ, để thấy GMV bán ra từ quảng cáo tương ứng với bao nhiêu chi phí quảng cáo. Số này ảnh hưởng lớn tới chiến lược. Tính năng: F-03, F-10, F-11, F-12, F-13, F-14, F-27.

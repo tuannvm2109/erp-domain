@@ -2,8 +2,8 @@
 
 ## Tiến độ
 - Giai đoạn hiện tại: **3. Làm rõ từng tính năng**
-- Tính năng đang làm rõ: vùng 5 Quảng cáo (`advertising`: F-03, F-10, F-11, F-12, F-13, F-14, F-27), bước 2–3
-- Lần sau bắt đầu từ: Vùng Quảng cáo: chuyên gia xác nhận tóm tắt vùng; rồi sang vùng 6 Tài liệu & biểu mẫu (`documents`)
+- Tính năng đang làm rõ: vùng 6 Tài liệu & biểu mẫu (`documents`: F-31, F-32), bước 1
+- Lần sau bắt đầu từ: Vùng Tài liệu & biểu mẫu: hiện lưu link ấn phẩm/video ở đâu, ai cần tìm; văn bản lặp lại nào hay phải soạn
 
 Các giai đoạn: 1. Bức tranh tổng thể → 2. Danh sách tính năng → 3. Làm rõ từng tính năng
 
@@ -16,18 +16,18 @@ Trạng thái: `Chưa làm` → `Đang làm` → `Nháp` → `Đã chốt`
 |---|---|---|---|---|---|---|
 | F-01 | 3 | Tự đồng bộ dữ liệu Shopee hằng ngày cho 8 brand: sản phẩm, đơn hàng, quảng cáo, Live, Video, Affiliate, hoàn/hủy, tiền về ví | Dữ liệu sàn (`marketplace-data`) | Tất cả phòng ban | Phải có | Nháp |
 | F-02 | 3 | Đồng bộ dữ liệu TikTok Shop: tổng quan, quảng cáo GMV Max | Dữ liệu sàn (`marketplace-data`) | Tất cả phòng ban | Phải có | Nháp |
-| F-03 | 5 | Gợi ý loại/giữ video trong chiến dịch GMV Max, có người xác nhận mới chạy | Quảng cáo (`advertising`) | Marketing, Vận hành, Video team | Nên có | Chưa làm |
+| F-03 | 5 | Gợi ý loại/giữ video trong chiến dịch GMV Max, có người xác nhận mới chạy | Quảng cáo (`advertising`) | Marketing, Vận hành, Video team | Nên có | Nháp |
 | F-04 | 4 | Màn hình "Hiểu shop mỗi ngày": việc cần xử lý hôm nay của từng shop | Dashboard & báo cáo (`reporting`) | Tất cả phòng ban | Phải có | Nháp |
 | F-05 | 4 | Gom tất cả brand vào một màn hình, so với target tháng | Dashboard & báo cáo (`reporting`) | Tất cả phòng ban | Phải có | Nháp |
 | F-06 | 4 | Một dashboard cho mọi brand, mọi sàn | Dashboard & báo cáo (`reporting`) | Tất cả phòng ban | Phải có | Nháp |
 | F-07 | 4 | So với hôm qua, cùng kỳ tháng trước và target, chỉ ra nguyên nhân tăng/giảm | Dashboard & báo cáo (`reporting`) | Tất cả phòng ban | Phải có | Nháp |
 | F-08 | 4 | Cảnh báo sớm khi ROAS thấp, chi phí tăng, doanh thu tụt | Dashboard & báo cáo (`reporting`) | Vận hành, Marketing | Nên có | Nháp |
 | F-09 | 4 | Mỗi sáng 08:30 tự gửi tóm tắt AI vào nhóm Zalo, mỗi brand một tin | Dashboard & báo cáo (`reporting`) | Tất cả phòng ban | Nên có | Nháp |
-| F-10 | 5 | Tự tổng hợp chi phí ads tuần/tháng từ Shopee, TikTok, Google, Facebook, thay cho báo cáo làm tay | Quảng cáo (`advertising`) | Kế toán, Vận hành, Marketing, Ban Giám đốc | Phải có | Chưa làm |
-| F-11 | 5 | Agent AI Facebook Ads (mua bên thứ 3): tự tối ưu theo quy tắc, có trần ngân sách | Quảng cáo (`advertising`) | Marketing, Vận hành | Nên có | Chưa làm |
-| F-12 | 5 | Kéo chi phí Facebook Ads vào ERP, xem chi phí theo bài và theo brand | Quảng cáo (`advertising`) | Marketing, Vận hành | Nên có | Chưa làm |
-| F-13 | 5 | Theo dõi ads Shopee/TikTok theo giờ, cảnh báo khi vượt ngưỡng | Quảng cáo (`advertising`) | Marketing, Vận hành | Nên có | Chưa làm |
-| F-14 | 2 | Thay đổi lớn về ngân sách phải duyệt qua Zalo, có lưu lịch sử thay đổi. Chuyên gia bổ sung: có thể duyệt ngay trên hệ thống | Duyệt dùng chung (`approval`), Quảng cáo (`advertising`) | Marketing, Vận hành | Phải có | Chưa làm |
+| F-10 | 5 | Tự tổng hợp chi phí ads tuần/tháng từ Shopee, TikTok, Google, Facebook, thay cho báo cáo làm tay | Quảng cáo (`advertising`) | Kế toán, Vận hành, Marketing, Ban Giám đốc | Phải có | Nháp |
+| F-11 | 5 | Agent AI Facebook Ads (mua bên thứ 3): tự tối ưu theo quy tắc, có trần ngân sách | Quảng cáo (`advertising`) | Marketing, Vận hành | Nên có | Nháp |
+| F-12 | 5 | Kéo chi phí Facebook Ads vào ERP, xem chi phí theo bài và theo brand | Quảng cáo (`advertising`) | Marketing, Vận hành | Nên có | Nháp |
+| F-13 | 5 | Theo dõi ads Shopee/TikTok theo giờ, cảnh báo khi vượt ngưỡng | Quảng cáo (`advertising`) | Marketing, Vận hành | Nên có | Nháp |
+| F-14 | 2 | Thay đổi lớn về ngân sách phải duyệt qua Zalo, có lưu lịch sử thay đổi. Chuyên gia bổ sung: có thể duyệt ngay trên hệ thống | Duyệt dùng chung (`approval`), Quảng cáo (`advertising`) | Marketing, Vận hành | Phải có | Nháp |
 | F-15 | 7 | Giao việc, dự án, kanban, duyệt kết quả | Công việc & dự án (`tasks`) | Tất cả phòng ban | Phải có (chưa ưu tiên cao, chỉ cần nghiệp vụ cơ bản trước) | Chưa làm |
 | F-16 | 8 | Marketing: viết, duyệt, đăng bài, order media, lịch quay | Marketing & nội dung (`marketing-content`) | Tất cả phòng ban | Phải có (chưa ưu tiên cao, chỉ cần nghiệp vụ cơ bản trước) | Chưa làm |
 | F-17 | 9 | Số liệu và KPI theo tháng, mục tiêu năm/tháng | KPI & mục tiêu (`kpi`) | Tất cả phòng ban | Phải có (chưa ưu tiên cao, chỉ cần nghiệp vụ cơ bản trước) | Chưa làm |
