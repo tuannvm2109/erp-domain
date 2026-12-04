@@ -3,7 +3,7 @@
 ## Tiến độ
 - Giai đoạn hiện tại: **3. Làm rõ từng tính năng**
 - Tính năng đang làm rõ: vùng 5 Quảng cáo (`advertising`: F-03, F-10, F-11, F-12, F-13, F-14, F-27), bước 2–3
-- Lần sau bắt đầu từ: Vùng Quảng cáo: trần ngân sách Agent có nằm trong ngân sách đã duyệt không; ai bật chế độ Tự động; rồi tóm tắt vùng để xác nhận
+- Lần sau bắt đầu từ: Vùng Quảng cáo: chuyên gia xác nhận tóm tắt vùng; rồi sang vùng 6 Tài liệu & biểu mẫu (`documents`)
 
 Các giai đoạn: 1. Bức tranh tổng thể → 2. Danh sách tính năng → 3. Làm rõ từng tính năng
 

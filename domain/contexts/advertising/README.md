@@ -53,17 +53,25 @@ Chưa có
 ### QT-05: Agent AI Facebook Ads tự tối ưu trong trần ngân sách
 - **Thì:** Agent AI Facebook Ads (mua của bên thứ ba, F-11) được tự tắt quảng cáo kém và tự dồn tiền sang quảng cáo tốt, theo quy tắc cài sẵn. Tổng chi trong ngày không vượt trần ngân sách do Trưởng phòng Marketing đặt.
 - **Ví dụ (chuyên gia xác nhận):** Agent tự tắt quảng cáo có ROAS dưới 5x, dồn tiền sang quảng cáo tốt; tổng chi trong ngày không vượt trần 10 triệu do Trưởng phòng Marketing đặt.
-- **Chưa rõ:** trần ngân sách của Agent có phải nằm trong ngân sách đã duyệt (QT-04) không; Agent có được tự bật lại quảng cáo đã tắt không.
+- **Trần nằm trong ngân sách đã duyệt:** tổng chi của Agent không được vượt ngân sách đã duyệt; muốn chi thêm phải xin duyệt theo QT-04.
+- **Chưa rõ:** Agent có được tự bật lại quảng cáo đã tắt không.
 
 ### QT-06: Gợi ý loại/giữ video GMV Max: tự động hoặc duyệt tay
 - **Thì:** gợi ý loại hoặc giữ video trong chiến dịch GMV Max của TikTok (F-03) có hai chế độ:
   - **Tự động:** Agent AI tự áp dụng gợi ý.
   - **Duyệt tay:** người chạy ads của brand xác nhận thì mới áp dụng.
 - **Ví dụ (giả định):** hệ thống gợi ý "loại video A của Anker vì 3 ngày không ra đơn". Chế độ Tự động: video A bị loại ngay. Chế độ Duyệt tay: người chạy ads TikTok của Anker bấm đồng ý thì video A mới bị loại.
-- **Chưa rõ:** ai được bật/tắt chế độ Tự động; chế độ đặt theo brand hay theo chiến dịch.
+- **Ai bật/tắt chế độ Tự động:** nhân viên chạy ads của brand, vì GMV Max thuộc quyền của người đó.
+- **Chưa rõ:** chế độ đặt theo brand hay theo chiến dịch.
 
 ## 6. Vai trò và quyền
-Chưa có
+| Vai trò | Được làm gì | Không được làm gì |
+|---|---|---|
+| Nhân viên chạy ads (Performance Marketing) | Chạy quảng cáo trong ngân sách đã duyệt; bật/tắt chế độ Tự động và duyệt tay gợi ý GMV Max (QT-06); gửi yêu cầu vượt ngân sách (QT-04) | Chi vượt ngân sách đã duyệt khi chưa được duyệt |
+| Trưởng phòng Marketing | Đặt trần ngân sách cho Agent AI (QT-05); duyệt cấp 1 yêu cầu vượt ngân sách (QT-04) | |
+| Kế toán trưởng, CFO, CEO | Duyệt lần lượt yêu cầu vượt ngân sách (QT-04) | |
+| Kế toán | Dùng chi phí quảng cáo tính lãi lỗ thực tế | |
+| Ban Giám đốc | Xem chi phí từng brand so với doanh số, chi phí từng kênh | |
 
 ## 7. Thông báo
 | Khi nào | Báo ai | CC |
