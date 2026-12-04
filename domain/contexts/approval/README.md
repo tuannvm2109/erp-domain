@@ -93,6 +93,12 @@ Chuyên gia yêu cầu làm quy trình duyệt cơ bản trước, chưa cần t
 - **Không áp dụng:** việc liên quan tới tiền: không được chọn người duyệt, luôn đi đúng luồng QT-02 (chuyên gia xác nhận).
 - **Chưa rõ:** hệ thống có gợi ý sẵn luồng mặc định (theo QT-01) để người gửi sửa, hay người gửi chọn từ đầu.
 
+### QT-10: Plan marketing và phiếu quà tặng do cấp cao hơn người lập duyệt
+- **Khi:** có plan marketing hoặc phiếu quà tặng cần duyệt.
+- **Thì:** cấp cao hơn phòng lập ra nó duyệt. Plan marketing của một phòng: người đứng đầu phòng đó duyệt (ví dụ plan của phòng B2B do Giám đốc B2B duyệt). Plan marketing chung của công ty: CEO duyệt. Phiếu quà tặng: phòng nào lập thì cấp cao hơn của phòng đó duyệt, sau đó vẫn phải qua Kế toán (chuyên gia chốt 2026-12-04).
+- **Ví dụ (giả định):** phòng B2B lập plan marketing tháng 12 cho chuỗi CellphoneS: Giám đốc B2B duyệt. Plan marketing chung dịp Tết của công ty: CEO duyệt. Nhân viên Booking lập phiếu quà tặng 20 tai nghe cho KOC: trưởng phòng Booking duyệt, rồi chuyển Kế toán.
+- **Chưa rõ:** "cấp cao hơn" khi người lập chính là trưởng phòng (Ban giám đốc hay CEO); Kế toán làm gì ở bước của mình (duyệt hay chỉ ghi nhận).
+
 ## 6. Vai trò và quyền
 Chưa có
 
@@ -119,4 +125,5 @@ Về biểu mẫu: các loại xin chi phí đã có rất nhiều biểu mẫu 
 - [x] Đơn nghỉ phép: quản lý trực tiếp duyệt trước rồi tới Nhân sự, hay cả hai cùng duyệt, hay một trong hai là đủ? → Quản lý trực tiếp trước rồi Nhân sự (đã chốt ở `contexts/hr/` QT-02).
 - [x] Ai được cấp quyền tự duyệt cho nhân viên (bài viết, media, ads)? → Người đang duyệt loại đó (QT-01).
 - [ ] Số liệu cụ thể cần xem về duyệt.
-- [ ] Các loại khác (đề nghị thanh toán, tạm ứng, kết quả công việc, phiếu kho…) ai duyệt? Đã rõ: phiếu xuất kho do trưởng phòng Kho (QT-01); kết quả công việc không cần duyệt (`contexts/tasks/` QT-02); thanh toán, tạm ứng để sau cùng phần kế toán. Còn: phiếu quà tặng, plan marketing.
+- [x] Các loại khác (đề nghị thanh toán, tạm ứng, kết quả công việc, phiếu kho…) ai duyệt? Đã rõ: phiếu xuất kho do trưởng phòng Kho (QT-01); kết quả công việc không cần duyệt (`contexts/tasks/` QT-02); thanh toán, tạm ứng để sau cùng phần kế toán. Phiếu quà tặng, plan marketing: cấp cao hơn người lập duyệt; phiếu quà tặng qua thêm Kế toán (QT-10).
+- [ ] QT-10: người lập là trưởng phòng thì "cấp cao hơn" là ai; Kế toán ở bước phiếu quà tặng duyệt hay chỉ ghi nhận.

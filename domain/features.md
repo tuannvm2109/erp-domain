@@ -3,7 +3,7 @@
 ## Tiến độ
 - Giai đoạn hiện tại: **3. Làm rõ từng tính năng**
 - Tính năng đang làm rõ: đã đi hết 16 vùng (tất cả Nháp). Câu hỏi mở OQ-001 đến OQ-006 đã trả lời; OQ-007 (máy chủ) chờ dev đề xuất. Tiếp: mục 10 của từng vùng
-- Lần sau bắt đầu từ: (vùng Nền tảng xong, chỉ còn OQ-007 chờ dev) mục 10 vùng Duyệt (vùng Tổ chức xong, trừ QT-06 thu chi để sau cùng phần kế toán): phiếu quà tặng và plan marketing do ai duyệt?
+- Lần sau bắt đầu từ: (vùng Nền tảng xong, chỉ còn OQ-007 chờ dev) mục 10 vùng Duyệt (vùng Tổ chức xong, trừ QT-06 thu chi để sau cùng phần kế toán): QT-10: trưởng phòng tự lập plan/phiếu quà tặng thì ai duyệt (đề xuất: CEO); Kế toán ở bước phiếu quà tặng duyệt (có thể trả về) hay chỉ ghi nhận?
 
 Các giai đoạn: 1. Bức tranh tổng thể → 2. Danh sách tính năng → 3. Làm rõ từng tính năng
 
