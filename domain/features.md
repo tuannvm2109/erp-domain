@@ -2,8 +2,8 @@
 
 ## Tiến độ
 - Giai đoạn hiện tại: **3. Làm rõ từng tính năng**
-- Tính năng đang làm rõ: vùng 15 Hạ tầng & bảo mật (`platform`: F-28 đến F-30), F-30 xong (Nháp), tiếp F-28, F-29
-- Lần sau bắt đầu từ: Vùng Trợ lý AI: Vùng Hạ tầng: Vùng Hạ tầng: duyệt gói đề xuất backup (hằng ngày, giữ 30 ngày) và kho mật khẩu (ai phụ trách shop nào xem mật khẩu shop đó)
+- Tính năng đang làm rõ: vùng 16 Kết nối bên ngoài (`integrations`: F-35), bước 1. Vùng 15 xong (Nháp)
+- Lần sau bắt đầu từ: Vùng Kết nối bên ngoài: hỏi OQ-004 (hệ thống lấy file từ DingTalk, gửi file lên DingTalk, hay cả hai) và kết nối phần mềm kho Seven Seas để làm gì
 
 Các giai đoạn: 1. Bức tranh tổng thể → 2. Danh sách tính năng → 3. Làm rõ từng tính năng
 
@@ -41,8 +41,8 @@ Trạng thái: `Chưa làm` → `Đang làm` → `Nháp` → `Đã chốt`
 | F-25 | 14 | AI soạn nháp báo cáo tháng, kế hoạch ngân sách, đối soát ví với đơn hàng để người duyệt | Trợ lý AI (`ai-assistant`) | Tất cả phòng ban | Nên có (nâng cấp dần; chủ yếu cần kết nối được với Claude) | Nháp |
 | F-26 | 14 | Chatbot trực đêm trả lời khách trên Shopee/TikTok từ 22:00 đến 08:00, ca khó chuyển cho ca sáng | Trợ lý AI (`ai-assistant`) | Chưa có | Để sau | Chưa làm |
 | F-27 | 5 | Tự động chỉnh ngân sách ads Shopee/TikTok | Quảng cáo (`advertising`) | Chưa có | Để sau | Chưa làm |
-| F-28 | 15 | Chạy trên server riêng của Eroc, backup hằng ngày | Hạ tầng & bảo mật (`platform`) | Người được phỏng vấn phụ trách triển khai | Nên có | Chưa làm |
-| F-29 | 15 | Tài khoản và mật khẩu shop chuyển vào kho mật khẩu, không để trong Google Sheet | Hạ tầng & bảo mật (`platform`) | Người được phỏng vấn phụ trách triển khai | Nên có | Chưa làm |
+| F-28 | 15 | Chạy trên server riêng của Eroc, backup hằng ngày | Hạ tầng & bảo mật (`platform`) | Người được phỏng vấn phụ trách triển khai | Nên có | Nháp |
+| F-29 | 15 | Tài khoản và mật khẩu shop chuyển vào kho mật khẩu, không để trong Google Sheet | Hạ tầng & bảo mật (`platform`) | Người được phỏng vấn phụ trách triển khai | Nên có | Nháp |
 | F-30 | 15 | Chi phí AI có đặt trần hằng tháng | Hạ tầng & bảo mật (`platform`) | Người được phỏng vấn phụ trách triển khai; quản lý và Kế toán dùng | Nên có | Nháp |
 | F-31 | 6 | Lưu link ấn phẩm truyền thông, video… theo từng loại tài liệu | Tài liệu & biểu mẫu (`documents`) | Chưa có | Phải có | Nháp |
 | F-32 | 6 | Tạo nhanh văn bản lặp đi lặp lại theo biểu mẫu có sẵn | Tài liệu & biểu mẫu (`documents`) | Chưa có | Phải có | Nháp |

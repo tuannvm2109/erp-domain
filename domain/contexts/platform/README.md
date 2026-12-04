@@ -8,10 +8,13 @@ Giữ hệ thống chạy ổn, an toàn và không tốn chi phí ngoài kiểm
 ## 2. Thuật ngữ
 | Tiếng Việt | Tên trong code | Định nghĩa | Ví dụ thật | Dễ nhầm với |
 |---|---|---|---|---|
+| Bản sao lưu | `Backup` | Bản chép toàn bộ dữ liệu hệ thống, tự tạo mỗi đêm, giữ 30 ngày gần nhất | Bản sao lưu đêm 03/12 | Chưa có |
+| Kho mật khẩu | `PasswordVault` | Nơi cất tài khoản và mật khẩu shop trên các sàn, thay cho Google Sheet; xem theo phân quyền, có ghi lại ai xem | Mật khẩu shop Shopee của một brand | Chưa có |
 | Ngân sách AI | `AiBudget` | Mức chi tối đa cho AI trong một tháng, có báo ngưỡng; Ban giám đốc có thể duyệt mở thêm | Chưa có số thật | Ngân sách phòng ban (`DepartmentBudget`) |
 
 ## 3. Đối tượng
-Chưa có.
+- Mục mật khẩu (`ShopCredential`): shop (`shop`), tên đăng nhập (`username`), mật khẩu (`password`). Các thông tin khác: Chưa có.
+- Lịch sử xem mật khẩu (`CredentialViewLog`): ai xem (`viewedBy`), xem mục nào (`credential`), lúc nào (`viewedAt`).
 
 ## 4. Vòng đời / trạng thái
 Chưa có.
@@ -35,20 +38,33 @@ Chưa có.
 - **Thì:** chỉ người được phân quyền mới dùng được. Ban giám đốc cấp quyền cho từng người; trưởng phòng chỉ cấp cho người trong phòng mình (agent đề xuất, chuyên gia đồng ý 2026-12-04). Mặc định ai có: Chưa có.
 - **Ví dụ (giả định):** nhân viên chưa được cấp quyền thì không thấy nút AI chuyên nghiệp.
 
+### QT-04: Sao lưu dữ liệu hằng đêm
+- **Khi:** mỗi đêm.
+- **Thì:** hệ thống tự sao lưu toàn bộ dữ liệu một lần, giữ 30 bản gần nhất (30 ngày), bản cũ hơn tự xoá. Hệ thống chạy trên server riêng của Eroc (thuê hay tự đặt: Chưa có). Sao lưu lỗi thì báo người phụ trách triển khai (agent đề xuất, chuyên gia đồng ý 2026-12-04).
+- **Ví dụ (giả định):** ngày 04/12 còn các bản từ 05/11 đến 03/12; đêm 04/12 tạo bản mới, bản 05/11 bị xoá. Đêm 05/12 sao lưu lỗi: sáng ra người phụ trách triển khai nhận báo lỗi.
+
+### QT-05: Ai xem được mật khẩu shop
+- **Khi:** có người mở mật khẩu shop trong kho mật khẩu.
+- **Thì:** nhân viên phụ trách shop nào xem được mật khẩu shop đó; trưởng phòng xem được mật khẩu các shop trong phòng mình; Ban giám đốc xem tất cả. Mỗi lần xem, hệ thống ghi lại ai xem, lúc nào (agent đề xuất, chuyên gia đồng ý 2026-12-04).
+- **Ví dụ (giả định):** nhân viên A phụ trách brand X (Shopee, TikTok Shop) xem được mật khẩu 2 shop đó, không xem được shop brand Y của nhân viên B. Trưởng phòng Vận hành xem được cả hai. Ngày 04/12 lúc 9:15 A mở mật khẩu shop Shopee brand X: lịch sử ghi "A, shop Shopee brand X, 04/12 9:15".
+
 ## 6. Vai trò và quyền
 | Vai trò | Được làm gì | Không được làm gì |
 |---|---|---|
-| Ban giám đốc | Duyệt mở thêm ngân sách AI; cấp quyền AI chuyên nghiệp cho từng người | Chưa có |
-| Trưởng phòng | Cấp quyền AI chuyên nghiệp cho người trong phòng mình | Không cấp cho người phòng khác |
+| Ban giám đốc | Duyệt mở thêm ngân sách AI; cấp quyền AI chuyên nghiệp cho từng người; xem mọi mật khẩu shop | Chưa có |
+| Trưởng phòng | Cấp quyền AI chuyên nghiệp cho người trong phòng mình; xem mật khẩu shop trong phòng mình | Không cấp quyền/xem mật khẩu của phòng khác |
+| Nhân viên | Xem mật khẩu shop mình phụ trách | Không xem shop người khác phụ trách |
+| Người phụ trách triển khai | Nhận báo khi sao lưu lỗi | Chưa có |
 
 ## 7. Thông báo
 Báo ngưỡng chi tiêu AI ở 80%, 90%, 95%, 100% (QT-01), gửi Ban giám đốc.
+Sao lưu lỗi: báo người phụ trách triển khai (QT-04).
 
 ## 8. Liên quan tới vùng khác
 | Vùng khác | Liên quan thế nào | Ví dụ |
 |---|---|---|
 | Trợ lý AI (`ai-assistant`) | Chi phí AI phát sinh từ trợ lý; quyền AI chuyên nghiệp | Bấm AI chuyên nghiệp tốn nhiều hơn |
-| Tổ chức (`organization`) | Phân quyền AI chuyên nghiệp | Chưa có |
+| Tổ chức (`organization`) | Phân quyền AI chuyên nghiệp; ai phụ trách shop/brand nào quyết định ai xem mật khẩu | Nhân viên phụ trách brand X xem mật khẩu shop brand X |
 
 ## 9. Số liệu và báo cáo
 Chưa có.
@@ -56,4 +72,5 @@ Chưa có.
 ## 10. Câu hỏi chưa trả lời
 - [ ] Ngân sách AI mỗi tháng bao nhiêu tiền?
 - [ ] Mặc định ai có quyền AI chuyên nghiệp?
-- [ ] F-28 server riêng, backup; F-29 kho mật khẩu: chưa hỏi.
+- [ ] Server riêng: thuê hay tự đặt tại công ty?
+- [ ] Ai được thêm/sửa mật khẩu shop trong kho? Đổi mật khẩu thì có cần báo ai không?
