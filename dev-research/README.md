@@ -22,7 +22,7 @@ Mỗi nhận định trong các file được đánh dấu:
 | Lazada | F-01 (ưu tiên thấp) | ✅ Có (Open Platform) | Self-Developed (doanh nghiệp) | 🟢 Thấp | [lazada.md](lazada.md) |
 | Meta (Facebook) Ads | F-10, F-11, F-12 | ✅ Có (Marketing API) | App + quyền `ads_read`, có thể cần App Review | 🟢 Thấp nếu chỉ đọc tài khoản của mình | [meta-google-ads.md](meta-google-ads.md) |
 | Google Ads | F-10 | ✅ Có (Google Ads API) | Xin Basic Access, cần brand verification | 🟠 Trung bình: thời gian duyệt | [meta-google-ads.md](meta-google-ads.md) |
-| Zalo | F-09, F-14 | ✅ Có (OA OpenAPI + nhóm GMF) | Zalo OA doanh nghiệp + gói dịch vụ | 🔴 Cao: **không gửi được vào nhóm Zalo cá nhân hiện có** | [zalo.md](zalo.md) |
+| Zalo | F-09, F-14 | ✅ OA OpenAPI + nhóm GMF; 🟡 **Zalo Bot Platform** (chuyên gia chọn, 2026-12-04) | Bot Token (Zalo Bot) hoặc OA doanh nghiệp | 🟠 Trung bình: cần thử bot gửi được vào nhóm chưa | [zalo.md](zalo.md) |
 | DingTalk | F-35 | ✅ Có (bot nhóm, Open Platform) | Admin tổ chức DingTalk tạo app | 🟢 Thấp cho gửi tin; ❓ cho đọc file | [dingtalk-lark.md](dingtalk-lark.md) |
 | Lark | F-35 ("nếu được") | ✅ Có (open.larksuite.com) | Custom app trong tổ chức Lark | 🟢 Thấp; bản free giới hạn 10.000 lượt/tháng | [dingtalk-lark.md](dingtalk-lark.md) |
 | MISA AMIS Kế toán | F-33 | ✅ Có kết nối API | Bật trong AMIS, xin tài liệu dev từ MISA | 🟠 Trung bình: chủ yếu chiều **đẩy vào** MISA | [misa.md](misa.md) |

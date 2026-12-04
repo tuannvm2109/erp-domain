@@ -2,9 +2,20 @@
 
 Liên quan: F-09 (08:30 mỗi sáng gửi tóm tắt AI vào nhóm Zalo, mỗi brand một tin), F-14 (thay đổi lớn về ngân sách phải duyệt qua Zalo).
 
-## ⚠️ Điểm mấu chốt
-API chính thức của Zalo dành cho **Zalo Official Account (OA)**, không dành cho tài khoản cá nhân.
-→ Hệ thống **không gửi được vào các nhóm Zalo cá nhân mà nhân viên đang dùng**. Chỉ gửi được vào **nhóm GMF do OA tạo và quản lý**.
+## Cập nhật 2026-12-04: Zalo Bot Platform (chuyên gia chọn — integrations QT-05)
+
+Research lần đầu bỏ sót sản phẩm này. **Zalo Bot Platform** (`bot.zapps.me`, tài liệu `bot.zaloplatforms.com`) tách biệt với Zalo OA:
+- 🟡 Tạo bot bằng tài khoản Zalo tại bot.zapps.me, nhận Bot Token, cấu hình webhook. [8]
+- 🟡 Có SDK Python/Node và API dạng `sendMessage(chat_id, text)` tại `https://bot-api.zapps.me`. [9][10]
+- 🟡 Có node n8n cho Zalo Bot Platform. [10]
+- ❓ **Gửi vào nhóm:** nguồn không thống nhất — một tài liệu tích hợp ghi Bot API hỗ trợ cả chat 1-1 và nhóm, bản khác ghi "thử nghiệm, chỉ hỗ trợ 1-1". [11][12]
+
+**Việc phải làm trước khi code F-09:** tạo 1 bot, thêm vào một nhóm Zalo thử, gửi 1 tin qua API. Nếu không gửi được vào nhóm → quay lại phương án GMF (bên dưới) hoặc gửi 1-1 cho từng người.
+Thiết kế đã để sẵn: `integration.zalo_target(chat_id)` + `integration.outbound_message`, nên đổi kênh không phải sửa mô hình.
+
+## ⚠️ Điểm mấu chốt (Zalo OA)
+API chính thức của **Zalo Official Account (OA)** không dành cho tài khoản cá nhân.
+→ Qua OA, hệ thống **không gửi được vào các nhóm Zalo cá nhân mà nhân viên đang dùng**. Chỉ gửi được vào **nhóm GMF do OA tạo và quản lý**.
 
 ## Nhóm GMF (Group Management Function)
 - ✅ GMF là nhóm chat do OA doanh nghiệp tạo và quản lý; chỉ dành cho OA đang dùng Gói dịch vụ OA. [1]
@@ -31,3 +42,8 @@ API chính thức của Zalo dành cho **Zalo Official Account (OA)**, không d�
 5. Zalo Solutions, Bảng giá dịch vụ OA: https://zalo.solutions/oa/pricing
 6. Subiz, Chi phí sử dụng Zalo OA: https://subiz.com.vn/blog/chi-phi-su-dung-zalo-oa.html
 7. Ví dụ thư viện không chính thức: https://app.unpkg.com/@warriorteam/zalo-personal@1.4.1/files/HUONG_DAN_SU_DUNG.md
+8. chat-sdk.dev, Zalo Bot setup: https://chat-sdk.dev/adapters/community/zalo
+9. Context7, Zalo Bot Platform docs: https://context7.com/websites/bot_zaloplatforms/llms.txt?tokens=10000
+10. n8n node Zalo Bot: https://frontend-f26.pages.dev/package/n8n-nodes-zalo-bot-me/zalobot/Default:Send%20Message
+11. OpenClaw, Zalo channel (bản TH: 1-1 và nhóm): https://docs.openclaw.ai/th/channels/zalo
+12. OpenClaw, Zalo channel (bản 2026.3: thử nghiệm, chỉ 1-1): https://app.unpkg.com/openclaw@2026.3.23-2/files/docs/channels/zalo.md

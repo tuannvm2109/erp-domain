@@ -21,6 +21,56 @@ Sau khi trả lời: cập nhật tài liệu vùng liên quan, rồi chuyển c
 - Người hỏi: agent (phỏng vấn) — 2026-12-04
 - Ngữ cảnh: mục 10 vùng Nền tảng. Chuyên gia chưa quyết, nhờ dev đề xuất.
 - Câu hỏi: Hệ thống chạy trên máy chủ thuê theo tháng (đám mây) hay máy đặt tại công ty? Dev đề xuất kèm chi phí, ưu nhược điểm để chuyên gia chọn.
+- Đề xuất của dev (2026-12-04, chi tiết `design/infrastructure.md`): **thuê máy chủ đám mây tại Việt Nam** (8 CPU, 16 GB RAM, khoảng 1–2,5 triệu đồng/tháng), sao lưu mỗi đêm sang một nơi khác. Lý do: không lo mất điện, mất mạng ở văn phòng; sếp và nhân viên ở xa vẫn vào được; không tốn tiền mua máy. Máy vẫn là máy riêng của Eroc, chỉ Eroc có quyền.
+- Trả lời:
+
+### OQ-008: Nhân viên có được hỏi trợ lý AI doanh số của brand mình không phụ trách không?
+- Vùng: Trợ lý AI, Tổ chức
+- Người hỏi: dev — 2026-12-04
+- Ngữ cảnh: Vùng Tổ chức QT-04 ghi "ai cũng xem được báo cáo bán hàng của mọi brand". Vùng Trợ lý AI QT-05 lại có ví dụ "nhân viên chỉ phụ trách Anker hỏi doanh số brand khác thì trợ lý báo không có quyền xem". Hai chỗ đang ngược nhau.
+- Câu hỏi: Nhân viên Vận hành phụ trách Anker mở dashboard có xem được doanh số Sharp không? Hỏi trợ lý AI thì sao? (Thiết kế đang cho xem được cả hai, theo QT-04.)
+- Trả lời:
+
+### OQ-009: Nhân sự có phải là một phòng riêng không?
+- Vùng: Tổ chức
+- Người hỏi: dev — 2026-12-04
+- Ngữ cảnh: Rất nhiều quy tắc nhắc "phòng Nhân sự", nhưng danh sách 10 phòng ban trong `overview.md` không có Nhân sự.
+- Câu hỏi: Nhân sự là phòng riêng có trưởng phòng, hay là vài người nằm trong phòng khác (ví dụ Kế toán)? (Thiết kế đang để là phòng riêng.)
+- Trả lời:
+
+### OQ-010: Có đưa phiếu lương vào hệ thống không?
+- Vùng: Nhân sự, Tổ chức
+- Người hỏi: dev — 2026-12-04
+- Ngữ cảnh: Tổ chức QT-05 ghi nhân viên xem được lương của mình, Kế toán/Nhân sự/BGĐ xem lương mọi người. Vùng Nhân sự lại ghi lương vẫn tính ngoài hệ thống.
+- Câu hỏi: Mỗi tháng Nhân sự có tải bảng lương (Excel) lên để từng người xem phiếu lương của mình không? Hay hệ thống không cần chứa lương?
+- Trả lời:
+
+### OQ-011: Trưởng phòng có được chia quyền cho người phòng khác không?
+- Vùng: Tổ chức (QT-10)
+- Người hỏi: dev — 2026-12-04
+- Ngữ cảnh: QT-10 ghi "cấp cao hơn có thể chia sẻ quyền, kể cả cho người khác phòng". Ví dụ trong QT-10 là Trưởng phòng Kho tích quyền "xem tồn kho" cho nhân viên Vận hành.
+- Câu hỏi: (a) Trưởng phòng nào cũng chia quyền của phòng mình cho người phòng khác được; hay (b) chỉ Ban Giám đốc và Nhân sự mới chia chéo phòng? (Thiết kế đang để (b); ví dụ của QT-10 nghiêng về (a).)
+- Trả lời:
+
+### OQ-012: Ban Giám đốc có xem được mọi đơn duyệt không?
+- Vùng: Duyệt (QT-08)
+- Người hỏi: dev — 2026-12-04
+- Ngữ cảnh: QT-08 ghi chỉ người gửi, người duyệt trong luồng và người được CC xem được đơn. Chưa rõ BGĐ.
+- Câu hỏi: CEO có cần mở xem được mọi đơn (đơn nghỉ, bài viết, phiếu quà tặng…) kể cả khi không nằm trong luồng duyệt không?
+- Trả lời:
+
+### OQ-013: Tên chiến dịch quảng cáo đặt theo quy ước nào?
+- Vùng: Quảng cáo (QT-02)
+- Người hỏi: dev — 2026-12-04
+- Ngữ cảnh: Tài khoản quảng cáo dùng chung nhiều brand thì hệ thống nhận brand qua tên chiến dịch.
+- Câu hỏi: Dev đề xuất tên chiến dịch bắt đầu bằng mã brand và dấu gạch dưới, ví dụ `ANKER_Sale12.12`, `HAVIT_Tet`. Team ads dùng được quy ước này không? Hiện các tài khoản Facebook/Google có tách riêng theo brand không?
+- Trả lời:
+
+### OQ-014: Số liệu bán B2B đang nằm ở đâu?
+- Vùng: Dashboard & báo cáo (QT-21)
+- Người hỏi: dev — 2026-12-04
+- Ngữ cảnh: Báo cáo B2B cần doanh số bán sỉ cho chuỗi (Thế Giới Di Động, CellphoneS…) nhưng chưa biết lấy số từ đâu.
+- Câu hỏi: Doanh số B2B hiện ghi ở đâu: file Excel, phần mềm Seven Seas (phiếu xuất cho chuỗi), MISA, hay chỗ khác? Ai đang giữ file đó?
 - Trả lời:
 
 ## Đã trả lời

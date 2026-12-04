@@ -10,6 +10,8 @@
 5. `domain/contexts/<vung>/README.md`: chi tiết vùng đang làm.
 6. `domain/decisions/`: các quyết định đã chốt.
 
+`design/` là thiết kế kỹ thuật (kiến trúc, mô hình dữ liệu, phân quyền, bộ máy duyệt, schema PostgreSQL chạy được). Khi lập trình: đọc `design/README.md` trước; mô hình dữ liệu phải khớp `design/schema/`. Nghiệp vụ trong `domain/` thay đổi thì cập nhật `design/` theo. Chế độ Phỏng vấn không đọc, không sửa thư mục này.
+
 `dev-research/` là ghi chú kỹ thuật của dev về API bên ngoài (Shopee, TikTok, Zalo, MISA…). Dùng khi thiết kế / lập trình. **Không phải nghiệp vụ**: chế độ Phỏng vấn không đọc, không sửa thư mục này, và không dùng nó để gợi ý câu trả lời cho chuyên gia.
 
 ## Ba chế độ làm việc
