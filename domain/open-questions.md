@@ -16,15 +16,15 @@ Sau khi trả lời: cập nhật tài liệu vùng liên quan, rồi chuyển c
 
 ## Đang mở
 
+## Đã trả lời
+
 ### OQ-006: Team Booking KOL/KOC và Trưởng Affiliate thuộc phòng nào?
 - Đã trả lời một phần (2026-12-04): Booking KOL/KOC là phòng riêng.
 - Vùng: Tổ chức, Dashboard & báo cáo
 - Người hỏi: agent (phỏng vấn) — 2026-12-04
 - Ngữ cảnh: chuyên gia cho biết có Trưởng Affiliate riêng, thuộc team Booking KOL/KOC. Danh sách 10 phòng ban trong `overview.md` chưa có team này.
 - Câu hỏi: Team Booking KOL/KOC nằm trong phòng nào (ví dụ Marketing)? Trưởng Affiliate có ngang trưởng bộ phận không?
-- Trả lời:
-
-## Đã trả lời
+- Trả lời (2026-12-04): Booking KOL/KOC là phòng riêng; Trưởng Affiliate chính là trưởng phòng này. Không có phòng Affiliate riêng. Điều chỉnh tỷ lệ affiliate trên sàn do nhân viên Vận hành quyết định.
 
 ### OQ-005: "Video team" thuộc phòng nào?
 - Thêm (2026-12-04): team Video hiện quản lý luôn các bạn Content. Vẫn chưa rõ team Video nằm trong phòng nào trong 10 phòng.

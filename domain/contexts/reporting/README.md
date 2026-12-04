@@ -190,7 +190,7 @@ Chuyển mức: Vàng lặp 2 ngày liền thì lên Đỏ (QT-07). Trạng thá
   - Affiliate → Trưởng Affiliate (thuộc team Booking KOL/KOC).
   - Các kênh, yếu tố khác (ví dụ giỏ hàng sản phẩm) → nhân viên Vận hành của shop.
 - **Ví dụ (giả định):** GMV Live MTD của shop Sharp giảm 35% so với tháng trước (≤ -30%) → cảnh báo Vàng R8 gửi Trưởng phòng Live, CC nhân viên Vận hành phụ trách Sharp.
-- Team Booking KOL/KOC là phòng riêng (2026-12-04). **Chưa rõ:** Trưởng Affiliate có phải trưởng phòng này không.
+- Team Booking KOL/KOC là phòng riêng; Trưởng Affiliate chính là trưởng phòng Booking KOL/KOC. Không có phòng Affiliate riêng. Việc điều chỉnh tỷ lệ affiliate trên sàn do nhân viên Vận hành quyết định (2026-12-04).
 
 ### QT-16: Chỉ Dev và Trưởng phòng Vận hành được sửa ngưỡng cảnh báo
 - **Thì:** chỉ Dev và Trưởng phòng Vận hành được đổi các ngưỡng Vàng/Đỏ của R1–R10. Mỗi lần đổi tạo phiên bản ngưỡng mới, ghi ngày hiệu lực.
@@ -286,7 +286,7 @@ Chỉ số trong bảng: doanh số, số đơn, khách vào, người mua, lư�
 - [x] "Người phụ trách dữ liệu" (cảnh báo DATA) là ai? → Không gửi riêng; số liệu đáng ngờ đưa hết lên dashboard chung (QT-11).
 - [x] Kênh Affiliate do ai phụ trách? → Trưởng Affiliate, team Booking KOL/KOC. Yếu tố khác → nhân viên Vận hành (QT-15).
 - [x] Team Booking KOL/KOC thuộc phòng nào? → Phòng riêng (2026-12-04).
-- [ ] Trưởng Affiliate có phải trưởng phòng Booking KOL/KOC không? (OQ-006)
+- [x] Trưởng Affiliate có phải trưởng phòng Booking KOL/KOC không? → Đúng, là một người (OQ-006).
 - [x] Ai được sửa bộ ngưỡng cảnh báo? → Dev và Trưởng phòng Vận hành (QT-16).
 - [ ] F-07 ghi "so với hôm qua", nhưng báo cáo mẫu so với cùng ngày tháng trước và trung vị cùng thứ. Có cần thêm so với hôm qua không?
 - [x] Cảnh báo có cần trạng thái xử lý không? → Có, nhưng giai đoạn sau; giai đoạn đầu chỉ bật cảnh báo (QT-17).

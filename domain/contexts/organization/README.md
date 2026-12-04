@@ -17,7 +17,7 @@ Về các vị trí trưởng phòng (chuyên gia cho biết):
 - Phòng Nội dung thường gọi là Content, làm về viết bài.
 - Có thể có song song hai vị trí: trưởng phòng Video và trưởng phòng Content.
 - Video là phòng riêng, có trưởng phòng Video riêng (2026-12-04).
-- Booking KOL/KOC là phòng riêng (2026-12-04).
+- Booking KOL/KOC là phòng riêng; trưởng phòng chính là Trưởng Affiliate. Không có phòng Affiliate riêng (2026-12-04).
 - Nhiều khi trưởng phòng Marketing kiêm luôn vị trí trưởng phòng Content hoặc Video. Nghĩa là một người có thể giữ nhiều vị trí trưởng phòng cùng lúc.
 
 Khi có hệ thống mới, ai làm gì với người mới (chuyên gia xác nhận):

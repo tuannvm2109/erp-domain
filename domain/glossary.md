@@ -33,7 +33,7 @@ Mỗi khái niệm chỉ có **một** tên trong code. Agent và dev phải dù
 | Thiệt hại ước tính/ngày | `estimatedImpactPerDay` | Tiền ước mất mỗi ngày do một vấn đề; dùng xếp thứ tự việc | Anker R3: 60,3 triệu/ngày | | Dashboard & báo cáo | Nháp |
 | GMV Max | `gmvMax` | Hình thức quảng cáo của TikTok Shop, gồm cả quảng cáo sản phẩm (product ad) và quảng cáo video (video ad). Shopee không có quảng cáo video | Chưa có | Quảng cáo Shopee | Dữ liệu sàn, Dashboard & báo cáo | Nháp |
 | Người phụ trách shop | `shopOwner` | Nhân viên Vận hành phụ trách brand/shop đó; người xử lý phần lớn cảnh báo | Chưa có | Người phụ trách kênh | Dashboard & báo cáo | Nháp |
-| Trưởng Affiliate | `AffiliateHead` | Người phụ trách kênh Affiliate, thuộc team Booking KOL/KOC; xử lý cảnh báo GMV Affiliate | Chưa có | Trưởng phòng Video, Trưởng phòng Live | Tổ chức, Dashboard & báo cáo | Nháp |
+| Trưởng Affiliate | `AffiliateHead` | Trưởng phòng Booking KOL/KOC (cùng một người; không có phòng Affiliate riêng), phụ trách kênh Affiliate; xử lý cảnh báo GMV Affiliate | Chưa có | Trưởng phòng Video, Trưởng phòng Live | Tổ chức, Dashboard & báo cáo | Nháp |
 | Team Booking KOL/KOC | `KolBookingTeam` | Nhóm làm việc với KOL/KOC (người có ảnh hưởng) bán hàng qua Affiliate. Là phòng riêng | Chưa có | | Tổ chức | Nháp |
 | Target tháng | `MonthlyTarget` | Mục tiêu doanh số của tháng, đặt cho cả brand và từng shop, có cả GMV và NMV. Chốt trong cuộc họp rồi Trưởng phòng Vận hành nhập vào hệ thống | Chưa có | Dự báo doanh số tháng | Dashboard & báo cáo | Nháp |
 | Hiểu shop mỗi ngày | `ShopDailyView` | Trang riêng của từng shop: báo cáo hôm qua, dữ liệu hôm nay (nếu đồng bộ thời gian thực), cảnh báo, việc cần làm | Trang shop Anker Shopee | Dashboard chung mọi brand | Dashboard & báo cáo | Nháp |
@@ -58,6 +58,7 @@ Mỗi khái niệm chỉ có **một** tên trong code. Agent và dev phải dù
 | Bản sao lưu | `Backup` | Bản chép toàn bộ dữ liệu hệ thống, tự tạo mỗi đêm, giữ 30 ngày | Bản sao lưu đêm 03/12 | Chưa có | platform | Nháp |
 | Kho mật khẩu | `PasswordVault` | Nơi cất tài khoản, mật khẩu shop trên các sàn thay Google Sheet; xem theo phân quyền, ghi lại ai xem | Mật khẩu shop Shopee brand X | Chưa có | platform | Nháp |
 | Việc đang chờ bạn | `PendingItems` | Danh sách trên màn hình tổng quan gom những thứ đang chờ một người xử lý: việc, bài viết, order, văn bản. Bốn loại vẫn khác nhau hoàn toàn, mỗi loại theo cách xử lý riêng; chỉ hiện chung cho tiện nhìn | Chị A thấy 2 việc, 1 bài viết chờ duyệt, 1 order (giả định) | Việc (`Task`) | Dashboard & báo cáo | Nháp |
+| Tỷ lệ affiliate | `affiliateRate` | Tỷ lệ hoa hồng affiliate cài trên sàn cho sản phẩm; nhân viên Vận hành quyết định điều chỉnh | Chưa có | Trưởng Affiliate (không quyết định tỷ lệ) | Dashboard & báo cáo | Nháp |
 | Ngân sách phòng ban | `DepartmentBudget` | Số tiền một phòng được chi trong một kỳ; hiện chưa đặt | Chưa có | Ngân sách đã duyệt (quảng cáo) | Thu chi | Nháp |
 
 ## Thuật ngữ cần chuyên gia định nghĩa
