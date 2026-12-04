@@ -92,9 +92,10 @@ Hiện chưa đặt ngân sách cho từng phòng (chuyên gia, 2026-12-04).
 Chưa có.
 
 ## 10. Câu hỏi chưa trả lời
-- [ ] "Kế toán" ở bước 2 là Kế toán trưởng hay kế toán viên?
+> Chuyên gia (2026-12-04): các nghiệp vụ kế toán này đã có trong phần mềm kế toán MISA; gác lại để team Kế toán xử lý sau (gồm cả "người liên quan", "quản lý" ở vùng Tổ chức QT-06).
+- [ ] "Kế toán" ở bước 2 là Kế toán trưởng hay kế toán viên? → Để sau, team Kế toán xử lý.
 - [x] Số tiền thay đổi trong lúc duyệt → trả về cấp trước, sửa rồi trình lại (QT-03).
 - [x] Sau khi CEO duyệt → kế toán chuyển tiền; người làm việc lo hoá đơn chứng từ (QT-04).
 - [x] Tạm ứng khác đề nghị thanh toán thế nào → QT-05.
-- [ ] Thông tin cần ghi trong đơn xin tiền (nội dung, số tiền, người nhận, hạn…)?
-- [ ] Có đặt ngân sách phòng ban sau này không?
+- [ ] Thông tin cần ghi trong đơn xin tiền (nội dung, số tiền, người nhận, hạn…)? → Để sau, team Kế toán xử lý.
+- [ ] Có đặt ngân sách phòng ban sau này không? → Để sau, team Kế toán xử lý.

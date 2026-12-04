@@ -3,7 +3,7 @@
 ## Tiến độ
 - Giai đoạn hiện tại: **3. Làm rõ từng tính năng**
 - Tính năng đang làm rõ: đã đi hết 16 vùng (tất cả Nháp). Câu hỏi mở OQ-001 đến OQ-006 đã trả lời; OQ-007 (máy chủ) chờ dev đề xuất. Tiếp: mục 10 của từng vùng
-- Lần sau bắt đầu từ: (vùng Nền tảng xong, chỉ còn OQ-007 chờ dev) mục 10 vùng Duyệt (vùng Tổ chức xong, trừ QT-06 thu chi để sau cùng phần kế toán): (vùng Duyệt, Văn bản & ấn phẩm xong; còn mục không bắt buộc/làm sau) mục 10 vùng Thu chi: hỏi chuyên gia có gác cả 3 câu còn lại (Kế toán trưởng hay kế toán viên; thông tin trong đơn xin tiền; ngân sách phòng ban) sang phần kế toán không. Nếu gác thì sang mục 10 vùng Báo cáo.
+- Lần sau bắt đầu từ: (vùng Nền tảng xong, chỉ còn OQ-007 chờ dev) mục 10 vùng Duyệt (vùng Tổ chức xong, trừ QT-06 thu chi để sau cùng phần kế toán): (vùng Duyệt, Văn bản & ấn phẩm xong; còn mục không bắt buộc/làm sau) vùng Thu chi gác lại cho team Kế toán (đã có trên MISA). Tiếp: mục 10 vùng Báo cáo: báo cáo hằng ngày có cần thêm so với hôm qua không (hiện so với cùng ngày tháng trước và trung vị cùng thứ)?
 
 Các giai đoạn: 1. Bức tranh tổng thể → 2. Danh sách tính năng → 3. Làm rõ từng tính năng
 
