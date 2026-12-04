@@ -44,7 +44,7 @@ Chuyên gia yêu cầu làm quy trình duyệt cơ bản trước, chưa cần t
 - **Nếu:** nó liên quan tới một phòng ban.
 - **Thì:** trưởng bộ phận của phòng đó duyệt.
 - **Ví dụ:** một bài viết của phòng Marketing do trưởng phòng Marketing duyệt. Một phiếu xuất kho do trưởng phòng Kho duyệt.
-- **Ngoại lệ:** việc liên quan tới tiền theo QT-02. Bài viết, media, ads: quản lý có thể cấp quyền cho nhân viên tự duyệt (xem bảng ở mục 1). Chưa rõ: việc liên quan nhiều phòng thì sao.
+- **Ngoại lệ:** việc liên quan tới tiền theo QT-02. Bài viết, media, ads: người đang duyệt loại đó cấp quyền cho nhân viên tự duyệt (media: trưởng phòng Video; ads: trưởng phòng Marketing; bài viết: quản lý duyệt bài) (chuyên gia chốt 2026-12-04). Ví dụ (giả định): nhân viên A phòng Content đăng bài đều, chưa sai lần nào; trưởng phòng Content cho A tự duyệt bài viết, từ đó bài của A không chờ duyệt. Chưa rõ: việc liên quan nhiều phòng thì sao.
 
 ### QT-02: Việc liên quan tới tiền thì Kế toán trưởng → CFO → CEO duyệt
 - **Khi:** có một thứ cần duyệt liên quan tới tiền (đề nghị thanh toán, tạm ứng…).
@@ -117,6 +117,6 @@ Về biểu mẫu: các loại xin chi phí đã có rất nhiều biểu mẫu 
 ## 10. Câu hỏi chưa trả lời
 - [ ] (Không bắt buộc) Quy trình duyệt hiện tại trên DingTalk: chuyên gia chọn làm quy trình cơ bản trước (QT-01, QT-02).
 - [x] Đơn nghỉ phép: quản lý trực tiếp duyệt trước rồi tới Nhân sự, hay cả hai cùng duyệt, hay một trong hai là đủ? → Quản lý trực tiếp trước rồi Nhân sự (đã chốt ở `contexts/hr/` QT-02).
-- [ ] Ai được cấp quyền tự duyệt cho nhân viên (bài viết, media, ads)?
+- [x] Ai được cấp quyền tự duyệt cho nhân viên (bài viết, media, ads)? → Người đang duyệt loại đó (QT-01).
 - [ ] Số liệu cụ thể cần xem về duyệt.
-- [ ] Các loại khác (đề nghị thanh toán, tạm ứng, kết quả công việc, phiếu kho…) ai duyệt?
+- [ ] Các loại khác (đề nghị thanh toán, tạm ứng, kết quả công việc, phiếu kho…) ai duyệt? Đã rõ: phiếu xuất kho do trưởng phòng Kho (QT-01); kết quả công việc không cần duyệt (`contexts/tasks/` QT-02); thanh toán, tạm ứng để sau cùng phần kế toán. Còn: phiếu quà tặng, plan marketing.
