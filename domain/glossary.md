@@ -42,6 +42,7 @@ Mỗi khái niệm chỉ có **một** tên trong code. Agent và dev phải dù
 | Link ấn phẩm | `AssetLink` | Đường link tới ấn phẩm/video trên Google Drive công ty, kèm loại, brand, chiến dịch, ngày làm, người làm | Chưa có | File gốc trên Google Drive | Tài liệu & biểu mẫu | Nháp |
 | Việc | `Task` | Một đầu việc giao cho một người, có hạn chót; trạng thái Cần làm, Đang làm, Xong, Tạm dừng, Huỷ, Đang trễ hạn | Làm banner Anker Sale 12.12 (ví dụ) | Việc đang chờ bạn | Công việc | Nháp |
 | Dự án | `Project` | Nhóm nhiều việc của nhiều phòng cho cùng một mục tiêu, có tiến độ chung | Sale 12.12 Anker (ví dụ) | Việc | Công việc | Nháp |
+| Brief | `Brief` | Yêu cầu làm ấn phẩm truyền thông mà một phòng gửi cho team Video; team Video lên ý tưởng từ đó | Chưa có | Order media (chưa rõ có phải cùng một thứ) | Marketing & nội dung | Nháp |
 
 ## Thuật ngữ cần chuyên gia định nghĩa
 

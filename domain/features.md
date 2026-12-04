@@ -2,8 +2,8 @@
 
 ## Tiến độ
 - Giai đoạn hiện tại: **3. Làm rõ từng tính năng**
-- Tính năng đang làm rõ: vùng 8 Marketing & nội dung (`marketing-content`: F-16), bước 1 (chưa bắt đầu)
-- Lần sau bắt đầu từ: Vùng Marketing & nội dung (F-16): hiện viết, duyệt, đăng bài làm thế nào, ai làm; order media và lịch quay đang theo dõi ở đâu
+- Tính năng đang làm rõ: vùng 8 Marketing & nội dung (`marketing-content`: F-16), bước 2–3
+- Lần sau bắt đầu từ: Vùng Marketing & nội dung: brief có phải order media không, ghi gì; các bước sau khi gửi brief tới lúc đăng
 
 Các giai đoạn: 1. Bức tranh tổng thể → 2. Danh sách tính năng → 3. Làm rõ từng tính năng
 
