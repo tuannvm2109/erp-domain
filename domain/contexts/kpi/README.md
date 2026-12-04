@@ -23,7 +23,13 @@ Chưa có
 ### QT-01: KPI do quản lý chốt với nhân viên, chọn từ tiêu chí đặt sẵn
 - **Thì:** quản lý cấp cao và trưởng nhóm chốt KPI với nhân viên nội bộ của họ. Hệ thống có sẵn một số tiêu chí KPI; tiêu chí nào không dùng thì để trống hoặc bằng 0.
 - **Ví dụ (giả định):** tháng 12, Quản lý nhóm Vận hành chốt KPI cho nhân viên phụ trách Anker: tiêu chí "doanh số brand" = 8 tỷ, "số video làm xong" = để trống (không dùng).
-- **Chưa rõ:** danh sách tiêu chí đặt sẵn; số liệu thực tế lấy tự động hay nhập tay; KPI có ảnh hưởng lương thưởng không.
+- **Mức chi tiết:** chỉ đặt KPI theo tiêu chí lớn, chưa cần chi tiết.
+- **Chưa rõ:** danh sách tiêu chí lớn; số liệu thực tế lấy tự động hay nhập tay.
+
+### QT-02: KPI tạm thời không ảnh hưởng lương thưởng
+- **Thì:** hiện KPI không gắn với lương thưởng, vì công ty chưa thống nhất được phần này. Hệ thống không tính tiền thưởng từ KPI.
+- **Ví dụ (giả định):** nhân viên Vận hành đạt 120% KPI doanh số tháng 12 → hệ thống hiện 120%, không tính thưởng.
+- **Ghi chú:** khi công ty chốt cách gắn KPI với lương thưởng thì cần phỏng vấn lại (liên quan vùng Nhân sự, Thu chi).
 
 ## 6. Vai trò và quyền
 Chưa có
@@ -40,6 +46,6 @@ Chưa có
 Chưa có
 
 ## 10. Câu hỏi chưa trả lời
-- [ ] Danh sách tiêu chí KPI đặt sẵn?
+- [ ] Danh sách tiêu chí KPI lớn đặt sẵn?
 - [ ] Số liệu thực tế lấy tự động hay nhập tay; ai chấm cuối tháng?
-- [ ] KPI có ảnh hưởng lương thưởng không?
+- [x] KPI có ảnh hưởng lương thưởng không? → Tạm thời không (QT-02).
