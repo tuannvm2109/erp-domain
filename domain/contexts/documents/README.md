@@ -12,9 +12,23 @@ Hiện tại (theo lời chuyên gia):
 ## 2. Thuật ngữ
 | Tiếng Việt | Tên trong code | Định nghĩa | Ví dụ thật | Dễ nhầm với |
 |---|---|---|---|---|
+| Link ấn phẩm | `AssetLink` | Đường link tới file ấn phẩm/video trên Google Drive công ty, kèm loại và thông tin mô tả | Chưa có | File gốc (nằm trên Google Drive) |
 
 ## 3. Đối tượng
-Chưa có
+### Link ấn phẩm (`AssetLink`)
+- **Là gì:** một đường link tới ấn phẩm trên Google Drive công ty.
+- **Thông tin cần lưu:**
+
+  | Thông tin | Ý nghĩa | Bắt buộc? | Ví dụ |
+  |---|---|---|---|
+  | Link | Đường link Google Drive | Có | Chưa có |
+  | Loại | Video, Ảnh sản phẩm, Banner, Bài viết, Livestream | Chưa rõ | Video |
+  | Brand | Brand của ấn phẩm | Chưa rõ | Anker |
+  | Chiến dịch | Chiến dịch dùng ấn phẩm | Chưa rõ | Sale 12.12 |
+  | Ngày làm | | Chưa rõ | 01/12/2026 |
+  | Người làm | | Chưa rõ | Chưa có |
+
+- **Ai tạo / ai sửa / ai xem / ai xoá:** team Video, team Thiết kế và các trưởng bộ phận thêm link; mọi người trong công ty xem được. Sửa, xoá: Chưa có.
 
 ## 4. Vòng đời / trạng thái
 Chưa có
@@ -23,14 +37,18 @@ Chưa có
 ### QT-01: File gốc để trên Google Drive, hệ thống chỉ lưu link
 - **Thì:** mọi file lưu trữ thô (video, ảnh, ấn phẩm…) để trên Google Drive của công ty. Hệ thống chỉ lưu đường link, sắp theo loại tài liệu.
 - **Ví dụ (giả định):** team Video quay xong video Anker sạc nhanh, để file trên Google Drive, rồi dán link vào hệ thống, chọn loại "Video". Nhân viên Vận hành tìm "Anker" + "Video" là thấy.
-- **Chưa rõ:** các loại tài liệu; mỗi link cần ghi kèm những thông tin gì (brand, chiến dịch, ngày…); ai được thêm, ai được xem.
+- **Chưa rõ:** thông tin nào bắt buộc khi thêm link; ai được sửa, xoá link.
 
 ### QT-02: Biểu mẫu làm sau
 - **Thì:** văn bản theo biểu mẫu do nhân viên Vận hành hoặc người phụ trách chiến dịch soạn. Chi tiết từng biểu mẫu điều chỉnh sau. Có thể làm một phần tạo biểu mẫu (người dùng tự tạo mẫu) ở giai đoạn sau.
 - **Ví dụ:** Chưa có.
 
 ## 6. Vai trò và quyền
-Chưa có
+| Vai trò | Được làm gì | Không được làm gì |
+|---|---|---|
+| Team Video, team Thiết kế, trưởng các bộ phận | Thêm link ấn phẩm | |
+| Mọi người trong công ty | Xem mọi link ấn phẩm | Thêm link (trừ các nhóm trên) |
+| Nhân viên Vận hành, người phụ trách chiến dịch | Soạn văn bản theo biểu mẫu (QT-02) | |
 
 ## 7. Thông báo
 Chưa có
@@ -44,6 +62,7 @@ Chưa có
 Chưa có
 
 ## 10. Câu hỏi chưa trả lời
-- [ ] Ấn phẩm chia theo những loại nào?
-- [ ] Mỗi link cần ghi kèm thông tin gì; ai được thêm, ai được xem?
+- [x] Ấn phẩm chia theo loại nào, ghi kèm gì? → Video, Ảnh sản phẩm, Banner, Bài viết, Livestream; brand, chiến dịch, ngày làm, người làm.
+- [x] Ai thêm, ai xem? → Team Video, Thiết kế, trưởng bộ phận thêm; cả công ty xem.
+- [ ] Ai được sửa, xoá link; thông tin nào bắt buộc?
 - [ ] Danh sách biểu mẫu cần có (làm sau).

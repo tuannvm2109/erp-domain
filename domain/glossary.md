@@ -39,6 +39,7 @@ Mỗi khái niệm chỉ có **một** tên trong code. Agent và dev phải dù
 | Hiểu shop mỗi ngày | `ShopDailyView` | Trang riêng của từng shop: báo cáo hôm qua, dữ liệu hôm nay (nếu đồng bộ thời gian thực), cảnh báo, việc cần làm | Trang shop Anker Shopee | Dashboard chung mọi brand | Dashboard & báo cáo | Nháp |
 | Trần ngân sách | `budgetCap` | Mức chi tối đa trong ngày mà Agent AI quảng cáo không được vượt, do Trưởng phòng Marketing đặt | 10 triệu/ngày (ví dụ) | Ngân sách đã duyệt | Quảng cáo | Nháp |
 | Ngân sách đã duyệt | `approvedBudget` | Ngân sách quảng cáo đã qua luồng duyệt; vượt dù 1 triệu cũng phải xin duyệt lại | Anker tháng 12: 100 triệu (ví dụ) | Trần ngân sách | Quảng cáo | Nháp |
+| Link ấn phẩm | `AssetLink` | Đường link tới ấn phẩm/video trên Google Drive công ty, kèm loại, brand, chiến dịch, ngày làm, người làm | Chưa có | File gốc trên Google Drive | Tài liệu & biểu mẫu | Nháp |
 
 ## Thuật ngữ cần chuyên gia định nghĩa
 
