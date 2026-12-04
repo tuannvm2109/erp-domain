@@ -11,7 +11,21 @@ Cho mọi người hỏi số liệu và hỏi quy trình bằng lời thường
 | Trợ lý AI | `AiAssistant` | Claude được kết nối vào ERP, trả lời câu hỏi số liệu và câu hỏi về tài liệu nội bộ theo quyền của người hỏi | "Doanh số Anker trên Shopee hôm qua bao nhiêu?" | Chatbot trực đêm (F-26, trả lời khách ngoài, để sau) |
 
 ## 3. Đối tượng
-Chưa có (chờ chốt cách chia mức bảo mật tài liệu và nhật ký câu hỏi).
+### Nhật ký câu hỏi (`AiQueryLog`)
+- **Là gì:** ghi lại mỗi câu hỏi gửi trợ lý.
+- **Thông tin cần lưu:**
+
+  | Thông tin | Ý nghĩa | Bắt buộc? | Ví dụ |
+  |---|---|---|---|
+  | `askedBy` | Ai hỏi | Có | Nhân viên phụ trách Anker (giả định) |
+  | `question` | Câu hỏi | Có | "Doanh số Anker trên Shopee hôm qua bao nhiêu?" |
+  | `askedAt` | Lúc hỏi | Có | 2026-12-04 09:15 (giả định) |
+
+- **Ai tạo / ai sửa / ai xem / ai xoá:** hệ thống tự tạo; không ai sửa; chỉ Ban giám đốc xem; xoá: Chưa có.
+
+### Mức bảo mật (`ConfidentialityLevel`)
+- **Là gì:** mức gắn cho tài liệu và số liệu trong ERP, quyết định ai xem được (kể cả qua trợ lý).
+- Ba mức: Chung, Phòng ban, Mật (xem QT-04).
 
 ## 4. Vòng đời / trạng thái
 Chưa có.
@@ -34,13 +48,27 @@ Chưa có.
 - **Thì:** trợ lý chặn lại, không trả lời phần đó. Câu hỏi đi từ quản lý cấp cao thì được đi sâu hơn.
 - **Ví dụ (giả định):** CEO hỏi "Lợi nhuận tháng 11 của brand Anker?" thì trợ lý trả lời; nhân viên hỏi cùng câu thì trợ lý báo không có quyền xem.
 
+### QT-04: Ba mức bảo mật (agent đề xuất, chuyên gia đồng ý 2026-12-04)
+- **Khi:** tài liệu hoặc số liệu được đưa vào ERP.
+- **Thì:** người đưa lên chọn một mức: **Chung** (mọi người xem), **Phòng ban** (người trong phòng, trưởng phòng, Ban giám đốc), **Mật** (chỉ Ban giám đốc). Không chọn thì mặc định **Phòng ban**.
+- **Ví dụ (giả định):** SOP đóng gói hàng là Chung; ngân sách quảng cáo phòng Marketing là Phòng ban; lợi nhuận, lương là Mật.
+
+### QT-05: Trợ lý không trả lời quá quyền mở ERP (agent đề xuất, chuyên gia đồng ý 2026-12-04)
+- **Khi:** một người hỏi trợ lý.
+- **Thì:** trợ lý chỉ trả lời những gì chính người đó tự mở ERP cũng xem được.
+- **Ví dụ (giả định):** nhân viên chỉ phụ trách Anker hỏi doanh số brand khác thì trợ lý báo không có quyền xem.
+
+### QT-06: Ghi nhật ký câu hỏi (agent đề xuất, chuyên gia đồng ý 2026-12-04)
+- **Khi:** có người hỏi trợ lý.
+- **Thì:** ghi ai hỏi, hỏi gì, lúc nào. Chỉ Ban giám đốc xem nhật ký.
+- **Ví dụ (giả định):** ngày 04/12 nhân viên A hỏi 5 câu; CEO mở nhật ký thấy đủ 5 câu kèm giờ hỏi.
+
 ## 6. Vai trò và quyền
 | Vai trò | Được làm gì | Không được làm gì |
 |---|---|---|
-| Quản lý cấp cao | Hỏi sâu, xem được thông tin bí mật cấp cao | Chưa có |
-| Nhân viên | Hỏi trong phạm vi quyền của mình | Không xem được thông tin bí mật cấp cao |
-
-Cách chia mức bí mật: Chưa có.
+| Ban giám đốc | Hỏi mọi mức (Chung, Phòng ban, Mật); xem nhật ký câu hỏi | Chưa có |
+| Trưởng phòng | Hỏi mức Chung và Phòng ban của phòng mình | Không xem mức Mật, không xem nhật ký |
+| Nhân viên | Hỏi trong phạm vi tự xem được trên ERP (mức Chung, Phòng ban của phòng mình, brand mình phụ trách) | Không xem mức Mật, không xem nhật ký |
 
 ## 7. Thông báo
 Chưa có.
@@ -56,6 +84,4 @@ Chưa có.
 Chưa có.
 
 ## 10. Câu hỏi chưa trả lời
-- [ ] Chia mức bí mật tài liệu và số liệu thế nào, ai được xem mức nào?
-- [ ] Nhật ký câu hỏi (F-22 "có ghi log"): ai được xem?
 - [ ] Mức chi phí AI tối đa (liên quan F-30).

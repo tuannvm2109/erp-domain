@@ -2,8 +2,8 @@
 
 ## Tiến độ
 - Giai đoạn hiện tại: **3. Làm rõ từng tính năng**
-- Tính năng đang làm rõ: vùng 14 Trợ lý AI (`ai-assistant`: F-22 đến F-26), bước 8 (quyền)
-- Lần sau bắt đầu từ: Vùng Trợ lý AI: duyệt gói đề xuất 3 mức bảo mật (Chung / Phòng ban / Mật) và ai xem nhật ký câu hỏi
+- Tính năng đang làm rõ: vùng 14 Trợ lý AI (`ai-assistant`: F-22 đến F-26), bước 8 xong, tiếp F-23 và F-25
+- Lần sau bắt đầu từ: Vùng Trợ lý AI: duyệt gói đề xuất cho Tư vấn (F-23) và AI soạn nháp (F-25): AI chỉ gợi ý và soạn nháp, người phải xem lại trước khi dùng
 
 Các giai đoạn: 1. Bức tranh tổng thể → 2. Danh sách tính năng → 3. Làm rõ từng tính năng
 
