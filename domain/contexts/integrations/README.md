@@ -24,14 +24,14 @@ Chưa có.
 
 ### QT-02: Gửi lên DingTalk mỗi tháng một lần, chỉ file thật sự quan trọng
 - **Khi:** mỗi tháng.
-- **Thì:** trước mắt hệ thống chỉ gửi những file thật sự quan trọng lên DingTalk, mỗi tháng một lần, không cần gửi liên tục ngay khi có (chuyên gia, 2026-12-04). File nào là "quan trọng": Chưa có.
-- **Ví dụ (giả định):** đầu tháng 12, hệ thống gửi một lần các file quan trọng của tháng 11 lên DingTalk; trong tháng 11 không gửi gì.
+- **Thì:** trước mắt hệ thống chỉ gửi những file thật sự quan trọng lên DingTalk, mỗi tháng một lần, không cần gửi liên tục ngay khi có (chuyên gia, 2026-12-04). File quan trọng gồm 3 loại: báo cáo doanh số tháng đã chốt, file đối soát ads, invoice Facebook. Khi báo cáo tháng được chốt, hệ thống tự gửi cả 3 lên DingTalk; gửi lỗi thì báo người phụ trách triển khai (agent đề xuất, chuyên gia đồng ý 2026-12-04).
+- **Ví dụ (giả định):** ngày 03/12 báo cáo doanh số tháng 11 được chốt; hệ thống tự gửi lên DingTalk: báo cáo doanh số tháng 11, file đối soát ads tháng 11, invoice Facebook tháng 11. Trong tháng 11 không gửi gì. Nếu lần gửi ngày 03/12 lỗi, người phụ trách triển khai nhận báo.
 
 ## 6. Vai trò và quyền
 Chưa có.
 
 ## 7. Thông báo
-Chưa có.
+Gửi file lên DingTalk lỗi: báo người phụ trách triển khai (QT-02).
 
 ## 8. Liên quan tới vùng khác
 | Vùng khác | Liên quan thế nào | Ví dụ |
@@ -43,6 +43,5 @@ Chưa có.
 Chưa có.
 
 ## 10. Câu hỏi chưa trả lời
-- [ ] Những file nào là "thật sự quan trọng" cần gửi lên DingTalk? Gửi vào ngày nào trong tháng, ai bấm gửi hay hệ thống tự gửi?
 - [ ] Kết nối phần mềm kho Seven Seas để làm gì (lấy tồn kho, đơn xuất nhập…)?
 - [ ] Lark dùng vào việc gì, kết nối để làm gì?
