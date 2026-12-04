@@ -44,6 +44,15 @@ Chưa có
 - **Ví dụ (giả định):** 15:00, chi phí ads Anker Shopee trong ngày vượt ngưỡng đã cài → cùng lúc báo nhân viên Vận hành phụ trách Anker và người chạy ads Anker bên Performance Marketing, CC Quản lý nhóm.
 - **Chưa rõ:** ai được cài ngưỡng ads (vùng báo cáo QT-16: Dev và Trưởng phòng Vận hành); "cấp quản lý" là Quản lý nhóm hay cả Trưởng phòng Marketing; báo qua đâu.
 
+### QT-04: Vượt ngân sách đã duyệt thì phải báo cáo và xin duyệt
+- **Khi:** chi phí/ngân sách quảng cáo muốn vượt mốc ngân sách đã duyệt (F-14).
+- **Thì:** chỉ cần vượt mốc đã duyệt là phải báo cáo và xin duyệt. Trưởng phòng Marketing là người duyệt; nhưng để Trưởng phòng Marketing duyệt được thì phải xin qua CFO và CEO. Có lưu lịch sử thay đổi; duyệt được ngay trên hệ thống (theo danh sách tính năng).
+- **Ví dụ (giả định):** ngân sách ads tháng 12 của Anker đã duyệt 100 triệu. Ngày 15/12 người chạy ads muốn nâng lên 130 triệu (tăng 30%) → gửi yêu cầu; Trưởng phòng Marketing xin qua CFO, CEO đồng ý rồi duyệt. Nâng lên 101 triệu cũng phải xin duyệt.
+- **Chưa rõ:**
+  - Chuyên gia có nhắc "tăng 30%": đó là ví dụ, hay là một mốc riêng (ví dụ dưới 30% thủ tục nhẹ hơn)?
+  - Thứ tự: người chạy ads → Trưởng phòng Marketing → CFO → CEO, hay CFO, CEO đồng ý trước rồi Trưởng phòng Marketing duyệt cuối?
+  - Có cần Kế toán trưởng không? (vùng Duyệt QT-02: việc liên quan tới tiền đi Kế toán trưởng → CFO → CEO).
+
 ## 6. Vai trò và quyền
 Chưa có
 
