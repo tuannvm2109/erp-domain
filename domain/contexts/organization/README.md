@@ -90,6 +90,7 @@ Khi có hệ thống mới, ai làm gì với người mới (chuyên gia xác n
 - **Ngoại lệ:** vẫn áp dụng QT-01: tài khoản mới chưa được thêm quyền thì chỉ xem bảng tin. Lương và thu chi có giới hạn riêng (QT-05, QT-06). Trợ lý AI chỉ trả lời doanh số brand người hỏi phụ trách (vùng Trợ lý AI QT-05, chuyên gia chốt 2026-12-04, OQ-008).
 
 ### QT-05: Lương được bảo mật
+- **Để sau (chuyên gia, 2026-12-04, OQ-010):** bản đầu chưa đưa lương/phiếu lương vào hệ thống; khi hệ thống chạy ổn mới thêm. Quy tắc dưới đây áp dụng khi thêm.
 - **Được xem:** nhân viên xem lương của chính mình. Kế toán, phòng Nhân sự, Ban Giám đốc xem lương của tất cả mọi người.
 - **Không được xem:** trưởng bộ phận không xem lương người trong phòng. Nhân viên không xem lương người khác.
 - **Ví dụ:** trưởng phòng Marketing không xem được lương nhân viên Marketing. Nhân viên đó xem được lương mình. Kế toán xem được lương của cả hai người.

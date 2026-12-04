@@ -24,20 +24,6 @@ Sau khi trả lời: cập nhật tài liệu vùng liên quan, rồi chuyển c
 - Đề xuất của dev (2026-12-04, chi tiết `design/infrastructure.md`): **thuê máy chủ đám mây tại Việt Nam** (8 CPU, 16 GB RAM, khoảng 1–2,5 triệu đồng/tháng), sao lưu mỗi đêm sang một nơi khác. Lý do: không lo mất điện, mất mạng ở văn phòng; sếp và nhân viên ở xa vẫn vào được; không tốn tiền mua máy. Máy vẫn là máy riêng của Eroc, chỉ Eroc có quyền.
 - Trả lời:
 
-### OQ-009: Nhân sự có phải là một phòng riêng không?
-- Vùng: Tổ chức
-- Người hỏi: dev — 2026-12-04
-- Ngữ cảnh: Rất nhiều quy tắc nhắc "phòng Nhân sự", nhưng danh sách 10 phòng ban trong `overview.md` không có Nhân sự.
-- Câu hỏi: Nhân sự là phòng riêng có trưởng phòng, hay là vài người nằm trong phòng khác (ví dụ Kế toán)? (Thiết kế đang để là phòng riêng.)
-- Trả lời:
-
-### OQ-010: Có đưa phiếu lương vào hệ thống không?
-- Vùng: Nhân sự, Tổ chức
-- Người hỏi: dev — 2026-12-04
-- Ngữ cảnh: Tổ chức QT-05 ghi nhân viên xem được lương của mình, Kế toán/Nhân sự/BGĐ xem lương mọi người. Vùng Nhân sự lại ghi lương vẫn tính ngoài hệ thống.
-- Câu hỏi: Mỗi tháng Nhân sự có tải bảng lương (Excel) lên để từng người xem phiếu lương của mình không? Hay hệ thống không cần chứa lương?
-- Trả lời:
-
 ### OQ-012: Ban Giám đốc có xem được mọi đơn duyệt không?
 - Vùng: Duyệt (QT-08)
 - Người hỏi: dev — 2026-12-04
@@ -60,6 +46,20 @@ Sau khi trả lời: cập nhật tài liệu vùng liên quan, rồi chuyển c
 - Trả lời:
 
 ## Đã trả lời
+
+### OQ-010: Có đưa phiếu lương vào hệ thống không?
+- Vùng: Nhân sự, Tổ chức
+- Người hỏi: dev — 2026-12-04
+- Ngữ cảnh: Tổ chức QT-05 ghi nhân viên xem được lương của mình, Kế toán/Nhân sự/BGĐ xem lương mọi người. Vùng Nhân sự lại ghi lương vẫn tính ngoài hệ thống.
+- Câu hỏi: Mỗi tháng Nhân sự có tải bảng lương (Excel) lên để từng người xem phiếu lương của mình không? Hay hệ thống không cần chứa lương?
+- Trả lời (2026-12-04): Chưa đưa lương vào hệ thống ở bản đầu; khi hệ thống ổn mới thêm. Đã ghi vào `contexts/organization/` QT-05, `contexts/hr/`, `handoff.md`.
+
+### OQ-009: Nhân sự có phải là một phòng riêng không?
+- Vùng: Tổ chức
+- Người hỏi: dev — 2026-12-04
+- Ngữ cảnh: Rất nhiều quy tắc nhắc "phòng Nhân sự", nhưng danh sách 10 phòng ban trong `overview.md` không có Nhân sự.
+- Câu hỏi: Nhân sự là phòng riêng có trưởng phòng, hay là vài người nằm trong phòng khác (ví dụ Kế toán)? (Thiết kế đang để là phòng riêng.)
+- Trả lời (2026-12-04): Nhân sự là phòng riêng, hiện chỉ có 1 người. Đã ghi vào `overview.md`.
 
 ### OQ-011: Trưởng phòng có được chia quyền cho người phòng khác không?
 - Vùng: Tổ chức (QT-10)

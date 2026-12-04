@@ -21,7 +21,7 @@ Hiện tại (theo lời chuyên gia): công ty chấm công trên DingTalk.
 ### Bảng công tháng
 - **Là gì:** tổng hợp chấm công và đơn từ đã duyệt của từng nhân viên trong tháng.
 - **Ai xem:** Nhân sự xem tất cả; nhân viên xem của mình; quản lý xem nhóm mình.
-- **Chốt:** cuối tháng Nhân sự chốt và xuất ra để tính lương. Lương vẫn tính ngoài hệ thống.
+- **Chốt:** cuối tháng Nhân sự chốt và xuất ra để tính lương. Lương vẫn tính ngoài hệ thống. Phiếu lương chưa đưa vào hệ thống ở bản đầu; khi hệ thống ổn mới thêm (chuyên gia, 2026-12-04, OQ-010).
 
 ### Hồ sơ ứng viên (agent đề xuất, chuyên gia đồng ý 2026-12-04)
 - **Là gì:** lưu hồ sơ từng người tham gia tuyển dụng. Chỉ cần đơn giản.

@@ -24,6 +24,7 @@
 - Thu chi, tạm ứng, đề nghị thanh toán: đã có trên MISA, team Kế toán xử lý sau (`contexts/finance/`, `contexts/organization/` QT-06, `contexts/approval/` QT-02).
 - Xử lý/xác nhận cảnh báo (`contexts/reporting/` QT-17); nhắn tin nội bộ; danh sách biểu mẫu; đào tạo; mẫu phân tích thay Lark; Excel offline của Supply Chain; chép quy trình duyệt DingTalk.
 - Phiếu kho, mua hàng, trả hàng vẫn làm trên Seven Seas; hệ thống chỉ lấy số tồn.
+- Lương, phiếu lương: chưa đưa vào hệ thống; khi hệ thống ổn mới thêm (`contexts/organization/` QT-05, OQ-010).
 
 ## 5. Còn chưa rõ (nhỏ, không chặn bản đầu)
 - Duyệt: việc liên quan nhiều phòng ai duyệt (QT-01); hạn 15 ngày có sửa theo loại giấy tờ không (QT-06).

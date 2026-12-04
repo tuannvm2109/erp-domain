@@ -30,6 +30,7 @@ Khoảng 70 người. Ban Giám đốc điều phối trực tiếp 10 phòng ba
 
 Ngoài ra có phòng Video riêng, có trưởng phòng Video riêng; team Video hiện quản lý luôn các bạn Content (chuyên gia xác nhận 2026-12-04).
 Booking KOL/KOC cũng là phòng riêng (chuyên gia xác nhận 2026-12-04).
+Nhân sự (HR) là phòng riêng, hiện chỉ có 1 người (chuyên gia xác nhận 2026-12-04, OQ-009).
 
 Mỗi phòng có 1 trưởng bộ phận. Riêng phòng Vận hành có thêm cấp Quản lý nhóm.
 
