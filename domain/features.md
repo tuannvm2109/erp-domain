@@ -3,7 +3,7 @@
 ## Tiến độ
 - Giai đoạn hiện tại: **3. Làm rõ từng tính năng**
 - Tính năng đang làm rõ: vùng 8 Marketing & nội dung (`marketing-content`: F-16), bước 2–3
-- Lần sau bắt đầu từ: Vùng Marketing & nội dung: brief có phải order media không, ghi gì; các bước sau khi gửi brief tới lúc đăng
+- Lần sau bắt đầu từ: Vùng Marketing & nội dung: sau khi người gửi brief đồng ý ý tưởng thì làm gì tiếp tới lúc đăng, ai đăng; không đồng ý ý tưởng thì sao
 
 Các giai đoạn: 1. Bức tranh tổng thể → 2. Danh sách tính năng → 3. Làm rõ từng tính năng
 

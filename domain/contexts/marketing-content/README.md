@@ -10,17 +10,25 @@ Tổ chức (theo lời chuyên gia): team Video hiện quản lý luôn các b�
 ## 2. Thuật ngữ
 | Tiếng Việt | Tên trong code | Định nghĩa | Ví dụ thật | Dễ nhầm với |
 |---|---|---|---|---|
-| Brief (yêu cầu ấn phẩm) | `Brief` | Yêu cầu một phòng gửi cho team Video để làm ấn phẩm truyền thông; team Video lên ý tưởng từ brief | Chưa có | Order media (chưa rõ có phải cùng một thứ); Việc (`Task`) |
+| Brief (order media) | `Brief` | Yêu cầu một phòng gửi cho team Video để làm ấn phẩm truyền thông; team Video lên ý tưởng từ brief. "Order media" là cùng một thứ | Chưa có | Việc (`Task`) |
 
 ## 3. Đối tượng
 ### Brief (`Brief`)
 - **Là gì:** yêu cầu làm ấn phẩm truyền thông, gửi cho team Video.
 - **Ai tạo:** bất kỳ phòng nào cần ấn phẩm (gửi chéo giữa các phòng).
-- **Thông tin cần lưu:** Chưa có.
+- **Thông tin cần lưu:** ghi đơn giản trong một đoạn chữ: brand, loại ấn phẩm, ý tưởng, mục đích, hạn cần. Người nhận brief tự mô tả chi tiết thêm.
+- **Ví dụ (giả định):** "Anker – video ngắn 30 giây – khoe sạc nhanh 65W, so với sạc thường – dùng chạy ads TikTok Sale 12.12 – cần trước 08/12."
 - **Ai sửa / xem / xoá:** Chưa có.
 
 ## 4. Vòng đời / trạng thái
-Chưa có
+### Brief
+Các bước (theo lời chuyên gia):
+1. Phòng cần ấn phẩm gửi brief cho team Video.
+2. Team Video gửi ý tưởng.
+3. Người gửi brief đồng ý hướng ý tưởng.
+4. Sau đó: Chưa có (đang hỏi).
+
+Tên tình trạng, trường hợp người gửi không đồng ý ý tưởng: Chưa có.
 
 ## 5. Quy tắc nghiệp vụ
 ### QT-01: Phòng nào cần ấn phẩm thì gửi brief cho team Video
@@ -45,6 +53,6 @@ Chưa có
 Chưa có
 
 ## 10. Câu hỏi chưa trả lời
-- [ ] Brief có phải là "order media" không?
-- [ ] Brief cần ghi những thông tin gì?
+- [x] Brief có phải là "order media" không? → Đúng.
+- [x] Brief cần ghi những thông tin gì? → Một đoạn chữ đơn giản: brand, loại ấn phẩm, ý tưởng, mục đích, hạn cần.
 - [ ] Các bước sau khi gửi brief: ý tưởng → duyệt → làm → duyệt → đăng?
