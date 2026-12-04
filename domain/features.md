@@ -3,7 +3,7 @@
 ## Tiến độ
 - Giai đoạn hiện tại: **3. Làm rõ từng tính năng**
 - Tính năng đang làm rõ: vùng 7 Công việc & dự án (`tasks`: F-15), bước 4–5
-- Lần sau bắt đầu từ: Vùng Công việc: báo ai khi được giao việc, sắp tới hạn, trễ hạn; rồi tóm tắt vùng để xác nhận
+- Lần sau bắt đầu từ: Vùng Công việc: chuyên gia xác nhận tóm tắt vùng; rồi vùng 8 (xem danh sách vùng)
 
 Các giai đoạn: 1. Bức tranh tổng thể → 2. Danh sách tính năng → 3. Làm rõ từng tính năng
 

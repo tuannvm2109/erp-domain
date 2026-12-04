@@ -68,7 +68,8 @@ Chưa rõ: việc đang Tạm dừng mà quá hạn thì có thành Đang trễ 
 - **Thì:** hệ thống chuyển việc sang "Đang trễ hạn". Hai bên trao đổi xử lý với nhau; cấp trên có thể duyệt đóng việc hoặc huỷ việc.
 - **Ví dụ (giả định):** việc làm banner Anker hạn 08/12; hết ngày 08/12 chưa Xong → 09/12 hệ thống chuyển "Đang trễ hạn". Trưởng phòng Thiết kế xem lại: banner đã gửi qua Zalo nên duyệt đóng; hoặc Sale đã qua nên huỷ.
 - **Ghi chú:** chuyên gia muốn có các tính năng tuỳ chỉnh cho việc.
-- **Chưa rõ:** "cấp trên" là cấp trên của người nhận hay người giao; có báo ai khi việc chuyển sang trễ hạn không.
+- **Thông báo:** báo người giao và cấp trên của người nhận (mục 7).
+- **Chưa rõ:** "cấp trên" được duyệt đóng/huỷ là cấp trên của người nhận hay người giao.
 
 ### QT-04: Xem việc theo phòng ban và theo brand
 - **Thì:** mỗi người xem được:
@@ -87,7 +88,14 @@ Chưa rõ: việc đang Tạm dừng mà quá hạn thì có thành Đang trễ 
 | Ban Giám đốc | Xem mọi việc của mọi phòng | |
 
 ## 7. Thông báo
-Chưa có
+| Khi nào | Báo ai |
+|---|---|
+| Được giao việc mới | Người nhận |
+| Trước hạn chót 1 ngày | Người nhận |
+| Việc chuyển sang Đang trễ hạn | Người giao và cấp trên của người nhận |
+| Việc Xong | Người giao |
+
+Báo qua đâu (trong hệ thống, Zalo…): Chưa có.
 
 ## 8. Liên quan tới vùng khác
 Chưa có
