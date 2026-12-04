@@ -20,10 +20,10 @@ Chưa có.
 ### QT-01: Báo ngưỡng chi tiêu AI
 - **Khi:** chi phí AI trong tháng tăng lên.
 - **Nếu:** chạm các mức ngưỡng đã đặt.
-- **Thì:** hệ thống báo ngưỡng ở 4 mức: **80%, 90%, 95%, 100%** ngân sách tháng. Người nhận: Chưa có (agent đề xuất Ban giám đốc, chờ xác nhận).
-- **Từ khoảng 90%:** bắt đầu hạn chế hoặc tắt AI chuyên nghiệp. Cách hạn chế cụ thể: Chưa có.
+- **Thì:** hệ thống báo ngưỡng ở 4 mức: **80%, 90%, 95%, 100%** ngân sách tháng. Người nhận: Ban giám đốc (agent đề xuất, chuyên gia đồng ý 2026-12-04).
+- **Từ 90%:** hạn chế AI chuyên nghiệp: chỉ Ban giám đốc còn dùng; người khác tạm chỉ dùng mức Đơn giản (agent đề xuất, chuyên gia đồng ý 2026-12-04).
 - **Chạm 100%:** tắt AI chuyên nghiệp; mức Đơn giản vẫn dùng. Ban giám đốc duyệt mở thêm ngân sách (QT-02) thì AI chuyên nghiệp chạy lại.
-- **Ví dụ (giả định):** ngân sách AI tháng 12 là 5.000.000đ. Dùng 4.000.000đ (80%): báo lần 1. 4.500.000đ (90%): báo lần 2 và bắt đầu hạn chế AI chuyên nghiệp. 4.750.000đ (95%): báo lần 3. 5.000.000đ (100%): báo lần 4, tắt AI chuyên nghiệp.
+- **Ví dụ (giả định):** ngân sách AI tháng 12 là 5.000.000đ. Dùng 4.000.000đ (80%): báo lần 1. 4.500.000đ (90%): báo lần 2; trưởng phòng Marketing không còn dùng được AI chuyên nghiệp, CEO vẫn dùng được. 4.750.000đ (95%): báo lần 3. 5.000.000đ (100%): báo lần 4, tắt AI chuyên nghiệp.
 
 ### QT-02: Ban giám đốc duyệt mở thêm ngân sách AI
 - **Khi:** tháng đó nhiều chiến dịch, làm việc nhiều hơn, cần dùng AI nhiều hơn.
@@ -32,17 +32,17 @@ Chưa có.
 
 ### QT-03: Quyền dùng AI chuyên nghiệp theo phân quyền
 - **Khi:** người dùng muốn chọn AI chuyên nghiệp (xem vùng `ai-assistant` QT-09).
-- **Thì:** chỉ người được phân quyền mới dùng được. Ban giám đốc cấp quyền cho từng người; trưởng phòng cấp cao cũng có thể cấp cho từng người. Mặc định ai có: Chưa có.
+- **Thì:** chỉ người được phân quyền mới dùng được. Ban giám đốc cấp quyền cho từng người; trưởng phòng chỉ cấp cho người trong phòng mình (agent đề xuất, chuyên gia đồng ý 2026-12-04). Mặc định ai có: Chưa có.
 - **Ví dụ (giả định):** nhân viên chưa được cấp quyền thì không thấy nút AI chuyên nghiệp.
 
 ## 6. Vai trò và quyền
 | Vai trò | Được làm gì | Không được làm gì |
 |---|---|---|
 | Ban giám đốc | Duyệt mở thêm ngân sách AI; cấp quyền AI chuyên nghiệp cho từng người | Chưa có |
-| Trưởng phòng cấp cao | Cấp quyền AI chuyên nghiệp cho từng người | Chưa có (phạm vi cấp: chưa rõ) |
+| Trưởng phòng | Cấp quyền AI chuyên nghiệp cho người trong phòng mình | Không cấp cho người phòng khác |
 
 ## 7. Thông báo
-Báo ngưỡng chi tiêu AI (QT-01). Người nhận: Chưa có.
+Báo ngưỡng chi tiêu AI ở 80%, 90%, 95%, 100% (QT-01), gửi Ban giám đốc.
 
 ## 8. Liên quan tới vùng khác
 | Vùng khác | Liên quan thế nào | Ví dụ |
@@ -55,6 +55,5 @@ Chưa có.
 
 ## 10. Câu hỏi chưa trả lời
 - [ ] Ngân sách AI mỗi tháng bao nhiêu tiền?
-- [ ] Ai nhận báo ngưỡng? "Hạn chế" AI chuyên nghiệp từ 90% nghĩa là gì?
-- [ ] "Trưởng phòng cấp cao" là ai, chỉ cấp cho người trong phòng mình? Mặc định ai có quyền AI chuyên nghiệp?
+- [ ] Mặc định ai có quyền AI chuyên nghiệp?
 - [ ] F-28 server riêng, backup; F-29 kho mật khẩu: chưa hỏi.

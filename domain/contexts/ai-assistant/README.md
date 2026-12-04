@@ -100,4 +100,4 @@ Chưa có.
 Chưa có.
 
 ## 10. Câu hỏi chưa trả lời
-- [ ] Ai được dùng AI chuyên nghiệp, có giới hạn số lần không? (liên quan trần chi phí AI F-30, vùng `platform`)
+- [x] Ai được dùng AI chuyên nghiệp: xem vùng `platform` QT-01, QT-03.

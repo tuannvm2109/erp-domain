@@ -2,8 +2,8 @@
 
 ## Tiến độ
 - Giai đoạn hiện tại: **3. Làm rõ từng tính năng**
-- Tính năng đang làm rõ: vùng 15 Hạ tầng & bảo mật (`platform`: F-28 đến F-30), F-30 bước 7 (con số)
-- Lần sau bắt đầu từ: Vùng Trợ lý AI: Vùng Hạ tầng: chốt nghĩa "hạn chế AI chuyên nghiệp từ 90%" (đề xuất: chỉ BGĐ còn dùng), ai nhận báo ngưỡng, trưởng phòng cấp quyền trong phạm vi phòng mình; số tiền ngân sách AI/tháng
+- Tính năng đang làm rõ: vùng 15 Hạ tầng & bảo mật (`platform`: F-28 đến F-30), F-30 xong (Nháp), tiếp F-28, F-29
+- Lần sau bắt đầu từ: Vùng Trợ lý AI: Vùng Hạ tầng: Vùng Hạ tầng: duyệt gói đề xuất backup (hằng ngày, giữ 30 ngày) và kho mật khẩu (ai phụ trách shop nào xem mật khẩu shop đó)
 
 Các giai đoạn: 1. Bức tranh tổng thể → 2. Danh sách tính năng → 3. Làm rõ từng tính năng
 
@@ -43,7 +43,7 @@ Trạng thái: `Chưa làm` → `Đang làm` → `Nháp` → `Đã chốt`
 | F-27 | 5 | Tự động chỉnh ngân sách ads Shopee/TikTok | Quảng cáo (`advertising`) | Chưa có | Để sau | Chưa làm |
 | F-28 | 15 | Chạy trên server riêng của Eroc, backup hằng ngày | Hạ tầng & bảo mật (`platform`) | Người được phỏng vấn phụ trách triển khai | Nên có | Chưa làm |
 | F-29 | 15 | Tài khoản và mật khẩu shop chuyển vào kho mật khẩu, không để trong Google Sheet | Hạ tầng & bảo mật (`platform`) | Người được phỏng vấn phụ trách triển khai | Nên có | Chưa làm |
-| F-30 | 15 | Chi phí AI có đặt trần hằng tháng | Hạ tầng & bảo mật (`platform`) | Người được phỏng vấn phụ trách triển khai; quản lý và Kế toán dùng | Nên có | Chưa làm |
+| F-30 | 15 | Chi phí AI có đặt trần hằng tháng | Hạ tầng & bảo mật (`platform`) | Người được phỏng vấn phụ trách triển khai; quản lý và Kế toán dùng | Nên có | Nháp |
 | F-31 | 6 | Lưu link ấn phẩm truyền thông, video… theo từng loại tài liệu | Tài liệu & biểu mẫu (`documents`) | Chưa có | Phải có | Nháp |
 | F-32 | 6 | Tạo nhanh văn bản lặp đi lặp lại theo biểu mẫu có sẵn | Tài liệu & biểu mẫu (`documents`) | Chưa có | Phải có | Nháp |
 | F-33 | 11 | Kết nối phần mềm kế toán MISA | Thu chi (`finance`) | Chưa có | Để sau | Chưa làm |
