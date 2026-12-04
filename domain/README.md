@@ -15,7 +15,7 @@ Trạng thái: `Chưa bắt đầu` → `Nháp` → `Đang review` → `Đã ch�
 | Tài liệu & biểu mẫu | `contexts/documents/` | Lưu link ấn phẩm theo loại tài liệu, tạo văn bản theo biểu mẫu | Nháp |
 | Công việc & dự án | `contexts/tasks/` | Giao việc, dự án, kanban, duyệt kết quả | Nháp |
 | Marketing & nội dung | `contexts/marketing-content/` | Viết, duyệt, đăng bài, order media, lịch quay | Nháp |
-| KPI & mục tiêu | `contexts/kpi/` | Số liệu và KPI theo tháng, mục tiêu năm/tháng | Chưa bắt đầu |
+| KPI & mục tiêu | `contexts/kpi/` | Số liệu và KPI theo tháng, mục tiêu năm/tháng | Nháp |
 | Nhân sự & đào tạo | `contexts/hr/` | Chấm công, đơn từ, tuyển dụng, đào tạo | Chưa bắt đầu |
 | Thu chi | `contexts/finance/` | Ngân sách phòng ban, đề nghị thanh toán, tạm ứng, kết nối MISA | Chưa bắt đầu |
 | Kho | `contexts/warehouse/` | Phiếu nhập/xuất, đơn mua hàng, trả hàng | Chưa bắt đầu |

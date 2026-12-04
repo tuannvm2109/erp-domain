@@ -2,8 +2,8 @@
 
 ## Tiến độ
 - Giai đoạn hiện tại: **3. Làm rõ từng tính năng**
-- Tính năng đang làm rõ: vùng 9 KPI & mục tiêu (`kpi`: F-17), bước 1
-- Lần sau bắt đầu từ: Vùng KPI & mục tiêu: hiện KPI theo tháng do ai đặt, cho ai (người, phòng, brand), theo chỉ số nào; nhập số liệu tay những gì
+- Tính năng đang làm rõ: vùng 9 KPI & mục tiêu (`kpi`: F-17), bước 2–4
+- Lần sau bắt đầu từ: Vùng KPI: danh sách tiêu chí đặt sẵn; số thực tế tự động hay nhập tay, ai chấm; có ảnh hưởng lương thưởng không
 
 Các giai đoạn: 1. Bức tranh tổng thể → 2. Danh sách tính năng → 3. Làm rõ từng tính năng
 

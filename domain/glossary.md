@@ -44,6 +44,7 @@ Mỗi khái niệm chỉ có **một** tên trong code. Agent và dev phải dù
 | Dự án | `Project` | Nhóm nhiều việc của nhiều phòng cho cùng một mục tiêu, có tiến độ chung | Sale 12.12 Anker (ví dụ) | Việc | Công việc | Nháp |
 | Brief (order media) | `Brief` | Yêu cầu làm ấn phẩm truyền thông mà một phòng gửi cho team Video, ghi đơn giản trong một đoạn chữ (brand, loại ấn phẩm, ý tưởng, mục đích, hạn cần). "Order media" là cùng một thứ | Chưa có | Việc (`Task`) | Marketing & nội dung | Nháp |
 | Lịch quay | `ShootingSchedule` | Lịch team Video tự xếp để quay các brief đang làm; chi tiết làm sau | Chưa có | | Marketing & nội dung | Nháp |
+| Tiêu chí KPI | `KpiCriterion` | Chỉ tiêu đặt sẵn để đo KPI nhân viên; không dùng thì để trống hoặc bằng 0 | Chưa có | Target tháng | KPI & mục tiêu | Nháp |
 
 ## Thuật ngữ cần chuyên gia định nghĩa
 
