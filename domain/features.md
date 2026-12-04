@@ -3,7 +3,7 @@
 ## Tiến độ
 - Giai đoạn hiện tại: **3. Làm rõ từng tính năng**
 - Tính năng đang làm rõ: vùng 16 Kết nối bên ngoài (`integrations`: F-35), bước 1. Vùng 15 xong (Nháp)
-- Lần sau bắt đầu từ: Vùng Kết nối bên ngoài: những file/báo cáo nào gửi lên DingTalk và gửi khi nào; kết nối phần mềm kho Seven Seas để làm gì
+- Lần sau bắt đầu từ: Vùng Kết nối bên ngoài: những file nào là "thật sự quan trọng" để gửi DingTalk mỗi tháng một lần, ai gửi; kết nối phần mềm kho Seven Seas để làm gì
 
 Các giai đoạn: 1. Bức tranh tổng thể → 2. Danh sách tính năng → 3. Làm rõ từng tính năng
 

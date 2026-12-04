@@ -22,6 +22,11 @@ Chưa có.
 - **Thì:** cả hai chiều: hệ thống lấy file trên DingTalk về để đọc số liệu, và tự gửi báo cáo/file lên DingTalk để lưu. DingTalk vẫn là nơi lưu trữ cuối cùng, vì công ty mẹ ở bên Trung Quốc (chuyên gia trả lời OQ-004, 2026-12-04).
 - **Ví dụ (giả định):** file báo cáo bán hàng Shopee tháng 11 nằm trên DingTalk được hệ thống lấy về đọc số liệu doanh số; báo cáo tháng 11 do hệ thống làm xong được gửi lên DingTalk để công ty mẹ xem và lưu.
 
+### QT-02: Gửi lên DingTalk mỗi tháng một lần, chỉ file thật sự quan trọng
+- **Khi:** mỗi tháng.
+- **Thì:** trước mắt hệ thống chỉ gửi những file thật sự quan trọng lên DingTalk, mỗi tháng một lần, không cần gửi liên tục ngay khi có (chuyên gia, 2026-12-04). File nào là "quan trọng": Chưa có.
+- **Ví dụ (giả định):** đầu tháng 12, hệ thống gửi một lần các file quan trọng của tháng 11 lên DingTalk; trong tháng 11 không gửi gì.
+
 ## 6. Vai trò và quyền
 Chưa có.
 
@@ -38,6 +43,6 @@ Chưa có.
 Chưa có.
 
 ## 10. Câu hỏi chưa trả lời
-- [ ] Những loại file/báo cáo nào gửi lên DingTalk? Gửi khi nào (mỗi ngày, mỗi tháng, khi chốt)?
+- [ ] Những file nào là "thật sự quan trọng" cần gửi lên DingTalk? Gửi vào ngày nào trong tháng, ai bấm gửi hay hệ thống tự gửi?
 - [ ] Kết nối phần mềm kho Seven Seas để làm gì (lấy tồn kho, đơn xuất nhập…)?
 - [ ] Lark dùng vào việc gì, kết nối để làm gì?
