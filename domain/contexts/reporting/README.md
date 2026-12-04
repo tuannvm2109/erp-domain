@@ -17,7 +17,7 @@ Chuyên gia muốn hệ thống không chỉ hiện chỉ số cơ bản sàn đ
 | Tiếng Việt | Tên trong code | Định nghĩa | Ví dụ thật | Dễ nhầm với |
 |---|---|---|---|---|
 | GMV | `gmv` | Doanh số theo số liệu sàn. Hiện báo cáo dùng GMV làm "Revenue" (doanh thu) | Tổng 8 brand ngày 01/12: 2,12 tỷ | NMV |
-| NMV | `nmv` | Số tiền thực nhận trên mỗi đơn hàng: tiền về tài khoản công ty sau khi đã trừ mọi chi phí. Sẽ thay GMV khi lấy dữ liệu qua API | Chưa có | GMV |
+| NMV (tiền về ví) | `nmv` | Số tiền thực nhận trên mỗi đơn hàng (chính là "tiền về ví"): tiền về tài khoản công ty sau khi đã trừ mọi chi phí. Bị thay đổi khi khách trả hàng/hoàn tiền, nên chỉ có số cuối cùng khi đơn đã hoàn tất, ngừng điều chỉnh. Sẽ thay GMV khi lấy dữ liệu qua API | Chưa có | GMV |
 | Người phụ trách shop | `shopOwner` | Nhân viên Vận hành phụ trách brand/shop đó | Chưa có | Người phụ trách kênh |
 | GMV Max | `gmvMax` | Quảng cáo TikTok Shop gồm cả quảng cáo sản phẩm và quảng cáo video | Chưa có | Quảng cáo Shopee (không có video) |
 | MTD (từ đầu tháng) | `mtd` | Cộng dồn từ ngày 1 của tháng tới ngày báo cáo | MTD tháng 12 ngày 01/12 của Anker: 268 triệu | |
@@ -100,7 +100,7 @@ Chuyển mức: Vàng lặp 2 ngày liền thì lên Đỏ (QT-07). Trạng thá
 | R5 | ROAS dưới sàn | Sự cố | ROAS 3 ngày < sàn × 1,2 | ROAS 3 ngày < sàn | Sàn = ROAS 90 ngày × 70% (QT-08) | Performance Marketing |
 | R6 | Phụ thuộc quảng cáo (% GMV từ quảng cáo, MTD) | Cấu trúc | ≥ 85% | — | Giá trị tuyệt đối | Performance Marketing |
 | R7 | Chuyển đổi giảm (khách vào tăng, đơn giảm) | Sự cố | Khách vào ≥ +10% và đơn ≤ -15% | Khách vào ≥ +10% và đơn ≤ -30% | Mốc (QT-02) | Người phụ trách shop |
-| R8 | GMV MTD của một kênh giảm | Cấu trúc | ≤ -30% | — | MTD tháng trước (kênh ≥ 20 triệu) | Người phụ trách kênh |
+| R8 | GMV MTD của một kênh giảm | Cấu trúc | ≤ -30% | — | MTD tháng trước (kênh ≥ 20 triệu) | Người phụ trách kênh (QT-15) |
 | R9 | Tỉ lệ thêm vào giỏ giảm | Sự cố | ≤ -20% | ≤ -35% | Mốc (QT-02) | Người phụ trách shop |
 | R10 | Quảng cáo bị dừng | Sự cố | — | Chi phí = 0 trong khi trung vị 4 tuần ≥ 500 nghìn | Mốc (QT-02) | Performance Marketing |
 
@@ -169,7 +169,10 @@ Chuyển mức: Vàng lặp 2 ngày liền thì lên Đỏ (QT-07). Trạng thá
 - **Thì:** hiện các chỉ số doanh số dùng GMV, vì công cụ lấy dữ liệu hiện chỉ lấy được GMV. Sau này, khi lấy qua kết nối chính thức (API), đổi công thức để mọi chỉ số tính theo NMV.
 - **NMV là:** số tiền thực nhận trên mỗi đơn, tức tiền về tài khoản công ty sau khi trừ mọi chi phí.
 - **Ví dụ (giả định):** đơn Anker GMV 1.000.000đ, sàn trừ các khoản phí và voucher tổng 180.000đ, công ty nhận về 820.000đ → NMV của đơn là 820.000đ.
-- **Chưa rõ:** "mọi chi phí" gồm những khoản nào; có trừ chi phí quảng cáo không; NMV có phải là "tiền về ví" không.
+- **NMV chính là "tiền về ví".**
+- **Số cuối cùng và số gần đúng:** NMV bị thay đổi khi khách trả hàng/hoàn tiền, nên chỉ có số cuối cùng khi đơn đã hoàn tất, ngừng điều chỉnh. Trong lúc chờ, dùng một cách tính NMV gần đúng để phân tích là được.
+- **Ví dụ (giả định, tiếp):** đơn trên được giao ngày 01/12, NMV gần đúng 820.000đ. Ngày 05/12 khách trả hàng, hoàn tiền → NMV cuối cùng của đơn là 0đ. Báo cáo ngày 02/12 dùng 820.000đ; báo cáo sau ngày 05/12 cập nhật lại.
+- **Chưa rõ:** "mọi chi phí" gồm những khoản nào, có trừ chi phí quảng cáo không; cách tính NMV gần đúng (sẽ do Dev đề xuất); sau bao lâu thì đơn coi là ngừng điều chỉnh.
 
 ### QT-14: Chỉ số chung cho mọi sàn và chỉ số riêng từng sàn
 - **Thì:** TikTok Shop có chỉ số tương đồng Shopee nên áp dụng chung bộ quy tắc cảnh báo. Nhưng hoạt động quảng cáo hai sàn khác nhau, nên tách:
@@ -178,6 +181,15 @@ Chuyển mức: Vàng lặp 2 ngày liền thì lên Đỏ (QT-07). Trạng thá
 - **Ví dụ:** Shopee không có quảng cáo video, nên không có chỉ số video ad. TikTok có GMV Max gồm cả quảng cáo sản phẩm và quảng cáo video, nên chỉ số quảng cáo TikTok tách riêng.
 - **Ghi chú:** hiện công cụ chưa lấy dữ liệu TikTok (đã từng lấy). Bộ chỉ số và ngưỡng hiện tại do chuyên gia dùng Claude phân tích dữ liệu để xây.
 - **Chưa rõ:** danh sách đầy đủ chỉ số riêng của mỗi sàn; ngưỡng cảnh báo cho TikTok có giống Shopee không.
+
+### QT-15: Cảnh báo theo kênh gửi trưởng phòng của kênh, CC nhân viên Vận hành
+- **Khi:** cảnh báo về GMV của kênh Live, Video hoặc Affiliate (ví dụ R8).
+- **Thì:** người xử lý là trưởng phòng phụ trách kênh đó; CC nhân viên Vận hành phụ trách shop đó.
+  - Live → Trưởng phòng Live (phòng Phát trực tiếp).
+  - Video → Trưởng phòng Video.
+  - Affiliate → người phụ trách Affiliate (chuyên gia nói "tương tự").
+- **Ví dụ (giả định):** GMV Live MTD của shop Sharp giảm 35% so với tháng trước (≤ -30%) → cảnh báo Vàng R8 gửi Trưởng phòng Live, CC nhân viên Vận hành phụ trách Sharp.
+- **Chưa rõ:** Affiliate thuộc phòng nào, ai là trưởng.
 
 ## 6. Vai trò và quyền
 Ai cũng xem được báo cáo bán hàng của mọi brand (vùng Tổ chức, QT-04). Người xử lý cảnh báo: xem QT-05. Còn lại: Chưa có.
@@ -230,7 +242,9 @@ Chỉ số trong bảng: doanh số, số đơn, khách vào, người mua, lư�
 - [ ] Dự báo doanh số tháng tính thế nào? (Ngày 01/12: 53,53 tỷ, "tăng 11,3% so với tháng trước", trùng với mức tăng doanh số ngày.)
 - [ ] R6: ngưỡng 92% dùng làm gì, khi bảng ngưỡng ghi R6 không có mức Đỏ?
 - [x] "Người phụ trách shop" là ai? → Nhân viên Vận hành phụ trách brand đó.
-- [ ] "Người phụ trách kênh" (Live, Video, Affiliate) và "người phụ trách dữ liệu" (cảnh báo DATA) là ai?
+- [x] "Người phụ trách kênh" là ai? → Trưởng phòng của kênh, CC nhân viên Vận hành của shop (QT-15).
+- [ ] "Người phụ trách dữ liệu" (cảnh báo DATA) là ai?
+- [ ] Kênh Affiliate do phòng nào / ai phụ trách? Kênh "giỏ hàng sản phẩm" có người phụ trách kênh không?
 - [ ] Ai được sửa bộ ngưỡng cảnh báo?
 - [ ] F-07 ghi "so với hôm qua", nhưng báo cáo mẫu so với cùng ngày tháng trước và trung vị cùng thứ. Có cần thêm so với hôm qua không?
 - [ ] Cảnh báo có cần trạng thái xử lý (đã nhận, đã xử lý, quá hạn) không?

@@ -20,7 +20,7 @@ Mỗi khái niệm chỉ có **một** tên trong code. Agent và dev phải dù
 | Lỗi đồng bộ | `SyncFailed` | Trạng thái khi lấy dữ liệu từ sàn đã thử lại 3 lần vẫn lỗi; cần người xử lý tay | Shop Anker Shopee bị đăng xuất, 09:00 vẫn lỗi | | Dữ liệu sàn | Nháp |
 
 | GMV | `gmv` | Doanh số theo số liệu sàn; hiện báo cáo dùng làm "Revenue". Sau này đổi sang NMV | Tổng 8 brand Shopee ngày 01/12/2026: 2,12 tỷ | NMV | Dashboard & báo cáo | Nháp |
-| NMV | `nmv` | Số tiền thực nhận trên mỗi đơn hàng: tiền về tài khoản công ty sau khi đã trừ mọi chi phí. Sẽ thay GMV khi lấy dữ liệu qua API | Chưa có | GMV; Tiền về ví (chưa rõ có phải cùng một thứ) | Dashboard & báo cáo | Nháp |
+| NMV (tiền về ví) | `nmv` | Số tiền thực nhận trên mỗi đơn hàng (chính là "tiền về ví"): tiền về tài khoản công ty sau khi đã trừ mọi chi phí. Bị thay đổi khi khách trả hàng/hoàn tiền, nên chỉ có số cuối cùng khi đơn đã hoàn tất, ngừng điều chỉnh. Sẽ thay GMV khi lấy dữ liệu qua API | Chưa có | GMV | Dashboard & báo cáo | Nháp |
 | MTD | `mtd` | Cộng dồn từ ngày 1 của tháng tới ngày báo cáo | Anker MTD tháng 12 (ngày 01/12): 268 triệu | | Dashboard & báo cáo | Nháp |
 | ROAS | `roas` | Doanh số từ quảng cáo chia chi phí quảng cáo | Anker 01/12: 26,92x | | Dashboard & báo cáo | Nháp |
 | % GMV từ quảng cáo | `gmvAdsShare` | Phần doanh số đến từ quảng cáo | Havit MTD 01/12: 98,70% | | Dashboard & báo cáo | Nháp |
@@ -61,7 +61,7 @@ Nêu trong danh sách tính năng (2026-12-03), chưa có định nghĩa:
 - Target tháng (có phải giống "Mục tiêu" ở trên?)
 - Chiến dịch GMV Max (cách quản lý chiến dịch)
 - Live, Video, Affiliate (trong dữ liệu Shopee)
-- Tiền về ví, đối soát ví
+- Đối soát ví
 - Nhịp vận hành
 - Order media, lịch quay
 - Chế độ Tư vấn
