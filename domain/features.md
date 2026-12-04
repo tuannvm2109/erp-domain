@@ -3,7 +3,7 @@
 ## Tiến độ
 - Giai đoạn hiện tại: **3. Làm rõ từng tính năng**
 - Tính năng đang làm rõ: vùng 5 Quảng cáo (`advertising`: F-03, F-10, F-11, F-12, F-13, F-14, F-27), bước 2–3
-- Lần sau bắt đầu từ: Vùng Quảng cáo: F-12 chi phí Facebook gắn vào brand/bài viết thế nào; F-13 theo dõi ads theo giờ: vượt ngưỡng gì thì báo, báo ai
+- Lần sau bắt đầu từ: Vùng Quảng cáo: ngưỡng cảnh báo ads theo giờ (dùng chung R4/R5/R10 hay riêng); nhân viên phụ trách là Vận hành hay Performance; rồi F-14 duyệt thay đổi ngân sách
 
 Các giai đoạn: 1. Bức tranh tổng thể → 2. Danh sách tính năng → 3. Làm rõ từng tính năng
 

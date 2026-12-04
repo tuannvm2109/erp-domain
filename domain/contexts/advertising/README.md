@@ -31,11 +31,26 @@ Chưa có
 - **Ví dụ (giả định):** sáng thứ Hai, thay vì nhân viên mất 2–3 tiếng tải file Facebook, Google rồi điền Google Sheets, công cụ đã tự đưa chi phí Facebook tuần trước của Anker (ví dụ 15 triệu) vào kho dữ liệu; dashboard hiện ngay.
 - **Chưa rõ:** lấy mỗi ngày một lần hay theo giờ (F-13 cần theo giờ); khi lỗi thì xử lý như vùng Dữ liệu sàn (QT-02, QT-03) không.
 
+### QT-02: Gắn chi phí quảng cáo Facebook vào brand
+- **Thì:** biết một quảng cáo thuộc brand nào bằng một trong hai cách:
+  - mỗi brand có fanpage và tài khoản quảng cáo riêng → mọi chi phí của tài khoản đó thuộc brand đó;
+  - hoặc theo tên chiến dịch có tên brand.
+- **Ví dụ (giả định):** tài khoản quảng cáo "Anker VN" chi 5 triệu tuần này → tính hết cho Anker. Một tài khoản chung chạy chiến dịch "ANKER_Sale12.12" chi 2 triệu → tính cho Anker.
+- **Chưa rõ:** quy ước đặt tên chiến dịch cụ thể; chiến dịch không có tên brand thì tính cho ai.
+
+### QT-03: Cảnh báo ads theo giờ báo nhân viên phụ trách brand, CC quản lý
+- **Khi:** theo dõi ads Shopee/TikTok theo giờ (F-13), một chỉ số vượt ngưỡng.
+- **Thì:** báo nhân viên phụ trách brand đó trước, CC cấp quản lý.
+- **Ví dụ (giả định):** 15:00, chi phí ads Anker Shopee trong ngày vượt ngưỡng → báo nhân viên phụ trách Anker, CC Quản lý nhóm.
+- **Chưa rõ:** ngưỡng nào (dùng chung R4, R5, R10 của vùng Dashboard & báo cáo theo giờ, hay ngưỡng riêng); "nhân viên phụ trách" là nhân viên Vận hành hay người chạy ads bên Performance Marketing; báo qua đâu.
+
 ## 6. Vai trò và quyền
 Chưa có
 
 ## 7. Thông báo
-Chưa có
+| Khi nào | Báo ai | CC |
+|---|---|---|
+| Ads theo giờ vượt ngưỡng (QT-03) | Nhân viên phụ trách brand | Cấp quản lý |
 
 ## 8. Liên quan tới vùng khác
 | Vùng khác | Liên quan thế nào | Ví dụ |
@@ -52,4 +67,4 @@ Chưa có
 ## 10. Câu hỏi chưa trả lời
 - [x] Google, Facebook: lấy tự động hay tải file? → Tự động qua API, bằng công cụ riêng (QT-01).
 - [x] Kế toán dùng chi phí quảng cáo làm gì? → Tính lãi lỗ thực tế.
-- [ ] Chi phí Facebook gắn vào brand thế nào (F-12)?
+- [x] Chi phí Facebook gắn vào brand thế nào? → Tài khoản quảng cáo riêng của brand, hoặc tên chiến dịch (QT-02).
