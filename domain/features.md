@@ -2,8 +2,8 @@
 
 ## Tiến độ
 - Giai đoạn hiện tại: **3. Làm rõ từng tính năng**
-- Tính năng đang làm rõ: vùng 16 Kết nối bên ngoài (`integrations`: F-35), bước 1. Vùng 15 xong (Nháp)
-- Lần sau bắt đầu từ: Vùng Kết nối bên ngoài: lấy số liệu Seven Seas bao lâu một lần (đề xuất: mỗi ngày); sau đó Lark dùng vào việc gì
+- Tính năng đang làm rõ: đã đi hết 16 vùng (tất cả Nháp). Tiếp: các câu hỏi mở OQ-001, OQ-005, OQ-006 và mục 10 của từng vùng
+- Lần sau bắt đầu từ: OQ-001: "Việc đang chờ bạn" (việc, bài viết, order, văn bản) chỉ hiện chung một chỗ, hay có chung cách xử lý (người phụ trách, hạn chót, tình trạng, duyệt)?
 
 Các giai đoạn: 1. Bức tranh tổng thể → 2. Danh sách tính năng → 3. Làm rõ từng tính năng
 
@@ -48,7 +48,7 @@ Trạng thái: `Chưa làm` → `Đang làm` → `Nháp` → `Đã chốt`
 | F-32 | 6 | Tạo nhanh văn bản lặp đi lặp lại theo biểu mẫu có sẵn | Tài liệu & biểu mẫu (`documents`) | Chưa có | Phải có | Nháp |
 | F-33 | 11 | Kết nối phần mềm kế toán MISA | Thu chi (`finance`) | Chưa có | Để sau | Chưa làm |
 | F-34 | 4 | Báo cáo tồn kho và báo cáo B2B | Dashboard & báo cáo (`reporting`) | B2B (cả phòng), Vận hành, Chuỗi cung ứng, Kế toán | Nên có | Nháp |
-| F-35 | 16 | Kết nối với DingTalk, phần mềm kho của Seven Seas (7Smarine, bên cho công ty thuê kho), và nếu được thì Lark (của ByteDance), vì dữ liệu đang nằm nhiều nơi | Kết nối bên ngoài (`integrations`) | Chưa có | Để sau | Đang làm |
+| F-35 | 16 | Kết nối với DingTalk, phần mềm kho của Seven Seas (7Smarine, bên cho công ty thuê kho), và nếu được thì Lark (của ByteDance), vì dữ liệu đang nằm nhiều nơi | Kết nối bên ngoài (`integrations`) | Chưa có | Để sau | Nháp |
 | F-36 | 10 | Đào tạo: onboarding nhân viên mới, khoá học bắt buộc | Nhân sự & đào tạo (`hr`) | Chưa có | Để sau | Chưa làm |
 | F-37 | 13 | Trao đổi nội bộ: bảng tin, nhắn tin trong hệ thống | Thông báo & trao đổi (`communication`) | Chưa có | Để sau | Nháp (bảng tin đơn giản; nhắn tin để sau) |
 

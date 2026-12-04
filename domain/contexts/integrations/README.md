@@ -29,8 +29,13 @@ Chưa có.
 
 ### QT-03: Lấy tồn kho và phiếu nhập/xuất từ phần mềm Seven Seas
 - **Khi:** hệ thống kết nối với phần mềm kho của Seven Seas (`SevenSeas`).
-- **Thì:** lấy về cả hai: số hàng còn trong kho, và phiếu nhập kho, phiếu xuất kho (chuyên gia, 2026-12-04). Không nhập lại bằng tay (xem vùng `warehouse` QT-01). Lấy bao lâu một lần: Chưa có.
+- **Thì:** lấy về cả hai: số hàng còn trong kho, và phiếu nhập kho, phiếu xuất kho (chuyên gia, 2026-12-04). Không nhập lại bằng tay (xem vùng `warehouse` QT-01). Lấy mỗi sáng một lần, và có nút bấm để lấy ngay khi cần (agent đề xuất, chuyên gia đồng ý 2026-12-04). Chuyên gia nghĩ Seven Seas có cách cho phần mềm khác lấy dữ liệu tự động, dev cần kiểm tra.
 - **Ví dụ (giả định):** ngày 04/12 Seven Seas có phiếu nhập 500 sản phẩm brand Anker; hệ thống lấy về phiếu nhập đó, và số tồn Anker trên hệ thống tăng theo đúng số Seven Seas báo (1.200 lên 1.700).
+
+### QT-04: Lark: chưa cần kết nối
+- **Hiện tại:** Lark dùng để gửi file, và vì Lark có sẵn biểu mẫu, mẫu phân tích nên mọi người nhập dữ liệu vào đó chủ yếu để phân tích trong các buổi họp.
+- **Thì:** khi có hệ thống mới thì có thể không cần dùng Lark nữa, nên chưa cần kết nối Lark (chuyên gia, 2026-12-04).
+- **Ví dụ (giả định):** trước buổi họp tháng, thay vì nhập số vào mẫu phân tích trên Lark, trưởng phòng mở báo cáo trên hệ thống mới.
 
 ## 6. Vai trò và quyền
 Chưa có.
@@ -49,5 +54,4 @@ Gửi file lên DingTalk lỗi: báo người phụ trách triển khai (QT-02).
 Chưa có.
 
 ## 10. Câu hỏi chưa trả lời
-- [ ] Lấy số liệu từ Seven Seas bao lâu một lần (mỗi giờ, mỗi ngày…)?
-- [ ] Lark dùng vào việc gì, kết nối để làm gì?
+- [ ] Hệ thống mới cần có những mẫu phân tích nào để thay mẫu trên Lark dùng trong buổi họp?
