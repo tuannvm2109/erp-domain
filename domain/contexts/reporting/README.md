@@ -70,10 +70,10 @@ Chuyển mức: Vàng lặp 2 ngày liền thì lên Đỏ (QT-07). Trạng thá
 ## 5. Quy tắc nghiệp vụ
 ### QT-01: Các kỳ so sánh trong bảng số liệu
 - **Thì:**
-  - Số ngày: so với cùng ngày tháng trước.
+  - Số ngày: so với cùng ngày tháng trước, và so với hôm qua (chuyên gia chốt thêm 2026-12-04).
   - MTD: so với cùng số ngày đầu của tháng trước.
   - 7 ngày gần nhất: so với cùng 7 ngày của tháng trước.
-- **Ví dụ:** Anker ngày 01/12: 268 triệu, so với 01/11: 328 triệu, giảm 18,4%. 7 ngày 25/11–01/12: 1,77 tỷ, so với 25/10–01/11: 1,79 tỷ, giảm 1,1%.
+- **Ví dụ:** Anker ngày 01/12: 268 triệu, so với 01/11: 328 triệu, giảm 18,4%. Ví dụ (giả định) so với hôm qua: brand X ngày 04/12 bán 10 triệu, ngày 03/12 bán 12 triệu: giảm 17% so với hôm qua; ngày 04/11 bán 8 triệu: tăng 25% so với cùng ngày tháng trước. 7 ngày 25/11–01/12: 1,77 tỷ, so với 25/10–01/11: 1,79 tỷ, giảm 1,1%.
 
 ### QT-02: Mốc so sánh cho cảnh báo theo ngày
 - **Thì:** cảnh báo theo ngày so với **trung vị** của cùng thứ trong tuần, 4 tuần trước, đã bỏ ngày sale. Dùng trung vị vì nó không bị một ngày đột biến kéo lệch.
@@ -268,7 +268,7 @@ Báo cáo mẫu "Shopee Daily Brief" gồm các trang:
    - "Vì sao doanh số thay đổi".
 4. **Một trang cho mỗi shop:**
    - Cảnh báo.
-   - Bảng chỉ số: ngày so với cùng ngày tháng trước; so với trung vị cùng thứ 4 tuần; MTD so với tháng trước.
+   - Bảng chỉ số: ngày so với cùng ngày tháng trước; so với hôm qua; so với trung vị cùng thứ 4 tuần; MTD so với tháng trước.
    - Biểu đồ 28 ngày; "vì sao thay đổi"; tóm tắt 7 ngày.
 5. **Phụ lục chi tiết:** mọi brand và từng shop; ngày, 7 ngày, MTD; số hiện tại, số kỳ trước, chênh lệch.
 6. **Phương pháp và ngưỡng:** QT-01 đến QT-11.
@@ -288,7 +288,7 @@ Chỉ số trong bảng: doanh số, số đơn, khách vào, người mua, lư�
 - [x] Team Booking KOL/KOC thuộc phòng nào? → Phòng riêng (2026-12-04).
 - [x] Trưởng Affiliate có phải trưởng phòng Booking KOL/KOC không? → Đúng, là một người (OQ-006).
 - [x] Ai được sửa bộ ngưỡng cảnh báo? → Dev và Trưởng phòng Vận hành (QT-16).
-- [ ] F-07 ghi "so với hôm qua", nhưng báo cáo mẫu so với cùng ngày tháng trước và trung vị cùng thứ. Có cần thêm so với hôm qua không?
+- [x] F-07 ghi "so với hôm qua", nhưng báo cáo mẫu so với cùng ngày tháng trước và trung vị cùng thứ. Có cần thêm so với hôm qua không? → Có, thêm (QT-01).
 - [x] Cảnh báo có cần trạng thái xử lý không? → Có, nhưng giai đoạn sau; giai đoạn đầu chỉ bật cảnh báo (QT-17).
 - [ ] Giai đoạn sau: các bước xử lý, xác nhận cụ thể; quá hạn thì báo ai.
 - [x] TikTok Shop có báo cáo tương tự không? → Có, dùng bộ quy tắc chung; tách chỉ số riêng (QT-14).
