@@ -44,9 +44,9 @@ Trạng thái: **Cần làm**, **Đang làm**, **Xong**, **Tạm dừng**, **Hu�
 | (mới) | Cần làm | Người nhận hoặc cấp trên tạo việc (QT-01) | |
 | Cần làm | Đang làm | Người nhận bắt đầu làm | |
 | Đang làm | Xong | Người nhận làm xong; không cần duyệt (QT-02) | |
-| Cần làm, Đang làm | Tạm dừng | Chưa rõ ai | |
-| Tạm dừng | Đang làm | Chưa rõ ai | |
-| Bất kỳ (chưa Xong) | Huỷ | Chưa rõ ai | |
+| Cần làm, Đang làm | Tạm dừng | Người nhận việc, hoặc trưởng phòng/cấp quản lý | |
+| Tạm dừng | Đang làm | Người nhận việc, hoặc trưởng phòng/cấp quản lý (chưa hỏi lại) | |
+| Bất kỳ (chưa Xong) | Huỷ | Người nhận việc, hoặc trưởng phòng/cấp quản lý | |
 | Cần làm, Đang làm | Đang trễ hạn | Hệ thống tự chuyển | Quá hạn chót mà chưa Xong |
 | Đang trễ hạn | Xong hoặc Huỷ | Cấp trên duyệt đóng hoặc huỷ (QT-03) | |
 
@@ -75,10 +75,16 @@ Chưa rõ: việc đang Tạm dừng mà quá hạn thì có thành Đang trễ 
   - việc trong nội bộ phòng mình;
   - việc của các phòng liên quan, nếu việc đó thuộc brand mình phụ trách.
 - **Ví dụ (giả định):** nhân viên Vận hành phụ trách Anker xem được mọi việc của phòng Vận hành, và việc của Marketing gắn brand Anker (ví dụ "set quảng cáo Anker Sale 12.12"). Không xem được việc Marketing gắn brand Sharp.
-- **Chưa rõ:** trưởng phòng, Ban Giám đốc có xem hết không; việc không gắn brand thì người phòng khác có xem được không.
+- **Ban Giám đốc:** xem được hết việc của mọi phòng.
+- **Trưởng phòng:** chỉ xem việc trong phòng mình (cộng việc theo brand như trên, nếu có phụ trách brand).
+- **Chưa rõ:** việc không gắn brand thì người phòng khác có xem được không.
 
 ## 6. Vai trò và quyền
-Chưa có
+| Vai trò | Được làm gì | Không được làm gì |
+|---|---|---|
+| Nhân viên | Tạo việc mình được giao (QT-01); chuyển trạng thái việc mình nhận, kể cả Tạm dừng, Huỷ; xem việc theo QT-04 | Xem việc phòng khác không thuộc brand mình |
+| Trưởng phòng / cấp quản lý | Tạo và giao việc; Tạm dừng, Huỷ việc; duyệt đóng hoặc huỷ việc trễ hạn (QT-03); xem việc trong phòng | Xem việc phòng khác (trừ theo brand) |
+| Ban Giám đốc | Xem mọi việc của mọi phòng | |
 
 ## 7. Thông báo
 Chưa có
@@ -92,6 +98,6 @@ Chưa có
 ## 10. Câu hỏi chưa trả lời
 - [x] Các trạng thái của một việc? → Cần làm, Đang làm, Xong, Tạm dừng, Huỷ, Đang trễ hạn (mục 4).
 - [x] Quá hạn thì sao? → Thành Đang trễ hạn; cấp trên duyệt đóng hoặc huỷ (QT-03).
-- [ ] Ai được Tạm dừng, Huỷ việc?
+- [x] Ai được Tạm dừng, Huỷ việc? → Người nhận việc, hoặc trưởng phòng/cấp quản lý.
 - [x] Ai xem được việc của ai? → Theo phòng ban và theo brand (QT-04).
 - [x] "Dự án" khác "việc" thế nào? → Dự án gom nhiều việc của nhiều phòng, có tiến độ chung.
