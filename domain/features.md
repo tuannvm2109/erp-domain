@@ -3,7 +3,9 @@
 ## Tiến độ
 - Giai đoạn hiện tại: **3. Làm rõ từng tính năng**
 - Tính năng đang làm rõ: đã đi hết 16 vùng (tất cả Nháp). Câu hỏi mở OQ-001 đến OQ-006 đã trả lời; OQ-007 (máy chủ) chờ dev đề xuất. Tiếp: mục 10 của từng vùng
-- Lần sau bắt đầu từ: (vùng Nền tảng xong, chỉ còn OQ-007 chờ dev) mục 10 vùng Duyệt (vùng Tổ chức xong, trừ QT-06 thu chi để sau cùng phần kế toán): (vùng Duyệt, Văn bản & ấn phẩm xong; còn mục không bắt buộc/làm sau) vùng Thu chi gác lại cho team Kế toán (đã có trên MISA). Tiếp: mục 10 vùng Báo cáo: mỗi lần đổi ngưỡng cảnh báo có lưu thành bản mới, ghi ngày bắt đầu áp dụng, giữ bản cũ để xem lại không (QT-16)?
+- Định hướng (chuyên gia, 2026-12-04): giai đoạn này chỉ cần đủ nghiệp vụ cơ bản để làm bản đầu, có thể mở rộng sau. Câu nào chuyên sâu (vd cảnh báo) thì agent đề xuất cách đơn giản, không đi sâu chi tiết.
+- Đã xong mục 10: Nền tảng (trừ OQ-007 chờ dev), Tổ chức (trừ QT-06 thu chi để sau), Duyệt, Văn bản & ấn phẩm. Thu chi: gác lại cho team Kế toán (đã có trên MISA).
+- Lần sau bắt đầu từ: chuyên gia xác nhận gói đề xuất đơn giản cho các câu mục 10 còn lại (Báo cáo, Kho, Marketing & nội dung, Nhân sự, Kết nối bên ngoài, KPI); xác nhận xong thì ghi vào từng vùng.
 
 Các giai đoạn: 1. Bức tranh tổng thể → 2. Danh sách tính năng → 3. Làm rõ từng tính năng
 

@@ -78,5 +78,5 @@ Chưa có
 - [x] Ai duyệt các đơn ngoài nghỉ phép? → Quản lý trực tiếp rồi Nhân sự (QT-02).
 - [x] Giờ làm, đi muộn, chấm công lúc về? → QT-01.
 - [x] Tuyển dụng cần làm gì? → Chỉ lưu hồ sơ ứng viên (QT-03).
-- [ ] Mẫu hồ sơ ứng viên: xác nhận đề xuất ở mục 3.
+- [x] Mẫu hồ sơ ứng viên: xác nhận đề xuất ở mục 3. → Chuyên gia đồng ý 2026-12-04 (mục 3).
 - [x] Đào tạo (khoá học bắt buộc…) có cần không? → Chưa cần, để sau vì tốn thời gian làm (chuyên gia, 2026-12-04).
