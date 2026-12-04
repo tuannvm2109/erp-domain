@@ -11,6 +11,7 @@ Hiện tại (theo lời chuyên gia): giao việc giữa các phòng chủ yế
 | Tiếng Việt | Tên trong code | Định nghĩa | Ví dụ thật | Dễ nhầm với |
 |---|---|---|---|---|
 | Việc | `Task` | Một đầu việc được giao cho một người, có hạn chót | Làm banner Anker cho Sale 12.12 (ví dụ) | Việc đang chờ bạn (OQ-001) |
+| Dự án | `Project` | Nhóm nhiều việc của nhiều phòng cho cùng một mục tiêu; mở ra thấy mọi việc bên trong và tiến độ chung | Sale 12.12 Anker: làm banner (Thiết kế), quay video (Video), set quảng cáo (Performance) — ví dụ chuyên gia xác nhận | Việc |
 
 ## 3. Đối tượng
 ### Việc (`Task`)
@@ -28,7 +29,11 @@ Hiện tại (theo lời chuyên gia): giao việc giữa các phòng chủ yế
   | Mức ưu tiên | | Chưa rõ | Cao |
 
 - **Ai tạo:** người nhận việc tự tạo (khi được giao bằng miệng), hoặc cấp trên tạo.
-- **Ai sửa / ai xem / ai xoá:** Chưa có.
+- **Ai xem:** theo QT-04. **Ai sửa / ai xoá:** Chưa có.
+
+### Dự án (`Project`)
+- **Là gì:** nhóm nhiều việc của nhiều phòng cho cùng một mục tiêu. Mở dự án ra thấy mọi việc bên trong và tiến độ chung.
+- **Thông tin cần lưu, ai tạo:** Chưa có.
 
 ## 4. Vòng đời / trạng thái
 ### Việc
@@ -65,6 +70,13 @@ Chưa rõ: việc đang Tạm dừng mà quá hạn thì có thành Đang trễ 
 - **Ghi chú:** chuyên gia muốn có các tính năng tuỳ chỉnh cho việc.
 - **Chưa rõ:** "cấp trên" là cấp trên của người nhận hay người giao; có báo ai khi việc chuyển sang trễ hạn không.
 
+### QT-04: Xem việc theo phòng ban và theo brand
+- **Thì:** mỗi người xem được:
+  - việc trong nội bộ phòng mình;
+  - việc của các phòng liên quan, nếu việc đó thuộc brand mình phụ trách.
+- **Ví dụ (giả định):** nhân viên Vận hành phụ trách Anker xem được mọi việc của phòng Vận hành, và việc của Marketing gắn brand Anker (ví dụ "set quảng cáo Anker Sale 12.12"). Không xem được việc Marketing gắn brand Sharp.
+- **Chưa rõ:** trưởng phòng, Ban Giám đốc có xem hết không; việc không gắn brand thì người phòng khác có xem được không.
+
 ## 6. Vai trò và quyền
 Chưa có
 
@@ -81,5 +93,5 @@ Chưa có
 - [x] Các trạng thái của một việc? → Cần làm, Đang làm, Xong, Tạm dừng, Huỷ, Đang trễ hạn (mục 4).
 - [x] Quá hạn thì sao? → Thành Đang trễ hạn; cấp trên duyệt đóng hoặc huỷ (QT-03).
 - [ ] Ai được Tạm dừng, Huỷ việc?
-- [ ] Ai xem được việc của ai?
-- [ ] "Dự án" khác "việc" thế nào?
+- [x] Ai xem được việc của ai? → Theo phòng ban và theo brand (QT-04).
+- [x] "Dự án" khác "việc" thế nào? → Dự án gom nhiều việc của nhiều phòng, có tiến độ chung.

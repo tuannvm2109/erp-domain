@@ -3,7 +3,7 @@
 ## Tiến độ
 - Giai đoạn hiện tại: **3. Làm rõ từng tính năng**
 - Tính năng đang làm rõ: vùng 7 Công việc & dự án (`tasks`: F-15), bước 4–5
-- Lần sau bắt đầu từ: Vùng Công việc: dự án khác việc thế nào; ai xem được việc của ai; ai được Tạm dừng/Huỷ
+- Lần sau bắt đầu từ: Vùng Công việc: trưởng phòng/BGĐ có xem hết việc không; ai được Tạm dừng/Huỷ; báo ai khi được giao việc/trễ hạn
 
 Các giai đoạn: 1. Bức tranh tổng thể → 2. Danh sách tính năng → 3. Làm rõ từng tính năng
 

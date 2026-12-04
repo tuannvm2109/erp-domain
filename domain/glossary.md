@@ -40,13 +40,14 @@ Mỗi khái niệm chỉ có **một** tên trong code. Agent và dev phải dù
 | Trần ngân sách | `budgetCap` | Mức chi tối đa trong ngày mà Agent AI quảng cáo không được vượt, do Trưởng phòng Marketing đặt | 10 triệu/ngày (ví dụ) | Ngân sách đã duyệt | Quảng cáo | Nháp |
 | Ngân sách đã duyệt | `approvedBudget` | Ngân sách quảng cáo đã qua luồng duyệt; vượt dù 1 triệu cũng phải xin duyệt lại | Anker tháng 12: 100 triệu (ví dụ) | Trần ngân sách | Quảng cáo | Nháp |
 | Link ấn phẩm | `AssetLink` | Đường link tới ấn phẩm/video trên Google Drive công ty, kèm loại, brand, chiến dịch, ngày làm, người làm | Chưa có | File gốc trên Google Drive | Tài liệu & biểu mẫu | Nháp |
+| Việc | `Task` | Một đầu việc giao cho một người, có hạn chót; trạng thái Cần làm, Đang làm, Xong, Tạm dừng, Huỷ, Đang trễ hạn | Làm banner Anker Sale 12.12 (ví dụ) | Việc đang chờ bạn | Công việc | Nháp |
+| Dự án | `Project` | Nhóm nhiều việc của nhiều phòng cho cùng một mục tiêu, có tiến độ chung | Sale 12.12 Anker (ví dụ) | Việc | Công việc | Nháp |
 
 ## Thuật ngữ cần chuyên gia định nghĩa
 
 Phác từ giao diện tham khảo, chưa có định nghĩa:
 
 - Việc / Việc đang chờ bạn (có phải là khái niệm chung gom việc, bài viết, order, văn bản?)
-- Dự án
 - Chờ duyệt
 - Đơn từ
 - Nội dung / Bài viết / Bài đã đăng
