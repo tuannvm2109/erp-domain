@@ -40,6 +40,7 @@ for f in design/schema/*.sql; do psql -d erp_check -v ON_ERROR_STOP=1 -f "$f"; d
 | T-05 | Mọi con số "agent đề xuất" nằm trong `core.setting` / `sales.threshold_set`, không hard-code | Chuyên gia: dùng thử rồi chỉnh | handoff mục 1 |
 | T-06 | Trạng thái lưu dạng `text` + `CHECK`, không dùng enum | Dễ thêm trạng thái khi nghiệp vụ đổi | — |
 | T-07 | Không xoá cứng dữ liệu nghiệp vụ; nhật ký thay đổi chung `core.audit_log` | Khoá thay vì xoá tài khoản; lưu ai sửa gì | organization QT-02, QT-07; documents QT-03 |
+| T-09 | TypeScript toàn bộ: NestJS + Kysely + pg-boss, Next.js; migration SQL-first | Một ngôn ngữ cho một người + AI; xem architecture.md mục 2 | — |
 | T-08 | Trợ lý AI đọc ERP qua một lớp công cụ (MCP) luôn kiểm quyền của người hỏi | AI không được thấy nhiều hơn người hỏi | ai-assistant QT-03, QT-05 |
 
 ## Câu hỏi phát sinh khi thiết kế

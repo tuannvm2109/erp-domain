@@ -53,20 +53,25 @@ flowchart LR
 | **Lớp công cụ AI (MCP)** | Đưa cho Claude các công cụ đọc dữ liệu (doanh số, việc, tài liệu); mỗi công cụ gọi qua Backend API bằng danh tính người hỏi | Ghi `ai.query_log`, tính chi phí vào ngân sách tháng |
 | **Hộp thư đi** | Gửi tóm tắt 08:30 qua Zalo Bot; gửi 3 file tháng lên DingTalk | Ghi `integration.outbound_message`, lỗi thì báo người phụ trách triển khai |
 
-## 2. Công nghệ đề xuất
+## 2. Công nghệ (đã chốt 2026-12-05 — quyết định T-09)
 
-Chọn theo tiêu chí: **một người (cùng AI) làm và vận hành được**, nhiều màn hình CRUD + phân quyền, nhiều tính toán dữ liệu.
+Tiêu chí: **một người cùng AI viết và vận hành được**; nhiều màn hình CRUD + phân quyền + dashboard; tính toán chỉ số ở mức vừa phải (vài trăm nghìn đơn/tháng).
 
-| Phần | Đề xuất | Vì sao |
+| Phần | Chọn | Vì sao |
 |---|---|---|
-| Database | PostgreSQL 16 | Đã kiểm schema; đủ cho quy mô hiện tại nhiều năm |
-| Backend + job | Python (Django + Django REST Framework, Celery hoặc job chạy trên Postgres) | Có sẵn đăng nhập, phân quyền, migration, đa ngôn ngữ, trang quản trị; tính chỉ số bằng pandas/SQL cùng ngôn ngữ với ingestion |
-| Ingestion | Python, cùng repo, chạy container riêng | Dùng chung model dữ liệu; SDK Shopee/TikTok có bản Python |
-| Frontend | React + TypeScript (Next.js hoặc Vite) | Dashboard, biểu đồ, kanban |
-| AI | Claude API: Haiku cho mức Đơn giản, Sonnet cho AI chuyên nghiệp; MCP server tự viết | Xem chi phí ở [infrastructure.md](infrastructure.md) |
-| Triển khai | Docker Compose trên 1 máy chủ, sao lưu ra ngoài máy chủ | Xem [infrastructure.md](infrastructure.md) |
+| Ngôn ngữ | **TypeScript cho toàn bộ** (backend, job, ingestion, web) | Một ngôn ngữ, chung kiểu dữ liệu giữa API và giao diện; kiểu chặt giúp AI viết code ít lỗi hơn; hệ thống tham khảo ERP-SMEs đã chứng minh stack này đủ cho các module tương tự |
+| Backend + job | **NestJS** (modular monolith), 2 process cùng image: `api` và `worker` | Chia module rõ theo vùng nghiệp vụ, có guard để kiểm quyền mọi endpoint |
+| Database | **PostgreSQL 16**, migration **SQL-first** từ `design/schema/` | Schema đã kiểm bằng SQL thật; giữ SQL là nguồn gốc, không để ORM sinh lại |
+| Truy vấn | **Kysely** (query builder có kiểu, sinh kiểu từ database) | Hợp với SQL-first, nhiều schema Postgres, truy vấn báo cáo phức tạp viết được tự nhiên |
+| Hàng đợi job | **pg-boss** (hàng đợi chạy trên chính Postgres) | Không cần thêm Redis ở bản đầu; ít thứ phải vận hành |
+| Ingestion | TypeScript, module riêng trong cùng repo, chạy process `ingest` riêng, chỉ có quyền ghi schema `raw` | Gọi API sàn bằng HTTP + ký HMAC, không cần SDK |
+| Web | **Next.js + React + Tailwind + shadcn/ui** | Dashboard, biểu đồ, kanban; template admin mã nguồn mở MIT dùng được |
+| Đa ngôn ngữ | next-intl (vi, en, zh) | overview: 3 ngôn ngữ |
+| AI | Claude API (Haiku: mức Đơn giản; Sonnet: chuyên nghiệp) qua **MCP server** viết bằng TypeScript SDK | Đếm token, tính chi phí vào `ai.query_log` |
+| Test | Vitest (logic thuần: cảnh báo, công thức) + test API trên Postgres thật | Ví dụ QT-xx → test case |
+| Triển khai | Docker Compose + Caddy (HTTPS tự động) trên 1 cloud server VN | Xem [infrastructure.md](infrastructure.md) |
 
-Có thể đổi stack (VD Node/NestJS) mà không ảnh hưởng mô hình dữ liệu.
+Bỏ phương án Python/Django đề xuất trong bản v0.1: lợi thế pandas không cần thiết ở quy mô này, còn hai ngôn ngữ (Python backend + TypeScript web) làm tăng công bảo trì cho một người.
 
 ## 3. Thứ tự làm đề xuất
 

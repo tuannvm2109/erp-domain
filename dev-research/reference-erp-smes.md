@@ -16,7 +16,7 @@
 | Triển khai | Docker Compose + Caddy (HTTPS tự động) + script backup Postgres | Docker Compose, sao lưu ra nhà cung cấp khác |
 | Test | 67 unit test (logic thuần) + 121 e2e trên Postgres thật, có test IDOR | Test từ ví dụ QT-xx |
 
-Nhận xét: stack TypeScript của repo này đã chứng minh làm được đủ các module tương tự ở quy mô ~50 người. Nếu muốn **đi nhanh bằng cách học theo cấu trúc repo này**, chọn NestJS + Prisma + Next.js là hợp lý; mô hình dữ liệu trong `design/schema/` không phụ thuộc ngôn ngữ. Cần chốt trước khi dựng code (xem mục 6).
+Đã chốt (2026-12-05, `design/architecture.md` T-09): **TypeScript toàn bộ**. Nhận xét cũ: stack TypeScript của repo này đã chứng minh làm được đủ các module tương tự ở quy mô ~50 người. Nếu muốn **đi nhanh bằng cách học theo cấu trúc repo này**, chọn NestJS + Prisma + Next.js là hợp lý; mô hình dữ liệu trong `design/schema/` không phụ thuộc ngôn ngữ. Cần chốt trước khi dựng code (xem mục 6).
 
 ## 2. Kết nối bên thứ ba có sẵn
 
@@ -75,5 +75,5 @@ Token tích hợp mã hoá **AES-256-GCM**, khoá 32 byte để trong biến mô
 
 | Quyết định | Gợi ý |
 |---|---|
-| Ngôn ngữ backend: Python (đề xuất trong `design/architecture.md`) hay TypeScript/NestJS như repo này | Nếu muốn học theo cấu trúc repo này và giao diện "Nhịp Vận Hành" chuyên gia đã quen → **TypeScript/NestJS + Next.js**. Phần tính chỉ số/cảnh báo viết bằng TypeScript cũng được; ingestion có thể vẫn là Python. |
+| ~~Ngôn ngữ backend~~ — đã chốt TypeScript (T-09) | Nếu muốn học theo cấu trúc repo này và giao diện "Nhịp Vận Hành" chuyên gia đã quen → **TypeScript/NestJS + Next.js**. Phần tính chỉ số/cảnh báo viết bằng TypeScript cũng được; ingestion có thể vẫn là Python. |
 | Dùng lại giao diện | Repo dùng 2 template mã nguồn mở giấy phép MIT (Studio Admin, next-shadcn-dashboard-starter) + shadcn/ui → **các template đó dùng lại được hợp pháp**; phần code riêng của repo thì không. |
