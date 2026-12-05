@@ -11,6 +11,8 @@ Liên quan: F-10 (tổng hợp chi phí ads tuần/tháng), F-11 (agent AI Faceb
 - F-12 "chi phí theo bài": Insights có breakdown theo ad/creative. ❓ Map "bài" (bài đăng fanpage) với ad và map ad với brand: cần quy ước đặt tên chiến dịch hoặc bảng mapping. Hỏi chuyên gia ở Giai đoạn 3.
 - F-11 (agent mua ngoài): không cần tự xây, chỉ cần kiểm tra công cụ đó có cho xuất dữ liệu / log thay đổi ngân sách để đưa vào ERP không.
 
+- Cách đồng bộ cụ thể (insights level=ad theo ngày, lấy lại 7 ngày gần nhất, map `actions`, phân trang): xem `reference-erp-smes.md` mục 2.
+
 ## Google Ads API
 - ✅ Cần **developer token** lấy từ API Center của tài khoản Google Ads manager (MCC). [5]
 - ✅ Token mới chỉ có quyền Test (chỉ gọi được tài khoản test); muốn đọc tài khoản thật phải xin **Basic** hoặc **Standard**. [6]

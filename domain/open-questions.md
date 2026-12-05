@@ -24,6 +24,41 @@ Sau khi trả lời: cập nhật tài liệu vùng liên quan, rồi chuyển c
 - Đề xuất của dev (2026-12-04, chi tiết `design/infrastructure.md`): **thuê máy chủ đám mây tại Việt Nam** (8 CPU, 16 GB RAM, khoảng 1–2,5 triệu đồng/tháng), sao lưu mỗi đêm sang một nơi khác. Lý do: không lo mất điện, mất mạng ở văn phòng; sếp và nhân viên ở xa vẫn vào được; không tốn tiền mua máy. Máy vẫn là máy riêng của Eroc, chỉ Eroc có quyền.
 - Trả lời:
 
+### OQ-015: "Số liệu chỉ xem, không nhập tay" áp dụng tới đâu?
+- Vùng: Dữ liệu sàn, Dashboard & báo cáo, KPI
+- Người hỏi: dev — 2026-12-05 (từ ghi chú "Mô tả ERP tương đồng", `references/erp-smes.md`)
+- Ngữ cảnh: Ghi chú của anh/chị nói mục số liệu chỉ để xem, không cho nhập thủ công. Nhưng tài liệu đang có 3 chỗ cho nhập: (a) khi đồng bộ sàn lỗi, quản lý tải file Excel từ sàn lên (Dữ liệu sàn QT-02); (b) số B2B lấy từ file Excel của phòng B2B (OQ-014); (c) KPI tiêu chí khác, trưởng nhóm nhập số thực tế (KPI QT-03).
+- Câu hỏi: "Không nhập tay" nghĩa là không ai được gõ từng con số vào ô. Vậy 3 chỗ trên giữ hay bỏ? Ví dụ: Shopee lỗi 2 ngày thì quản lý có được tải file Excel của Shopee lên để dashboard có số không?
+- Trả lời:
+
+### OQ-016: Bảng KPI chung cả công ty trên trang "Việc của tôi" gồm những gì?
+- Vùng: Dashboard & báo cáo, Công việc (F-38)
+- Người hỏi: dev — 2026-12-05
+- Ngữ cảnh: Ghi chú muốn trang "Việc của tôi" có bảng KPI chung để cả công ty theo dõi tiến độ bán hàng, có nút xem chi tiết, bật/tắt được. Hệ thống tham khảo đang hiện 8 ô: Doanh số B2C, CP/DS B2C, Doanh số B2B, Data B2B, Giá data B2B, Khách mới B2B, Bài đã đăng, Chi phí Marketing; mỗi ô có trạng thái Tốt / Gần đạt / Chậm / Thiếu số so với nhịp thời gian (đã qua 40% tháng thì kỳ vọng đạt 40% target).
+- Câu hỏi: (1) Bên mình bảng này gồm những chỉ số nào? Ví dụ: GMV tổng tháng so với target, NMV, chi phí ads tổng, ROAS chung, doanh số B2B…? (2) "Bật/tắt" là mỗi người tự chọn ô nào hiện trên trang của mình, hay quản trị bật/tắt cho cả công ty? (3) Mọi nhân viên đều thấy bảng này, hay chỉ quản lý? (4) Bấm "xem chi tiết" thì sang dashboard brand/shop đang có là được chứ?
+- Trả lời:
+
+### OQ-017: Phần việc con, việc lặp lại, duyệt kết quả việc: bản đầu cần cái nào?
+- Vùng: Công việc & dự án
+- Người hỏi: dev — 2026-12-05
+- Ngữ cảnh: Hệ thống tham khảo có: danh sách phần việc con (checklist) trong một việc; người phối hợp; việc lặp lại theo lịch (VD mỗi thứ Hai "chốt số tuần"); việc cần cấp trên duyệt kết quả mới tính xong; mẫu việc. F-15 có ghi "duyệt kết quả" nhưng vùng Công việc chưa có quy tắc nào cho phần này. Ghi chú của anh/chị nói công ty giao việc bằng miệng, xong là được.
+- Câu hỏi: Bản đầu cần những cái nào trong: (a) checklist phần việc con, (b) người phối hợp, (c) việc lặp lại, (d) duyệt kết quả việc, (e) mẫu việc? Hay giữ đơn giản: giao việc, hạn, trạng thái là đủ?
+- Trả lời:
+
+### OQ-018: Đơn từ bản đầu gồm những loại nào? Nộp ở đâu khi vẫn dùng DingTalk?
+- Vùng: Nhân sự
+- Người hỏi: dev — 2026-12-05
+- Ngữ cảnh: Tài liệu đang có 5 loại: nghỉ phép, đi muộn/về sớm, làm thêm, công tác, quên chấm công. Hệ thống tham khảo có thêm: tờ trình, mua văn phòng phẩm, xin nghỉ việc, cập nhật thông tin cá nhân, xin giấy xác nhận công tác; mỗi đơn có mã (VD NP-2611-001) và bản in. Ghi chú nói đơn từ "làm cơ bản luôn" nhưng "vẫn dùng DingTalk".
+- Câu hỏi: (1) Bản đầu cần thêm loại đơn nào ngoài 5 loại trên? (2) Trong thời gian chưa kết nối DingTalk, nhân viên nộp đơn ở hệ thống mới hay vẫn nộp DingTalk? Nếu nộp cả hai nơi thì nơi nào là chính để tính bảng công?
+- Trả lời:
+
+### OQ-019: Người duyệt đã nghỉ việc hoặc không còn ai duyệt thì sao?
+- Vùng: Duyệt dùng chung
+- Người hỏi: dev — 2026-12-05
+- Ngữ cảnh: Hệ thống tham khảo tự bỏ qua người duyệt đã nghỉ việc, và nếu một bước không còn ai duyệt thì chuyển lên Giám đốc. Tài liệu của mình mới có uỷ quyền khi vắng (QT-05).
+- Câu hỏi: Ví dụ trưởng phòng Marketing nghỉ việc khi còn 5 đơn đang chờ anh ấy duyệt: (a) tự chuyển các đơn đó lên CEO; (b) chuyển cho trưởng phòng mới khi có; (c) trả đơn về người gửi để chọn lại người duyệt? Và người gửi có bao giờ được tự duyệt bước của chính mình không (ngoài quyền tự duyệt bài/ấn phẩm/ads)?
+- Trả lời:
+
 ## Đã trả lời
 
 ### OQ-014: Số liệu bán B2B đang nằm ở đâu?

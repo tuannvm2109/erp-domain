@@ -55,6 +55,7 @@ Trạng thái: `Chưa làm` → `Đang làm` → `Nháp` → `Đã chốt`
 | F-35 | 16 | Kết nối với DingTalk, phần mềm kho của Seven Seas (7Smarine, bên cho công ty thuê kho), và nếu được thì Lark (của ByteDance), vì dữ liệu đang nằm nhiều nơi | Kết nối bên ngoài (`integrations`) | Chưa có | Để sau | Nháp |
 | F-36 | 10 | Đào tạo: onboarding nhân viên mới, khoá học bắt buộc | Nhân sự & đào tạo (`hr`) | Chưa có | Để sau | Chưa làm |
 | F-37 | 13 | Trao đổi nội bộ: bảng tin, nhắn tin trong hệ thống | Thông báo & trao đổi (`communication`) | Chưa có | Để sau | Nháp (bảng tin đơn giản; nhắn tin để sau) |
+| F-38 | — | Trang "Việc của tôi": danh sách việc cần làm + bảng KPI chung cả công ty (bật/tắt từng chỉ số, nút xem chi tiết). Nguồn: ghi chú chuyên gia 2026-12-05 (`references/erp-smes.md`) | Dashboard & báo cáo (`reporting`), Công việc (`tasks`) | Tất cả nhân viên | Chưa có | Chưa làm (chờ OQ-016) |
 
 ## Vùng nghiệp vụ và thứ tự làm rõ
 
@@ -146,3 +147,4 @@ Chuyên gia nói thêm về F-35: DingTalk là nơi lưu trữ cuối cùng củ
 | 2026-12-04 | Làm vùng 8–16 (F-16, F-28–F-37); trả lời OQ-001–006; xử lý hết mục 10 các vùng (gói đề xuất đơn giản, chuyên gia đồng ý); Thu chi gác cho team Kế toán (MISA); review toàn bộ, chốt gói bổ sung sau review, công thức NMV bản 1; viết `handoff.md` bàn giao dev | OQ-007 chờ dev; các mục "để sau" và chưa rõ nhỏ trong `handoff.md` mục 5 | Trả lời câu hỏi của dev; xác nhận kiểm tra cuối để chuyển Đã chốt |
 | 2026-12-04 (chiều) | Trả lời 6 câu hỏi của dev: duyệt tiền (người duyệt đầu do người gửi chọn → KTT → CFO → CEO), tình trạng đơn duyệt, vùng quyền, quy tắc đề xuất làm cấu hình, Zalo bot, ERP tự tính cảnh báo | Danh sách bảng kho dữ liệu chung (hai dev trao đổi) | Kiểm tra cuối để chuyển Đã chốt |
 | 2026-12-04 (tối) | Trả lời OQ-008 đến OQ-014 của dev (trợ lý AI chỉ trả lời brand mình, chia quyền chéo phòng chỉ BGĐ/Nhân sự, Nhân sự 1 người, lương để sau, BGĐ xem mọi đơn, tên chiến dịch có mã brand, kết nối bên thứ ba để sau, B2B từ Excel) | File Excel B2B đưa vào thế nào | Câu hỏi mới của dev; kiểm tra cuối |
+| 2026-12-05 | Dev đọc hệ thống tham khảo ERP-SMEs + ghi chú chuyên gia, ghi vào `references/erp-smes.md`; thêm F-38 và OQ-015 đến OQ-019 | OQ-015 đến OQ-019 | Chuyên gia trả lời OQ-015 đến OQ-019 qua `/interview` |

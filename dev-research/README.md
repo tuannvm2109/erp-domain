@@ -39,4 +39,5 @@ Mỗi nhận định trong các file được đánh dấu:
 5. **Cân nhắc mua thay vì tự xây** cho phần đồng bộ sàn: các ERP sàn có sẵn (BigSeller…) hoặc connector dữ liệu (Supermetrics, Windsor…) đã làm sẵn Shopee/TikTok/Ads. Xem `architecture-notes.md`.
 
 ## File khác
+- [reference-erp-smes.md](reference-erp-smes.md): đọc repo tham khảo ERP-SMEs — có code Meta Ads, Google Drive, trợ lý AI; **không có Shopee/TikTok**.
 - [architecture-notes.md](architecture-notes.md): hệ quả kiến trúc (đồng bộ, lưu trữ, token, quy mô 50.000 đơn/tháng/brand), mua hay xây.
